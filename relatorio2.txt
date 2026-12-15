@@ -1,0 +1,1684 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{d7f45c2 u0 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+    intent={act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher}
+    packageName=com.jixin.dispatcher
+    processName=com.jixin.dispatcher
+    baseDir=/system/app/dispatcher/dispatcher.apk
+    dataDir=/data/user/0/com.jixin.dispatcher
+    app=null
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: android; callingUid: 1000; uidState: PER ; intent: Intent { act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
+    createTime=-196ms startingBgTimeout=--
+    lastActivity=-151ms restartTime=-151ms createdFromFg=false
+    restartCount=1 restartDelay=-2m47s286ms nextRestartTime=+48s24ms crashCount=1
+    Bindings:
+    * IntentBindRecord{ec3cb1a CREATE}:
+      intent={act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher}
+      binder=null
+      requested=false received=false hasBound=false doRebind=false
+      * Client AppBindRecord{15b964b ProcessRecord{7035166 479:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{17d9c36 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    All Connections:
+      ConnectionRecord{17d9c36 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+
+  Restarting services:
+  * Restarting ServiceRecord{d7f45c2 u0 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+    intent={act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher}
+    packageName=com.jixin.dispatcher
+    processName=com.jixin.dispatcher
+    baseDir=/system/app/dispatcher/dispatcher.apk
+    dataDir=/data/user/0/com.jixin.dispatcher
+    app=null
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: android; callingUid: 1000; uidState: PER ; intent: Intent { act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
+    createTime=-204ms startingBgTimeout=--
+    lastActivity=-159ms restartTime=-159ms createdFromFg=false
+    restartCount=1 restartDelay=-2m47s294ms nextRestartTime=+48s16ms crashCount=1
+    Bindings:
+    * IntentBindRecord{ec3cb1a CREATE}:
+      intent={act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher}
+      binder=null
+      requested=false received=false hasBound=false doRebind=false
+      * Client AppBindRecord{15b964b ProcessRecord{7035166 479:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{17d9c36 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    All Connections:
+      ConnectionRecord{17d9c36 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+
+  Connection bindings to services:
+  * ConnectionRecord{29a15af u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7a263cc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3c7226c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9420002 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a876d2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{98d45a8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ea4b839 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1d7c180 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{60fe19 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c82a3ff u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2641d54 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c00d5b4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5296698 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{eb3eaed u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6a9396e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ea1280f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3c45a88 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b602c21 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cd421a6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b856b06 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5c297f4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{39dd5bc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cbb7945 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ed73316 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{598eee u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{72ee21c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b967f38 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7276b11 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{135a77b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{59a4679 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ebf0fbe u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{acbf39c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3b871a5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{954305d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{85dc1ff u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{4cc0828 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7f894cb u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a0ff226 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{41d4414 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6ac44bd u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7305cf1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f4f30d6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9f37b86 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{fba0009 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ba58d91 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{64b957e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{686332c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{32dd973 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4b8d030 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{73f74a9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e0299cf u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{671b265 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e36a792 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{778a560 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e93aade u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8a394bf u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{52b96ea u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e86bddb u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e341942 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e302690 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{fcf8e9a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{deed3cb u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3d1f03e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2f8d24a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b522cf0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{778e4ee u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bb38a76 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c76dce4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ba97575 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cb39d36 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e460da4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c4bd941 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1ddfac5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{afbbfe6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{38cf927 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a69268a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5161261 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8b1103c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6222f72 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2902040 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2d33996 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a0ef104 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7c8ea7a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cd0bea0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{966861e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7337fcd u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c96d393 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{25a4da6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ca7cb94 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{71e5671 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4cf84d7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{45f7e2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2091b48 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7919706 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ddde678 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{873cdb6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{405c9af u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a762f43 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1c37ee6 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7c85c31 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5816097 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ca012f0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b8d6069 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{76f5008 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bb8b9c6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{76ac52 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4748b23 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d4f73aa u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a9acb38 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{323c711 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3ecc34d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9dece02 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e589326 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8c14d14 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4ca0f0a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1c4598 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{74e1e29 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{68173e5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e8c4eba u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cbb92e3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ccde399 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8f3336 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{73d050d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1934cc2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5064b7d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e5c6a72 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e29be9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3db7507 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9b34c5d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4c1012a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{24cd4b8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{898d6f5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dc0fc3a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{726e48 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ccb4c27 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c99608c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{370e7ea u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d862f54 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{38607f2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1c0ecc0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ed0911c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5b750ab u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8e3a308 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7476cd9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{af4457f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d1af34e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6ef8c6f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{da2cd7c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{826f5f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{878ea75 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bd0d898 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{77ab8f1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2169529 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b8ab9dc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ada5ae5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b22019d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{92131e3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ca482f8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5c383d1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bab8c0d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bc4c7c2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7732fc5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{181304b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2fc8640 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{366131f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{543c66c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3ee7704 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ccb4f22 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{47a12e9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2f33b6e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f334a46 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6dfa934 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1ccf9a3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c5d1c2a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f91e7b8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{80739c9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ac7b3ef u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ed7ed4 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{76fd194 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c741432 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{47376df u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3d7fdf5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{57150a9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5dfad06 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f98afc7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2b14f8d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9aa8953 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d9e6ec1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c7a2666 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3290fab u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{35661a1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f9fd477 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4d3e8e4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{387d14d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8b61175 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{15feb74 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f3f7112 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4a4ae0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bb25199 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b1dd309 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3f5c90e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2c9681a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b956f4b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{dbbc87d com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4bed97d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{127cc3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a16221f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ccc296c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7743617 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{39e1bed u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{27c1cb3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{14d89e9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{13ee66e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8638d21 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{878d307 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9d57fd2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b4598a3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2c3791b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5f90091 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a233ce u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{de941fc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{170df0b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4794f32 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4e5a600 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{fbe1b71 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4d951d7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f256e5c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cd1b23a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2162063 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{310ed19 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6852eb6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1b487b7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{59d68d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2f16590 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b1a4e89 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{30456a8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{314b166 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{568a99f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6714eb5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{94eb9d8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8352131 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ba24016 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{fd93bee u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a9ed71c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d5e3ddd u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{946823 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{82c0438 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3e38176 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dba2a6f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{20c137c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b00ac5a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{db8a372 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e60b403 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b0ca1fe u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6308d5f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7e06c44 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b116662 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{df09e6b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8f6e61 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9c0273f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f261555 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f1ca8f8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{85d17d3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{be5ca09 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4a676e6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{93536d4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c4ce235 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f02c03b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5f06596 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e532517 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{616916e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a35e89c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c9e567a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{82d3ad2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{af8aa0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1a41791 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{218faf7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f89e4fc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1844383 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{29e9539 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cd09856 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7d3915c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{34c0d3a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8457deb u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b66748 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9fc0dc7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b6eaff4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{466eebf u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{90e8d5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8763278 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e843d51 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3e8d890 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bc3898e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b9eb145 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{59683c3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6893854 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b2eb8f2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d3c4cd8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8818b16 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{18342a2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e7ceb33 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9ee83fa u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{912683a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7cfba48 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3215b19 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5297dbf u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a6dc766 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4d99cb5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7650f4a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{df0054c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{95faaa u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{92c1a49 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{90db440 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a5b2498 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f7188d6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e15f6e5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{84e1c6b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{47a63e0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{83da80d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e77d5d3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7bd4227 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4f5ae7d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7e55240 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{1416f79 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{740b0d2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c2e4591 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{71d8f7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f764585 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{95a9c0b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cfb12ad u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4b86830 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8bb22e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{611b5f4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9b3011d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d642116 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ba57fd9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a591149 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{153fc7c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6cb5880 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{18062fe u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{34640f3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4e07361 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{eb5c347 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a07c6a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f9ae1f8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1a5af09 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4c67127 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1fff57d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7ce77ca u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d6ebc58 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{79377a5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d2d8c01 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{665fa5c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{56b3a92 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{276f060 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{96984be com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9445ab6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2a2c724 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1d3f28d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1336c42 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6d73190 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5a5d6bc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{71e645 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1d84154 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c0369f2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bda333e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{778e59f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5676c16 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{438a784 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e5ab7f0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{44ba169 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b1d14a1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1146687 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c6e423 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{443fd20 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8005038 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{faead76 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{57dff77 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dd02b02 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4491c13 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{365fa8b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8144dfe u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2237844 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dc95262 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e8f89c8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{62de986 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{73a633f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b6eb60d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c0293d3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{76ca00e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8970d41 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ceba027 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{673b170 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{82b8c46 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{66bb34 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{641be2a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bcc59b8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7ad03c9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b8b2e3d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2877632 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{153991f com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a04112c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4fee7f5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a0ba360 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{59225b6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6cd6866 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b754454 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{80c51c0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2486733 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5e91869 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{639d46c com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6126ba1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{40b1587 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{748e95 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5ba339b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e5c7f11 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a3baedc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{29eda79 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8e82c22 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4597ae7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dc738eb u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{99f813f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5f0fd83 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ce08a35 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6cbfbc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1bacc1c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{764ed49 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7b08ac u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d1dadb0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{61ae45e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{fffa8bc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{35277d8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2ceaa9e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{5c8a226 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2fc1f57 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b6d8c47 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1c566f8 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a6da20e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2d7e67d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{31e52b1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fb52eca com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8cdb60f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{82c6da3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bb6fd91 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{20442fc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2957fe1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dfa9e31 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{298a029 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f7f0c3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c65f894 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ae5318b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{64607c1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{297b8ce u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{77006de u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{ea2a83b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{14d28f0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{534ae20 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{b193113 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{81a9b98 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7663383 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{33fe7e9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{72a671b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{45b8ec9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{187b27e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dcb40c4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{dc2aa1d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f361aa7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{804fb97 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{325cb58 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{eead64d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{129c168 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{eff9b5f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2157f2d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{efa0c6b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d1a7d5e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{65812a4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d703227 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{993a035 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{67aa9b3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{da1d007 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{995d15 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{bcef1d0 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2243fa6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d7f09f5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{14ac173 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{91c94b1 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{95f711d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{aeddb51 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{c8893af u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{88233ec u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f68e8a2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{70a6b4 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3df259b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{110ab8b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{471bf1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{42e9d99 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{85f6d96 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2a25b4b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c098d17 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9f2a1b1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{c098d17 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{27b1d82 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{9abcaa6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3adb118 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6750d2e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f0b8bbf u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1ee6190 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{148e33e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{fd84504 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{18626d9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e2ca54e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{13d7abd u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{85f7557 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{147bba u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{763476a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ecc9b10 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{ada07c3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4b638b1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e5fd6d2 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d5fbb93 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{109d301 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{55157f5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4064d5c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f621abf u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{10e98d u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{934caed com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{6dc4ffd u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{19ccd22 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3e8431 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{19ccd22 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{db79ab u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{19ccd22 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{819439e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{19ccd22 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{74db705 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{19ccd22 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{292e8fe u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{19ccd22 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{2e2635b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3117b0e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1636c1f u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{526b5ed u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1bdd07 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{553892a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7f890da u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{3b9839 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{fdfdbd7 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{18b3ce1 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{47ea88c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{e434cbc u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1cdccc6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{8d5c14c u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{136fb4e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{cbe2180 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{8fe3b3 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f0a5d46 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{7d7611b u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{86e3bce u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{a561c94 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{1b61519 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{227f6cb u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{848f3e u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{12be384 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{d51b0fa u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{f9302d9 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{84eab77 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{715345a u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{4448780 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{547fad6 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{165d0e5 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{71757e3 u0 CR DEAD com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{416ad70 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
+  * ConnectionRecord{17d9c36 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@2a0d98e}
+    binding=AppBindRecord{15b964b com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@2a0d98e flags=0x1
