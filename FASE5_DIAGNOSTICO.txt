@@ -1,0 +1,68 @@
+HG PROJECTOR - FASE 5 - DIAGNOSTICO SOMENTE LEITURA 
+Data: 15/12/2026 15:31:00,12 
+===== 1. IDENTIFICACAO DOS PACOTES ===== 
+package:/system/app/jappstore2/jappstore2.apk
+    userId=1000
+    codePath=/system/app/jappstore2
+    versionCode=1 minSdk=24 targetSdk=35
+    versionName=1.0
+    User 0: ceDataInode=836 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+    userId=1000
+package:/system/app/ota2/ota2.apk
+    userId=1000
+    codePath=/system/app/ota2
+    versionCode=201 minSdk=21 targetSdk=34
+    versionName=2.0.1
+    User 0: ceDataInode=1142 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+    userId=1000
+ 
+===== 2. AGENDAMENTOS DOS PACOTES JIXIN ===== 
+        com.jixin.appstore2
+        com.jixin.ota
+    System installers={0->{com.android.vending, com.jixin.factorytest, com.whale.display, com.jixin.appstore2, com.android.packageinstaller, com.android.managedprovisioning, com.android.shell, com.jixin.ota, com.droidlogic.appinstall}}
+  1000: {com.android.dynsystem, com.jixin.netflix, com.android.tv.settings, com.jixin.guide, com.jixin.music, com.droidlogic.mediacenter, com.droidlogic, com.jixin.settings5, com.jixin.dispatcher, com.jixin.btspeaker, com.droidlogic.tv.settings, com.jixin.screensaver, com.jixin.factorytest, android, com.jixin.filebrowser, com.jixin.screensaver2, com.whale.display, com.jixin.appstore2, com.jixin.wifi, com.android.providers.settings, com.jixin.analytics, com.android.inputdevices, com.android.keychain, com.android.localtransport, com.jixin.service2, com.droidlogic.miracast, com.jixin.launcher2, com.android.wallpaperbackup, com.jixin.ota, com.android.location.fused}
+ 
+===== 3. ALARMES DOS PACOTES JIXIN ===== 
+        com.jixin.appstore2
+        com.jixin.ota
+ 
+===== 4. WAKELOCKS RELACIONADOS ===== 
+    (Total messages: 0, polling=true, quitting=false)
+  mTotalSamples=0
+ 
+===== 5. ESTATISTICAS DE BATERIA E ATIVIDADE ===== 
+    Apk com.jixin.ota:
+      Service com.jixin.ota.OtaService:
+    Apk com.jixin.appstore2:
+      Service com.jixin.appstore2.OtaService:
+      Service com.jixin.appstore2.InstallerService:
+ 
+===== 6. APP OPS DOS PACOTES ===== 
+No operations.
+MANAGE_EXTERNAL_STORAGE: default; rejectTime=+581d10h59m25s133ms ago
+NO_ISOLATED_STORAGE: deny; rejectTime=+581d10h59m25s135ms ago
+USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER: default; rejectTime=+16m41s409ms ago
+BLUETOOTH_CONNECT: allow; time=+581d10h59m24s734ms ago
+ 
+===== 7. PROCESSOS E MEMORIA ATUAL ===== 
+system        1256   277 1137024  66052 0                   0 S com.jixin.settings5
+system        1319   277 1078948  42916 0                   0 S com.jixin.dispatcher
+system        2203   277 1079784  38416 0                   0 S com.jixin.btspeaker
+system        9142   277 1091056  61320 0                   0 S com.jixin.ota
+system        9188   277 1094208  65808 0                   0 S com.jixin.ota:ota
+system       10290   277 1079476  60524 0                   0 S com.jixin.appstore2
+system       10322   277 1087556  65556 0                   0 S com.jixin.appstore2:ota
+Total RSS by process:
+Total RSS by OOM adjustment:
+Total RSS by category:
+Total PSS by process:
+Total PSS by OOM adjustment:
+Total PSS by category:
+Total RAM:   981,536K (status normal)
+ Free RAM:   248,848K (        0K cached pss +    99,700K cached kernel +   149,148K free)
+ Used RAM:   799,547K (  636,651K used pss +   162,896K kernel)
+ Lost RAM:    69,617K
+     ZRAM:    73,548K physical used for   217,128K in swap (  606,008K total swap)
+   Tuning: 160 (large 224), oom   184,320K, restore limit    61,440K (low-ram)
+ 
+===== FIM DA FASE 5 - NENHUMA ALTERACAO FOI FEITA ===== 
