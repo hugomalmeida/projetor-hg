@@ -1,0 +1,192 @@
+﻿**********************
+Início da transcrição do Windows PowerShell
+Hora de início: 20261215173833
+Nome de Usuário: HG-PROD\HG
+Executar como Usuário: HG-PROD\HG
+Nome da Configuração: 
+Computador: HG-PROD (Microsoft Windows NT 10.0.19045.0)
+Aplicativo Host: powershell -NoProfile -ExecutionPolicy Bypass -File FASE21_1_COMPARACAO.ps1
+ID do Processo: 2844
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcrição iniciada, o arquivo de saída é C:\plataform-tools\FASE21_1_COMPARACAO.txt
+HG.PROJETOR - FASE 21.1
+COMPARACAO ZIP CORRIGIDA - SOMENTE LEITURA
+
+[1] QUANTIDADE DE ENTRADAS
+Original: 892
+Extraido: 892
+
+[2] ENTRADAS DUPLICADAS
+DUPLICADO ORIGINAL: res/2F.xml - 2
+DUPLICADO ORIGINAL: res/9N.9.png - 2
+DUPLICADO ORIGINAL: res/9P.xml - 2
+DUPLICADO ORIGINAL: res/A0.xml - 2
+DUPLICADO ORIGINAL: res/A1.xml - 2
+DUPLICADO ORIGINAL: res/A5.xml - 2
+DUPLICADO ORIGINAL: res/Aa.xml - 2
+DUPLICADO ORIGINAL: res/BJ.xml - 2
+DUPLICADO ORIGINAL: res/BT.xml - 3
+DUPLICADO ORIGINAL: res/DS.xml - 2
+DUPLICADO ORIGINAL: res/EZ.xml - 2
+DUPLICADO ORIGINAL: res/Fg.xml - 2
+DUPLICADO ORIGINAL: res/Fu.xml - 2
+DUPLICADO ORIGINAL: res/GC.xml - 2
+DUPLICADO ORIGINAL: res/GD.xml - 2
+DUPLICADO ORIGINAL: res/GR.xml - 2
+DUPLICADO ORIGINAL: res/GT.xml - 2
+DUPLICADO ORIGINAL: res/Gt.9.png - 2
+DUPLICADO ORIGINAL: res/HC.xml - 2
+DUPLICADO ORIGINAL: res/HQ.xml - 2
+DUPLICADO ORIGINAL: res/LT.xml - 2
+DUPLICADO ORIGINAL: res/Lv.xml - 2
+DUPLICADO ORIGINAL: res/N0.xml - 2
+DUPLICADO ORIGINAL: res/NM.xml - 2
+DUPLICADO ORIGINAL: res/Nu.xml - 2
+DUPLICADO ORIGINAL: res/QD.xml - 2
+DUPLICADO ORIGINAL: res/QZ.xml - 2
+DUPLICADO ORIGINAL: res/RD.xml - 2
+DUPLICADO ORIGINAL: res/RI.xml - 2
+DUPLICADO ORIGINAL: res/Tl.xml - 2
+DUPLICADO ORIGINAL: res/U0.xml - 2
+DUPLICADO ORIGINAL: res/VT.xml - 2
+DUPLICADO ORIGINAL: res/X3.9.png - 2
+DUPLICADO ORIGINAL: res/YG.9.png - 2
+DUPLICADO ORIGINAL: res/ZC.xml - 2
+DUPLICADO ORIGINAL: res/Zg.xml - 2
+DUPLICADO ORIGINAL: res/_I.xml - 2
+DUPLICADO ORIGINAL: res/aR.png - 2
+DUPLICADO ORIGINAL: res/cV.xml - 2
+DUPLICADO ORIGINAL: res/kN.xml - 2
+DUPLICADO ORIGINAL: res/nL.xml - 2
+DUPLICADO ORIGINAL: res/tI.xml - 2
+DUPLICADO ORIGINAL: res/vZ.xml - 2
+DUPLICADO EXTRAIDO: res/2F.xml - 2
+DUPLICADO EXTRAIDO: res/9N.9.png - 2
+DUPLICADO EXTRAIDO: res/9P.xml - 2
+DUPLICADO EXTRAIDO: res/A0.xml - 2
+DUPLICADO EXTRAIDO: res/A1.xml - 2
+DUPLICADO EXTRAIDO: res/A5.xml - 2
+DUPLICADO EXTRAIDO: res/Aa.xml - 2
+DUPLICADO EXTRAIDO: res/BJ.xml - 2
+DUPLICADO EXTRAIDO: res/BT.xml - 3
+DUPLICADO EXTRAIDO: res/DS.xml - 2
+DUPLICADO EXTRAIDO: res/EZ.xml - 2
+DUPLICADO EXTRAIDO: res/Fg.xml - 2
+DUPLICADO EXTRAIDO: res/Fu.xml - 2
+DUPLICADO EXTRAIDO: res/GC.xml - 2
+DUPLICADO EXTRAIDO: res/GD.xml - 2
+DUPLICADO EXTRAIDO: res/GR.xml - 2
+DUPLICADO EXTRAIDO: res/GT.xml - 2
+DUPLICADO EXTRAIDO: res/Gt.9.png - 2
+DUPLICADO EXTRAIDO: res/HC.xml - 2
+DUPLICADO EXTRAIDO: res/HQ.xml - 2
+DUPLICADO EXTRAIDO: res/LT.xml - 2
+DUPLICADO EXTRAIDO: res/Lv.xml - 2
+DUPLICADO EXTRAIDO: res/N0.xml - 2
+DUPLICADO EXTRAIDO: res/NM.xml - 2
+DUPLICADO EXTRAIDO: res/Nu.xml - 2
+DUPLICADO EXTRAIDO: res/QD.xml - 2
+DUPLICADO EXTRAIDO: res/QZ.xml - 2
+DUPLICADO EXTRAIDO: res/RD.xml - 2
+DUPLICADO EXTRAIDO: res/RI.xml - 2
+DUPLICADO EXTRAIDO: res/Tl.xml - 2
+DUPLICADO EXTRAIDO: res/U0.xml - 2
+DUPLICADO EXTRAIDO: res/VT.xml - 2
+DUPLICADO EXTRAIDO: res/X3.9.png - 2
+DUPLICADO EXTRAIDO: res/YG.9.png - 2
+DUPLICADO EXTRAIDO: res/ZC.xml - 2
+DUPLICADO EXTRAIDO: res/Zg.xml - 2
+DUPLICADO EXTRAIDO: res/_I.xml - 2
+DUPLICADO EXTRAIDO: res/aR.png - 2
+DUPLICADO EXTRAIDO: res/cV.xml - 2
+DUPLICADO EXTRAIDO: res/kN.xml - 2
+DUPLICADO EXTRAIDO: res/nL.xml - 2
+DUPLICADO EXTRAIDO: res/tI.xml - 2
+DUPLICADO EXTRAIDO: res/vZ.xml - 2
+
+[3] COMPARACAO EXATA POR NOME E HASH
+DIFERENTE: resources.arsc
+ ORIGINAL: 982204:fa823a46468d5422d35638c6c841ec19bc3f28a7e231b9791ed177ad09c5e836
+ EXTRAIDO: 982204:05eb05bed66351a1fec2a3ea4e4b3e9da55488dfc26eaf5e2e86c3940fefd4f1
+
+[4] RESUMO
+Entradas iguais: 847
+Entradas diferentes: 1
+Ausentes no original: 0
+Ausentes no extraido: 0
+
+[5] DETALHES DOS RECURSOS
+
+resources.arsc
+
+Name           Length SHA256
+----           ------ ------
+resources.arsc 982204 fa823a46468d5422d35638c6c841ec19bc3f28a7e231b9791ed177ad09c5e836
+
+
+
+Name           Length SHA256
+----           ------ ------
+resources.arsc 982204 05eb05bed66351a1fec2a3ea4e4b3e9da55488dfc26eaf5e2e86c3940fefd4f1
+
+
+
+AndroidManifest.xml
+
+Name                Length SHA256
+----                ------ ------
+AndroidManifest.xml  14504 782edc27dcad3dd135f9bf84e499dff4c0556e9ea8596fb4d5ec8763beb3bdf4
+
+
+
+Name                Length SHA256
+----                ------ ------
+AndroidManifest.xml  14504 782edc27dcad3dd135f9bf84e499dff4c0556e9ea8596fb4d5ec8763beb3bdf4
+
+
+
+classes.dex
+
+Name         Length SHA256
+----         ------ ------
+classes.dex 2044812 0ac275f149f0012164d62bf9027a8f98d3ad248fb5cdc0d4f68942253f3fb2e4
+
+
+
+Name         Length SHA256
+----         ------ ------
+classes.dex 2044812 0ac275f149f0012164d62bf9027a8f98d3ad248fb5cdc0d4f68942253f3fb2e4
+
+
+
+[6] HASH DOS APKs COMPLETOS
+
+
+Algorithm : SHA256
+Hash      : 7E78AFECFDCDF9998E41CCF83AF8085AE9B3CC90648F58C54A2BD7A7513B6EBE
+Path      : C:\plataform-tools\FASE17_APKS\com.jixin.dispatcher\dispatcher.apk
+
+
+
+
+
+Algorithm : SHA256
+Hash      : F06CD354BC7123E029BEA7B0C5D951D35CF3B9C0872A224E81C8C5694B0FC13E
+Path      : C:\plataform-tools\FASE20_EXTRAIDOS\dispatcher.apk
+
+
+
+
+FIM DA FASE 21.1
+**********************
+Fim da transcrição do Windows PowerShell
+Hora de término: 20261215173929
+**********************
