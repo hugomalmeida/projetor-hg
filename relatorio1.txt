@@ -1,0 +1,1024 @@
+C:\plataform-tools>C:\plataform-tools\adb.exe -t 4 logcat -d | findstr /i "JXSystemEventService interceptKeyBeforeDispatching-config"
+12-15 20:37:26.004   487   534 I ActivityManager: Start proc 28352:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:26.093   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:26.811   487   534 I ActivityManager: Start proc 28369:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:26.900   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:27.615   487   534 I ActivityManager: Start proc 28387:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:27.704   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:28.303   487   534 I ActivityManager: Start proc 28405:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:28.393   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:28.418   487   534 I ActivityManager: Start proc 28422:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:28.510   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:29.224   487   534 I ActivityManager: Start proc 28494:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:29.324   487 16092 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:30.028   487   534 I ActivityManager: Start proc 28540:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:30.118   487 16092 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:30.831   487   534 I ActivityManager: Start proc 28559:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:30.921   487 16092 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:31.634   487   534 I ActivityManager: Start proc 28577:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:31.724   487  1348 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:32.438   487   534 I ActivityManager: Start proc 28595:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:32.527   487  1628 W ActivityManager: Service crashed 16 times, stopping: ServiceRecord{f8cfa7e u0 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:33.242   487   534 I ActivityManager: Start proc 28612:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:33.333   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:34.047   487   534 I ActivityManager: Start proc 28631:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:34.136   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+12-15 20:37:34.852   487   534 I ActivityManager: Start proc 28649:com.jixin.dispatcher/1000 for service {com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+12-15 20:37:34.940   487  1628 W ActivityManager: Scheduling restart of crashed service com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService in 1000ms for connection
+
+C:\plataform-tools>C:\plataform-tools\adb.exe -t 4 logcat -b crash -d
+--------- beginning of crash
+12-15 20:37:26.066 28352 28352 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:26.066 28352 28352 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28352
+12-15 20:37:26.066 28352 28352 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:26.066 28352 28352 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime: Error reporting crash
+12-15 20:37:26.078 28352 28352 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:26.078 28352 28352 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:26.873 28369 28369 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28369
+12-15 20:37:26.873 28369 28369 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:26.873 28369 28369 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime: Error reporting crash
+12-15 20:37:26.885 28369 28369 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:26.885 28369 28369 E AndroidRuntime:
+12-15 20:37:27.678 28387 28387 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:27.678 28387 28387 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28387
+12-15 20:37:27.678 28387 28387 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:27.678 28387 28387 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime: Error reporting crash
+12-15 20:37:27.689 28387 28387 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:27.689 28387 28387 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:28.366 28405 28405 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28405
+12-15 20:37:28.366 28405 28405 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:28.366 28405 28405 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime: Error reporting crash
+12-15 20:37:28.378 28405 28405 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:28.378 28405 28405 E AndroidRuntime:
+12-15 20:37:28.482 28422 28422 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:28.482 28422 28422 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28422
+12-15 20:37:28.482 28422 28422 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:28.482 28422 28422 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime: Error reporting crash
+12-15 20:37:28.493 28422 28422 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:28.493 28422 28422 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:29.295 28494 28494 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28494
+12-15 20:37:29.295 28494 28494 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:29.295 28494 28494 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime: Error reporting crash
+12-15 20:37:29.307 28494 28494 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:29.307 28494 28494 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:30.091 28540 28540 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28540
+12-15 20:37:30.091 28540 28540 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:30.091 28540 28540 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime: Error reporting crash
+12-15 20:37:30.102 28540 28540 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:30.102 28540 28540 E AndroidRuntime:
+12-15 20:37:30.894 28559 28559 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:30.894 28559 28559 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28559
+12-15 20:37:30.894 28559 28559 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:30.894 28559 28559 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime: Error reporting crash
+12-15 20:37:30.905 28559 28559 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:30.905 28559 28559 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:31.697 28577 28577 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28577
+12-15 20:37:31.697 28577 28577 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:31.697 28577 28577 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime: Error reporting crash
+12-15 20:37:31.708 28577 28577 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:31.708 28577 28577 E AndroidRuntime:
+12-15 20:37:32.501 28595 28595 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:32.501 28595 28595 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28595
+12-15 20:37:32.501 28595 28595 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:32.501 28595 28595 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime: Error reporting crash
+12-15 20:37:32.512 28595 28595 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:32.512 28595 28595 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:33.305 28612 28612 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28612
+12-15 20:37:33.305 28612 28612 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:33.305 28612 28612 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime: Error reporting crash
+12-15 20:37:33.317 28612 28612 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:33.317 28612 28612 E AndroidRuntime:
+12-15 20:37:34.110 28631 28631 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:34.110 28631 28631 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28631
+12-15 20:37:34.110 28631 28631 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:34.110 28631 28631 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime: Error reporting crash
+12-15 20:37:34.121 28631 28631 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:34.121 28631 28631 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:34.914 28649 28649 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28649
+12-15 20:37:34.914 28649 28649 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:34.914 28649 28649 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime: Error reporting crash
+12-15 20:37:34.925 28649 28649 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:34.925 28649 28649 E AndroidRuntime:
+12-15 20:37:35.718 28670 28670 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:35.718 28670 28670 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28670
+12-15 20:37:35.718 28670 28670 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:35.718 28670 28670 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime: Error reporting crash
+12-15 20:37:35.728 28670 28670 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:35.728 28670 28670 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:36.523 28688 28688 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28688
+12-15 20:37:36.523 28688 28688 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:36.523 28688 28688 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime: Error reporting crash
+12-15 20:37:36.534 28688 28688 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:36.534 28688 28688 E AndroidRuntime:
+12-15 20:37:37.327 28707 28707 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:37.327 28707 28707 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28707
+12-15 20:37:37.327 28707 28707 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:37.327 28707 28707 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime: Error reporting crash
+12-15 20:37:37.338 28707 28707 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:37.338 28707 28707 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:38.129 28725 28725 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28725
+12-15 20:37:38.129 28725 28725 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:38.129 28725 28725 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime: Error reporting crash
+12-15 20:37:38.139 28725 28725 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:38.139 28725 28725 E AndroidRuntime:
+12-15 20:37:38.955 28744 28744 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:38.955 28744 28744 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28744
+12-15 20:37:38.955 28744 28744 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:38.955 28744 28744 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime: Error reporting crash
+12-15 20:37:38.968 28744 28744 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:38.968 28744 28744 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:39.737 28764 28764 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28764
+12-15 20:37:39.737 28764 28764 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:39.737 28764 28764 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime: Error reporting crash
+12-15 20:37:39.749 28764 28764 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:39.749 28764 28764 E AndroidRuntime:
+12-15 20:37:40.542 28782 28782 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:40.542 28782 28782 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28782
+12-15 20:37:40.542 28782 28782 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:40.542 28782 28782 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime: Error reporting crash
+12-15 20:37:40.554 28782 28782 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:40.554 28782 28782 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:41.347 28801 28801 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28801
+12-15 20:37:41.347 28801 28801 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:41.347 28801 28801 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime: Error reporting crash
+12-15 20:37:41.357 28801 28801 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:41.357 28801 28801 E AndroidRuntime:
+12-15 20:37:42.151 28819 28819 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:42.151 28819 28819 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28819
+12-15 20:37:42.151 28819 28819 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:42.151 28819 28819 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime: Error reporting crash
+12-15 20:37:42.162 28819 28819 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:42.162 28819 28819 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:42.954 28837 28837 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28837
+12-15 20:37:42.954 28837 28837 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:42.954 28837 28837 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime: Error reporting crash
+12-15 20:37:42.965 28837 28837 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:42.965 28837 28837 E AndroidRuntime:
+12-15 20:37:43.763 28854 28854 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:43.763 28854 28854 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28854
+12-15 20:37:43.763 28854 28854 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:43.763 28854 28854 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime: Error reporting crash
+12-15 20:37:43.775 28854 28854 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:43.775 28854 28854 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:44.561 28872 28872 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28872
+12-15 20:37:44.561 28872 28872 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:44.561 28872 28872 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime: Error reporting crash
+12-15 20:37:44.572 28872 28872 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:44.572 28872 28872 E AndroidRuntime:
+12-15 20:37:45.366 28890 28890 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:45.366 28890 28890 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28890
+12-15 20:37:45.366 28890 28890 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:45.366 28890 28890 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime: Error reporting crash
+12-15 20:37:45.378 28890 28890 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:45.378 28890 28890 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:46.168 28908 28908 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28908
+12-15 20:37:46.168 28908 28908 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:46.168 28908 28908 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime: Error reporting crash
+12-15 20:37:46.180 28908 28908 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:46.180 28908 28908 E AndroidRuntime:
+12-15 20:37:46.979 28925 28925 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:46.979 28925 28925 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28925
+12-15 20:37:46.979 28925 28925 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:46.979 28925 28925 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime: Error reporting crash
+12-15 20:37:46.990 28925 28925 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:46.990 28925 28925 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:47.778 28943 28943 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28943
+12-15 20:37:47.778 28943 28943 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:47.778 28943 28943 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime: Error reporting crash
+12-15 20:37:47.789 28943 28943 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:47.789 28943 28943 E AndroidRuntime:
+12-15 20:37:48.586 28961 28961 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:48.586 28961 28961 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28961
+12-15 20:37:48.586 28961 28961 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:48.586 28961 28961 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime: Error reporting crash
+12-15 20:37:48.603 28961 28961 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:48.603 28961 28961 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:49.392 28980 28980 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28980
+12-15 20:37:49.392 28980 28980 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:49.392 28980 28980 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime: Error reporting crash
+12-15 20:37:49.403 28980 28980 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:49.403 28980 28980 E AndroidRuntime:
+12-15 20:37:50.194 28997 28997 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:50.194 28997 28997 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 28997
+12-15 20:37:50.194 28997 28997 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:50.194 28997 28997 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime: Error reporting crash
+12-15 20:37:50.204 28997 28997 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:50.204 28997 28997 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:50.996 29015 29015 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 29015
+12-15 20:37:50.996 29015 29015 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:50.996 29015 29015 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime: Error reporting crash
+12-15 20:37:51.007 29015 29015 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:51.007 29015 29015 E AndroidRuntime:
+12-15 20:37:51.799 29033 29033 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:51.799 29033 29033 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 29033
+12-15 20:37:51.799 29033 29033 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:51.799 29033 29033 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime: Error reporting crash
+12-15 20:37:51.811 29033 29033 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:51.811 29033 29033 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime: FATAL EXCEPTION: main
+12-15 20:37:52.607 29051 29051 E AndroidRuntime: Process: com.jixin.dispatcher, PID: 29051
+12-15 20:37:52.607 29051 29051 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.res.Configuration android.content.res.Resources.getConfiguration()' on a null object reference
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.app.ConfigurationController.updateLocaleListFromAppContext(ConfigurationController.java:266)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6667)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.os.Handler.dispatchMessage(Handler.java:106)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.os.Looper.loopOnce(Looper.java:201)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.os.Looper.loop(Looper.java:288)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at android.app.ActivityThread.main(ActivityThread.java:7891)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at java.lang.reflect.Method.invoke(Native Method)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-15 20:37:52.607 29051 29051 E AndroidRuntime:        at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:948)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime: Error reporting crash
+12-15 20:37:52.621 29051 29051 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.content.pm.PackageInfo.versionCode' on a null object reference in method 'void com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(android.app.ApplicationErrorReport$CrashInfo, com.android.server.am.ProcessRecord)'
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.os.Parcel.createExceptionOrNull(Parcel.java:3017)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.os.Parcel.createException(Parcel.java:2995)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2978)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.os.Parcel.readException(Parcel.java:2920)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:4878)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.saveApplicationCrashInfo(ActivityManagerService.java:8416)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.handleApplicationCrash(ActivityManagerService.java:8401)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2086)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2641)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:        at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-15 20:37:52.621 29051 29051 E AndroidRuntime:
