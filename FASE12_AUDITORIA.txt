@@ -1,0 +1,2658 @@
+==========================================
+HG.PROJETOR - FASE 12
+AUDITORIA DO CODIGO ORIGINAL
+SOMENTE LEITURA
+==========================================
+
+DATA:
+15/12/2026 
+17:07
+
+ESTRUTURA DE ARQUIVOS:
+Listagem de caminhos de pasta para o volume Windows
+O n�mero de s�rie do volume � 000000B4 AC59:2F61
+C:\PLATAFORM-TOOLS\PROJETOR-ORIGINAL
+|   .gitignore
+|   ALTERACOES.md
+|   CHANGELOG.md
+|   LICENSE
+|   README.md
+|   RELATORIO-DIAGNOSTICO.md
+|   RELATORIO-FINAL.md
+|   
++---diagnostico
+|       meminfo-antes.txt
+|       meminfo-depois-reboot.txt
+|       proc-meminfo-antes.txt
+|       proc-meminfo-depois-reboot.txt
+|       processos.txt
+|       projectivy.png
+|       servicos.txt
+|       tela-apos-home.png
+|       tela-preta.png
+|       
++---docs
+|   |   CREDITOS.md
+|   |   LICENCA-INTER.txt
+|   |   
+|   +---capturas
+|   |       01-inicio.webp
+|   |       02-fabricante-antes.webp
+|   |       03-opcoes-desenvolvedor.webp
+|   |       04-continuar-assistindo.webp
+|   |       05-menu-inicio.webp
+|   |       06-central-controle.webp
+|   |       07-calendario.webp
+|   |       08-todos-os-apps.webp
+|   |       09-menu-do-app.webp
+|   |       10-papel-de-parede.webp
+|   |       11-organizar-dock.webp
+|   |       12-cidade-do-clima.webp
+|   |       13-descanso.webp
+|   |       tv-antes-google.webp
+|   |       tv-depois-inicio.webp
+|   |       tv-mae-antes-google.webp
+|   |       tv-mae-depois-inicio.webp
+|   |       tv-todos-os-apps.webp
+|   |       
+|   +---capturas-apps
+|   |       aerial-dunas.webp
+|   |       aerial-recife.webp
+|   |       teclado-google.webp
+|   |       teclado-leankey.webp
+|   |       
+|   +---qa
+|   |       dock-espacamento.jpg
+|   |       resultado-launcher-v1.1.md
+|   |       resultado-launcher-v1.2.md
+|   |       resultado-launcher.md
+|   |       roteiro-launcher-v1.1.md
+|   |       roteiro-launcher-v1.2.md
+|   |       roteiro-launcher-v1.3.md
+|   |       roteiro-launcher.md
+|   |       wallpapers-novos.jpg
+|   |       
+|   \---superpowers
+|       +---plans
+|       |       2026-10-26-launcher-inicio.md
+|       |       
+|       \---specs
+|               2026-10-26-launcher-macos-design.md
+|               2026-10-26-launcher-v1.1-design.md
+|               
++---launcher
+|   |   build.gradle.kts
+|   |   gradle.properties
+|   |   gradlew
+|   |   gradlew.bat
+|   |   keystore.properties.example
+|   |   settings.gradle.kts
+|   |   
+|   +---app
+|   |   |   build.gradle.kts
+|   |   |   proguard-rules.pro
+|   |   |   
+|   |   \---src
+|   |       +---main
+|   |       |   |   AndroidManifest.xml
+|   |       |   |   
+|   |       |   +---java
+|   |       |   |   \---br
+|   |       |   |       \---gui
+|   |       |   |           \---inicio
+|   |       |   |               |   InicioApp.kt
+|   |       |   |               |   
+|   |       |   |               +---apps
+|   |       |   |               |       AllAppsActivity.kt
+|   |       |   |               |       
+|   |       |   |               +---core
+|   |       |   |               |       BoxBlur.kt
+|   |       |   |               |       CalendarMath.kt
+|   |       |   |               |       ClockFormat.kt
+|   |       |   |               |       DockConfig.kt
+|   |       |   |               |       Guard.kt
+|   |       |   |               |       ImageMath.kt
+|   |       |   |               |       NewAppsTracker.kt
+|   |       |   |               |       Settings11.kt
+|   |       |   |               |       V12.kt
+|   |       |   |               |       V13.kt
+|   |       |   |               |       V14.kt
+|   |       |   |               |       V15.kt
+|   |       |   |               |       WakeKey.kt
+|   |       |   |               |       WallpaperChoice.kt
+|   |       |   |               |       Weather.kt
+|   |       |   |               |       
+|   |       |   |               +---data
+|   |       |   |               |       AppRepository.kt
+|   |       |   |               |       PlayedStore.kt
+|   |       |   |               |       PlayingListener.kt
+|   |       |   |               |       Prefs.kt
+|   |       |   |               |       Shortcuts.kt
+|   |       |   |               |       WatchNextRepository.kt
+|   |       |   |               |       WeatherRepository.kt
+|   |       |   |               |       
+|   |       |   |               +---home
+|   |       |   |               |       ClockView.kt
+|   |       |   |               |       DockView.kt
+|   |       |   |               |       HomeActivity.kt
+|   |       |   |               |       MenuBarView.kt
+|   |       |   |               |       ProgressLine.kt
+|   |       |   |               |       ScreensaverView.kt
+|   |       |   |               |       StatusMonitor.kt
+|   |       |   |               |       WatchNextRow.kt
+|   |       |   |               |       WeatherView.kt
+|   |       |   |               |       
+|   |       |   |               +---rescue
+|   |       |   |               |       CrashLog.kt
+|   |       |   |               |       RescueActivity.kt
+|   |       |   |               |       
+|   |       |   |               +---settings
+|   |       |   |               |       CityActivity.kt
+|   |       |   |               |       DockEditorActivity.kt
+|   |       |   |               |       WallpaperActivity.kt
+|   |       |   |               |       
+|   |       |   |               +---ui
+|   |       |   |               |       Backdrop.kt
+|   |       |   |               |       CalendarPanel.kt
+|   |       |   |               |       ControlCenterPanel.kt
+|   |       |   |               |       Glass.kt
+|   |       |   |               |       Glyphs.kt
+|   |       |   |               |       IconFactory.kt
+|   |       |   |               |       MenuPanel.kt
+|   |       |   |               |       PanelHost.kt
+|   |       |   |               |       PointerFocus.kt
+|   |       |   |               |       Theme.kt
+|   |       |   |               |       WeatherIconView.kt
+|   |       |   |               |       
+|   |       |   |               \---wallpaper
+|   |       |   |                       Gradients.kt
+|   |       |   |                       WallpaperLoader.kt
+|   |       |   |                       
+|   |       |   \---res
+|   |       |       +---drawable
+|   |       |       |       banner.xml
+|   |       |       |       ic_app.xml
+|   |       |       |       
+|   |       |       +---font
+|   |       |       |       inter_bold.ttf
+|   |       |       |       inter_medium.ttf
+|   |       |       |       inter_regular.ttf
+|   |       |       |       inter_semibold.ttf
+|   |       |       |       
+|   |       |       \---values
+|   |       |               strings.xml
+|   |       |               themes.xml
+|   |       |               
+|   |       \---test
+|   |           \---java
+|   |               \---br
+|   |                   \---gui
+|   |                       \---inicio
+|   |                           \---core
+|   |                                   BoxBlurTest.kt
+|   |                                   CalendarMathTest.kt
+|   |                                   ClockFormatTest.kt
+|   |                                   DockConfigTest.kt
+|   |                                   GuardTest.kt
+|   |                                   ImageMathTest.kt
+|   |                                   NewAppsTrackerTest.kt
+|   |                                   V11FixesTest.kt
+|   |                                   V11LogicTest.kt
+|   |                                   V12Test.kt
+|   |                                   V13Test.kt
+|   |                                   V14Test.kt
+|   |                                   V15Test.kt
+|   |                                   WallpaperChoiceTest.kt
+|   |                                   WeatherTest.kt
+|   |                                   
+|   \---gradle
+|       \---wrapper
+|               gradle-wrapper.jar
+|               gradle-wrapper.properties
+|               
++---scripts
+|       achar-projetor.sh
+|       auditar-privacidade.sh
+|       avaliar-liberar-memoria.sh
+|       conferir.sh
+|       desativar.sh
+|       enviar-wallpaper.sh
+|       medir-launcher.sh
+|       medir-pluto.sh
+|       qa-seguro.sh
+|       reverter.sh
+|       sem-segundo-plano.sh
+|       trocar-pluto.sh
+|       
++---tv-tcl
+|   |   ALTERACOES.md
+|   |   INSTRUCOES.md
+|   |   RELATORIO-DIAGNOSTICO.md
+|   |   
+|   +---docs
+|   |   +---prototipos
+|   |   |       tela-inicial.html
+|   |   |       
+|   |   \---qa
+|   |           roteiro-tela-v1.1.md
+|   |           
+|   +---launcher
+|   |   |   build.gradle.kts
+|   |   |   gradle.properties
+|   |   |   gradlew
+|   |   |   gradlew.bat
+|   |   |   keystore.properties.example
+|   |   |   settings.gradle.kts
+|   |   |   
+|   |   +---app
+|   |   |   |   build.gradle.kts
+|   |   |   |   proguard-rules.pro
+|   |   |   |   
+|   |   |   \---src
+|   |   |       +---main
+|   |   |       |   |   AndroidManifest.xml
+|   |   |       |   |   
+|   |   |       |   +---java
+|   |   |       |   |   \---br
+|   |   |       |   |       \---gui
+|   |   |       |   |           \---tvavo
+|   |   |       |   |               |   TvAvoApp.kt
+|   |   |       |   |               |   
+|   |   |       |   |               +---apps
+|   |   |       |   |               |       AllAppsActivity.kt
+|   |   |       |   |               |       
+|   |   |       |   |               +---core
+|   |   |       |   |               |       City.kt
+|   |   |       |   |               |       ClockFormat.kt
+|   |   |       |   |               |       CrashGuard.kt
+|   |   |       |   |               |       Guard.kt
+|   |   |       |   |               |       Home.kt
+|   |   |       |   |               |       IconStyle.kt
+|   |   |       |   |               |       Weather.kt
+|   |   |       |   |               |       
+|   |   |       |   |               +---data
+|   |   |       |   |               |       Apps.kt
+|   |   |       |   |               |       Prefs.kt
+|   |   |       |   |               |       WeatherRepository.kt
+|   |   |       |   |               |       
+|   |   |       |   |               +---home
+|   |   |       |   |               |       HomeActivity.kt
+|   |   |       |   |               |       
+|   |   |       |   |               +---rescue
+|   |   |       |   |               |       CrashLog.kt
+|   |   |       |   |               |       RescueActivity.kt
+|   |   |       |   |               |       
+|   |   |       |   |               \---ui
+|   |   |       |   |                       GridDots.kt
+|   |   |       |   |                       Theme.kt
+|   |   |       |   |                       
+|   |   |       |   \---res
+|   |   |       |       +---drawable
+|   |   |       |       |       banner.xml
+|   |   |       |       |       ic_app.xml
+|   |   |       |       |       
+|   |   |       |       +---font
+|   |   |       |       |       inter_bold.ttf
+|   |   |       |       |       inter_medium.ttf
+|   |   |       |       |       inter_regular.ttf
+|   |   |       |       |       inter_semibold.ttf
+|   |   |       |       |       
+|   |   |       |       \---values
+|   |   |       |               strings.xml
+|   |   |       |               themes.xml
+|   |   |       |               
+|   |   |       \---test
+|   |   |           \---java
+|   |   |               \---br
+|   |   |                   \---gui
+|   |   |                       \---tvavo
+|   |   |                           \---core
+|   |   |                                   ClockFormatTest.kt
+|   |   |                                   CrashGuardTest.kt
+|   |   |                                   GuardTest.kt
+|   |   |                                   HomeTest.kt
+|   |   |                                   IconStyleTest.kt
+|   |   |                                   WeatherTest.kt
+|   |   |                                   
+|   |   \---gradle
+|   |       \---wrapper
+|   |               gradle-wrapper.jar
+|   |               gradle-wrapper.properties
+|   |               
+|   \---scripts
+|           achar-tv.sh
+|           desativar.sh
+|           reverter.sh
+|           
+\---tv-tcl-mae
+    |   ALTERACOES.md
+    |   
+    +---launcher
+    |   |   build.gradle.kts
+    |   |   gradle.properties
+    |   |   gradlew
+    |   |   gradlew.bat
+    |   |   keystore.properties.example
+    |   |   settings.gradle.kts
+    |   |   
+    |   +---app
+    |   |   |   build.gradle.kts
+    |   |   |   proguard-rules.pro
+    |   |   |   
+    |   |   \---src
+    |   |       +---main
+    |   |       |   |   AndroidManifest.xml
+    |   |       |   |   
+    |   |       |   +---java
+    |   |       |   |   \---br
+    |   |       |   |       \---gui
+    |   |       |   |           \---tvmae
+    |   |       |   |               |   TvMaeApp.kt
+    |   |       |   |               |   
+    |   |       |   |               +---apps
+    |   |       |   |               |       AllAppsActivity.kt
+    |   |       |   |               |       
+    |   |       |   |               +---core
+    |   |       |   |               |       City.kt
+    |   |       |   |               |       ClockFormat.kt
+    |   |       |   |               |       CrashGuard.kt
+    |   |       |   |               |       Guard.kt
+    |   |       |   |               |       Home.kt
+    |   |       |   |               |       IconStyle.kt
+    |   |       |   |               |       ImageMath.kt
+    |   |       |   |               |       Rotation.kt
+    |   |       |   |               |       WatchNext.kt
+    |   |       |   |               |       Weather.kt
+    |   |       |   |               |       
+    |   |       |   |               +---data
+    |   |       |   |               |       Apps.kt
+    |   |       |   |               |       PlayingListener.kt
+    |   |       |   |               |       Prefs.kt
+    |   |       |   |               |       Shortcuts.kt
+    |   |       |   |               |       Wallpapers.kt
+    |   |       |   |               |       WatchNextRepository.kt
+    |   |       |   |               |       WeatherRepository.kt
+    |   |       |   |               |       
+    |   |       |   |               +---home
+    |   |       |   |               |       HomeActivity.kt
+    |   |       |   |               |       
+    |   |       |   |               +---rescue
+    |   |       |   |               |       CrashLog.kt
+    |   |       |   |               |       RescueActivity.kt
+    |   |       |   |               |       
+    |   |       |   |               \---ui
+    |   |       |   |                       Glyphs.kt
+    |   |       |   |                       GridDots.kt
+    |   |       |   |                       Images.kt
+    |   |       |   |                       Theme.kt
+    |   |       |   |                       
+    |   |       |   \---res
+    |   |       |       +---drawable
+    |   |       |       |       banner.xml
+    |   |       |       |       ic_app.xml
+    |   |       |       |       
+    |   |       |       +---font
+    |   |       |       |       inter_bold.ttf
+    |   |       |       |       inter_medium.ttf
+    |   |       |       |       inter_regular.ttf
+    |   |       |       |       inter_semibold.ttf
+    |   |       |       |       
+    |   |       |       \---values
+    |   |       |               ids.xml
+    |   |       |               strings.xml
+    |   |       |               themes.xml
+    |   |       |               
+    |   |       \---test
+    |   |           \---java
+    |   |               \---br
+    |   |                   \---gui
+    |   |                       \---tvmae
+    |   |                           \---core
+    |   |                                   ClockFormatTest.kt
+    |   |                                   CrashGuardTest.kt
+    |   |                                   GuardTest.kt
+    |   |                                   HomeTest.kt
+    |   |                                   IconStyleTest.kt
+    |   |                                   ImageMathTest.kt
+    |   |                                   RotationTest.kt
+    |   |                                   WatchNextTest.kt
+    |   |                                   WeatherTest.kt
+    |   |                                   
+    |   \---gradle
+    |       \---wrapper
+    |               gradle-wrapper.jar
+    |               gradle-wrapper.properties
+    |               
+    \---scripts
+            achar-tv.sh
+            desativar.sh
+            enviar-fotos.sh
+            reverter.sh
+            
+
+==========================================
+ARQUIVOS IMPORTANTES
+==========================================
+ 
+===== README.md ===== 
+<div align="center">
+
+# Projetor Android otimizado
+
+**Como eu tirei o adware, destravei o ADB escondido e troquei a tela inicial de um projetor
+Android barato por um launcher próprio no estilo macOS, mais leve que o do fabricante.**
+
+Tutorial completo, do "não consigo nem ativar o modo desenvolvedor" até o launcher instalado,
+com todas as dificuldades do caminho. Feito num Bettdow 1073, mas vale para a maioria dos
+projetores e TVs Android genéricos com menu próprio do fabricante.
+
+![Android 12](https://img.shields.io/badge/Android-12%20low%20RAM-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Sem bibliotecas](https://img.shields.io/badge/depend%C3%AAncias-nenhuma-1B7A43?style=flat-square)
+![ADB](https://img.shields.io/badge/ADB-pela%20rede-555?style=flat-square)
+![127 testes](https://img.shields.io/badge/testes-127%20passando-00DD16?style=flat-square)
+![MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-8A19D6?style=flat-square)
+
+![Tela inicial do launcher Início: relógio à esquerda, clima à direita, fileira "Continuar assistindo" e Dock de vidro](docs/capturas/01-inicio.webp)
+
+</div>
+
+---
+
+## Sumário
+
+- [O problema](#o-problema)
+- [O resultado](#o-resultado)
+- [Telas](#telas)
+- [Antes de começar](#antes-de-começar)
+- [Passo 1 · Ativar o ADB quando o menu do fabricante esconde tudo](#passo-1--ativar-o-adb-quando-o-menu-do-fabricante-esconde-tudo)
+- [Passo 2 · Conectar pelo computador](#passo-2--conectar-pelo-computador)
+- [Passo 3 · Diagnóstico sem mexer em nada](#passo-3--diagnóstico-sem-mexer-em-nada)
+- [Passo 4 · Limpeza: adware fora, sobras desativadas](#passo-4--limpeza-adware-fora-sobras-desativadas)
+- [Passo 5 · O launcher próprio](#passo-5--o-launcher-próprio)
+- [Passo 6 · Tornar o launcher a tela padrão (a parte mais difícil)](#passo-6--tornar-o-launcher-a-tela-padrão-a-parte-mais-difícil)
+- [Passo 7 · Pluto TV travando](#passo-7--pluto-tv-travando)
+- [Bônus · A TV da avó: o mesmo método numa TCL, com uma tela para pessoa idosa](#bônus--a-tv-da-avó-o-mesmo-método-numa-tcl-com-uma-tela-para-pessoa-idosa)
+- [Bônus 2 · A TV da mãe: tela de smart TV completa na mesma TCL](#bônus-2--a-tv-da-mãe-tela-de-smart-tv-completa-na-mesma-tcl)
+- [Diário de bordo: tudo que deu errado](#diário-de-bordo-tudo-que-deu-errado)
+- [Adaptar para o seu aparelho](#adaptar-para-o-seu-aparelho)
+- [Compilar e instalar o launcher](#compilar-e-instalar-o-launcher)
+- [Scripts](#scripts)
+- [Decisões que não são óbvias](#decisões-que-não-são-óbvias)
+- [Testes](#testes)
+- [Como foi construído](#como-foi-construído)
+- [Ainda não existe](#ainda-não-existe)
+- [Créditos e avisos](#créditos-e-avisos)
+
+---
+
+## O problema
+
+Projetor Android barato costuma vir assim:
+
+- **Lento.** Dos 2 GB de RAM, cerca de 1 GB fica reservado para o processamento de imagem. O
+  Android trabalha com o resto, e o launcher do fabricante sozinho ocupava mais de 100 MB.
+- **Com propaganda.** A tela inicial é uma vitrine de anúncios de streaming.
+- **Com adware escondido.** No meu, havia um app chamado `com.android.media.module.services`.
+  O nome imita um componente do Android, mas foi **instalado em silêncio pelo próprio launcher do
+  fabricante**, com módulos de SDK de anúncio e acesso a localização, ID de anúncio e lista de
+  apps.
+- **Trancado.** O menu de configurações é do fabricante, não do Android. Não existe "Número da
+  versão" para clicar 7 vezes, então não dá para ativar o modo desenvolvedor do jeito normal.
+
+![Tela inicial original do fabricante, tomada por banners de streaming](docs/capturas/02-fabricante-antes.webp)
+
+<sub>Tela inicial original do fabricante (antes).</sub>
+
+## O resultado
+
+| | Antes | Depois |
+|---|---|---|
+| Tela inicial | Launcher do fabricante, cheio de banners | Launcher próprio **Início**, estilo macOS |
+| Memória da tela inicial | **101 MB** | **57 a 71 MB** |
+| Abertura da tela inicial | 1,7 s | 0,75 a 1,1 s |
+| Processador com a tela parada | 0% | 0% |
+| Adware | 2 apps disfarçados | Removidos |
+| Apps desnecessários rodando | Loja do fabricante, atualizador de terceiros e outros | Desativados (reversível) |
+| Pluto TV, quadros travados ao navegar | 22% a 55% | 11% a 13% |
+
+Todas as medições foram feitas no aparelho, com os scripts deste repositório (veja [Scripts](#scripts)).
+
+O launcher tem barra de menu e Dock de vidro, Launchpad, Central de Controle com volume de
+verdade, clima, calendário, troca automática de papel de parede, "Continuar assistindo" com o
+que você estava vendo nos apps de streaming e um descanso de tela no estilo da tela de bloqueio
+do Mac. Nada disso roda em segundo plano.
+
+## Telas
+
+Todas tiradas do projetor como ele está hoje, na versão 1.2 do launcher.
+
+**Descanso de tela**, no estilo da tela de bloqueio do macOS: data e hora grandes, widgets de clima e
+do último episódio, e as suas fotos passando com zoom lento. OK sai do descanso e já abre o episódio.
+
+![Descanso de tela com data e hora grandes, widget de clima e widget do episódio](docs/capturas/13-descanso.webp)
+
+| "Continuar assistindo" com um episódio em foco | Menu "Início" |
+|---|---|
+| ![Fileira Continuar assistindo com o Naruto em foco, temporada, episódio e quanto falta](docs/capturas/04-continuar-assistindo.webp) | ![Menu Início aberto na barra de cima](docs/capturas/05-menu-inicio.webp) |
+
+| Central de Controle com volume de verdade | Calendário |
+|---|---|
+| ![Central de Controle com barra de volume e atalhos do projetor](docs/capturas/06-central-controle.webp) | ![Calendário do mês aberto na barra](docs/capturas/07-calendario.webp) |
+
+| Todos os apps, com ícones que preenchem o quadrado | Menu do app |
+|---|---|
+| ![Grade Todos os apps](docs/capturas/08-todos-os-apps.webp) | ![Menu do app com Adicionar ao Dock](docs/capturas/09-menu-do-app.webp) |
+
+| Papel de parede e troca automática | Organizar Dock |
+|---|---|
+| ![Tela de papel de parede com degradês, fotos e a fileira Trocar sozinho](docs/capturas/10-papel-de-parede.webp) | ![Lista de apps com a posição de cada um no Dock](docs/capturas/11-organizar-dock.webp) |
+
+<p align="center">
+  <img src="docs/capturas/12-cidade-do-clima.webp" width="640" alt="Busca da cidade do clima com teclado na tela">
+  <br><em>Cidade do clima: busca com o teclado na tela ou detecção pela internet</em>
+</p>
+
+<sub>Os papéis de parede de fotos nas capturas são os do macOS, enviados do meu computador. Eles não fazem parte do repositório.</sub>
+
+---
+
+## Antes de começar
+
+**Do lado do computador**
+
+- [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) (o `adb`).
+  No Windows funciona direto; eu usei o WSL2 e o `adb connect` pela rede local funcionou sem
+  configuração extra.
+- Para compilar o launcher: JDK 17 ou mais novo e o Android SDK (o `sdkmanager` basta, não
+  precisa do Android Studio).
+
+**Do lado do projetor**
+
+- Estar na mesma rede Wi-Fi que o computador.
+- Anotar o IP dele: no meu, Configurações > Rede > Wi-Fi > (sua rede). Aqui vou usar
+  `192.168.2.100`; troque pelo seu. O roteador pode trocar esse IP quando o projetor religa:
+  [`scripts/achar-projetor.sh`](scripts/achar-projetor.sh) acha o projetor na rede, e os outros scripts usam ele
+  quando você não passa o endereço.
+
+**Uma regra para tudo o que vem a seguir:** antes de mudar qualquer coisa, salve o estado atual.
+Cada alteração deste tutorial tem o comando de volta anotado em [ALTERACOES.md](ALTERACOES.md), e
+[scripts/reverter.sh](scripts/reverter.sh) desfaz tudo de uma vez.
+
+---
+
+## Passo 1 · Ativar o ADB quando o menu do fabricante esconde tudo
+
+Esta foi a primeira parede, e é onde a maioria dos tutoriais não ajuda.
+
+**O que os tutoriais mandam fazer:** ir em Sobre e clicar 7 vezes em "Número da versão" (ou, em
+alguns projetores, 6 vezes no nome do aparelho). **No meu não funcionou**, porque o menu de
+configurações não é o do Android: é uma tela do fabricante, traduzida automaticamente do chinês
+("inscrição" quer dizer Aplicativos, "encontro" quer dizer Data e hora). Em "Sobre esta máquina"
+só havia itens de leitura. Cliquei mais de 15 vezes em cada um e nada aconteceu.
+
+**Por que isso acontece:** o app de configurações do Android continua instalado. O fabricante só
+trocou a tela de entrada dele pela sua. As telas internas, inclusive Opções do desenvolvedor,
+continuam lá, sem nenhum caminho até elas pela interface.
+
+**O que tentei, na ordem, e o que funcionou:**
+
+1. **ADB já ligado de fábrica?** Alguns projetores vêm com o ADB aberto na porta 5555. Teste
+   antes de tudo:
+   ```bash
+   adb connect 192.168.2.100:5555
+   ```
+   No meu voltou `Connection refused`. Isso é diferente de *timeout*: *refused* quer dizer que a
+   rede chega no projetor e só falta o serviço estar ligado. *Timeout* indicaria problema de rede.
+
+2. **Activity Launcher pela Play Store do projetor:** não aparece. A loja de TV esconde apps que
+   não foram feitos para TV.
+
+3. **Um launcher de terceiros (Projectivy, que aparece na Play da TV):** ele lista o app
+   "Configurações" que o fabricante escondia, mas, ao abrir, cai **na mesma tela do fabricante**.
+   Ou seja, não basta achar o ícone: é preciso abrir uma tela interna específica.
+
+4. **O que funcionou: Downloader + Activity Launcher do F-Droid.**
+   - Na Play Store do projetor, instale o **Downloader** (ícone laranja, do AFTVnews). É um
+     navegador de downloads feito para TV.
+   - Abra o Downloader e digite `f-droid.org/packages/de.szalkowski.activitylauncher`.
+   - Baixe o APK mais recente na página do F-Droid e mande instalar. O Android vai pedir
+     **"Instalar apps desconhecidos"** para o Downloader. Essa tela é separada e abre mesmo com o
+     menu do fabricante. Libere só para o Downloader.
+   - Abra o **Activity Launcher**, procure **Configurações** (`com.android.settings` ou
+     `com.android.tv.settings`) e abra as telas internas uma a uma. A que interessa é **Opções do
+     desenvolvedor**. Se ela pedir para ativar antes, abra a tela **Sobre** por ali e clique 7
+     vezes em **Número da versão** (ou "Build").
+
+5. Em **Opções do desenvolvedor**, ligue **Depuração USB**.
+
+![Foto da parede: Opções do desenvolvedor com Depuração USB ligada](docs/capturas/03-opcoes-desenvolvedor.webp)
+
+**Surpresa boa:** neste firmware, ligar a Depuração USB já abre o ADB **pela rede**, na porta fixa
+5555. Não foi preciso o pareamento por código da "Depuração por Wi-Fi" do Android 11+. Se no seu
+aparelho não for assim, entre em **Depuração por Wi-Fi > Parear dispositivo com código** e use
+`adb pair IP:porta` com o código de 6 dígitos.
+
+> **Cuidado:** com a Depuração USB ligada, qualquer aparelho da sua rede consegue se conectar ao
+> projetor. Desligue quando não for mais mexer, ou só use em rede de confiança.
+
+## Passo 2 · Conectar pelo computador
+
+```bash
+adb connect 192.168.2.100:5555
+adb devices -l
+```
+
+Na primeira vez, o projetor mostra **"Permitir depuração?"**. Marque **"Sempre permitir"** e
+confirme com o controle. O estado precisa aparecer como `device`; `unauthorized` quer dizer que a
+pergunta ainda está na tela.
+
+## Passo 3 · Diagnóstico sem mexer em nada
+
+Antes de remover qualquer coisa, só leia. Estes comandos não alteram o aparelho:
+
+```bash
+adb shell getprop ro.build.version.release          # versão do Android
+adb shell cat /proc/meminfo | head -5                # memória total e disponível
+adb shell dumpsys meminfo | sed -n '/Total PSS by process/,/Total PSS by OOM/p'   # quem gasta RAM
+adb shell pm list packages -3                        # apps instalados depois (fora do sistema)
+adb shell pm list packages -f                        # todos, com o caminho do APK
+adb shell dumpsys package NOME.DO.PACOTE | grep -E "installerPackageName|firstInstallTime|versionName"
+```
+
+O campo `installerPackageName` foi a pista principal: ele diz **quem instalou** cada app. O
+`com.android.media.module.services` estava em `/data/app` (fora do sistema) e tinha sido
+instalado pelo launcher do fabricante, sem passar pela Play Store. Abrindo o pacote, o código
+interno se chamava `com.ad.service`, com serviços `MetaSdk`, `ZeroOneSdk` e `PluzedSdk`.
+
+O relatório completo do meu aparelho está em [RELATORIO-DIAGNOSTICO.md](RELATORIO-DIAGNOSTICO.md):
+classificação de todos os apps em essenciais, que você usa e dispensáveis, com ganho e risco de
+cada um.
+
+**Duas lições do diagnóstico:**
+
+- Apps de fábrica que **não ficam rodando** (menus de teste, demos) não gastam memória.
+  Desativá-los só aumenta o risco, sem ganho. Deixe-os quietos.
+- Cerca de metade da RAM é reservada pelo hardware de vídeo ("Lost RAM" no `dumpsys meminfo`).
+  Não espere milagre: o ganho real vem de tirar o que roda em segundo plano e de trocar o launcher.
+
+## Passo 4 · Limpeza: adware fora, sobras desativadas
+
+Primeiro, **guarde uma cópia** dos APKs que vai remover:
+
+```bash
+adb shell pm path com.android.media.module.services
+adb pull /data/app/.../base.apk backup/apk/com.android.media.module.services/
+```
+
+Depois, dois métodos diferentes, de propósito:
+
+```bash
+# Apps em /data/app (instalados depois, como o adware): remover de verdade
+adb uninstall com.android.media.module.services
+adb uninstall com.android.docks
+
+# Apps do sistema: só desativar. O APK continua lá e "pm enable" traz de volta na hora
+adb shell pm disable-user --user 0 zeasn.open.technical.tv.store          # loja do fabricante
+adb shell pm disable-user --user 0 com.mobisystems.editor.office_registered
+adb shell pm disable-user --user 0 com.android.inputmethod.pinyin         # teclado chinês
+adb shell pm disable-user --user 0 com.android.printspooler
+adb shell pm disable-user --user 0 com.uv.droid.uota                      # atualizador de terceiros
+adb shell pm disable-user --user 0 com.uv.droid.uotaback
+
+# Animações mais rápidas
+adb shell settings put global window_animation_scale 0.5
+adb shell settings put global transition_animation_scale 0.5
+adb shell settings put global animator_duration_scale 0.5
+```
+
+> **Cuidado com `pm uninstall --user 0` em app que veio da Play Store:** ele remove de vez.
+> Aconteceu comigo com o Downloader durante os testes; foi só reinstalar pela Play, mas se for
+> experimentar, faça `adb pull` do APK antes.
+
+Depois de reiniciar (`adb reboot`), confira se o adware não voltou e se os apps que você usa
+abrem normalmente. Aqui veio a **segunda surpresa**: o projetor ligou com a **tela toda preta**.
+O registro do sistema mostrou que ele mesmo tinha aberto a **entrada HDMI 1** no boot, e não
+havia nada ligado nela. A causa não era a limpeza: era a opção **"Entrada na inicialização"**
+do menu do fabricante (em Outros ajustes). Ajuste-a para a tela inicial. No momento, um
+`adb shell input keyevent HOME` resolve.
+
+## Passo 5 · O launcher próprio
+
+**Por que não usar um launcher pronto?** Medi no aparelho:
+
+| Launcher | Memória |
+|---|---|
+| Original do fabricante | 87 a 101 MB |
+| Projectivy (bonito, sem anúncios) | 88 MB |
+| **Início** (este repositório) | **57 a 71 MB** |
+
+O Projectivy é ótimo, mas pesa o mesmo que o do fabricante. Trocar um pelo outro tira o adware do
+caminho, mas não libera memória. Então escrevi um do zero, em Kotlin, **sem nenhuma biblioteca**
+(nem AndroidX), para cortar o peso que um app de TV comum carrega sem usar.
+
+Antes do código vieram protótipos em HTML de várias disposições: estilo Projectivy, Apple TV,
+menu lateral e macOS. A escolhida foi a do macOS. A especificação de cada versão está em
+[docs/superpowers/specs](docs/superpowers/specs) e o plano de implementação em
+[docs/superpowers/plans](docs/superpowers/plans).
+
+**O que o Início tem:**
+
+| | |
+|---|---|
+| **Barra de menu de vidro** | "Início" com o menu do launcher, Bluetooth, Wi-Fi, Central de Controle e data e hora. Tudo navegável pelo controle |
+| **Dock de vidro** | Até 8 favoritos fixos. O ícone em foco cresce 30% e os vizinhos se afastam, como no Mac. Um app novo nunca entra sozinho |
+| **Todos os apps** | Grade em páginas, ponto azul em app recém-instalado, menu para adicionar ao Dock |
+| **Central de Controle** | Volume de verdade (← →), foco automático, keystone, zoom, projeção, som, fontes, o desligamento programado do próprio projetor e todos os ajustes |
+| **Calendário** | Mês inteiro na barra, como no macOS |
+| **Clima** | Open-Meteo, sem conta e sem chave. Cidade detectada pela internet na primeira vez ou escolhida numa busca |
+| **Papel de parede** | Degradês próprios ou fotos mandadas do computador, com troca automática a cada 1, 3, 6 horas ou 1 dia |
+| **Continuar assistindo** | Junta a lista "Ver a seguir" do Android (neste projetor só a Pluto e o Crunchyroll publicam) com o que o próprio Início anota enquanto YouTube, Netflix e Spotify tocam, pela sessão de mídia (precisa do acesso a notificações, ver o CHANGELOG da 1.5). No máximo 2 cartões por app e 1 de música; episódio terminado sai sozinho; segurar OK tira uma série de vez. OK abre direto no episódio quando o app informa um link, senão abre o app |
+| **Descanso de tela** | No estilo da tela de bloqueio do macOS: data e hora grandes, widgets de clima e do último episódio, fotos com zoom lento desenhado 20 vezes por segundo (o olho não vê diferença, e o processador trabalha uns 30% menos) |
+| **Ícones** | Ícones antigos (logo sobre fundo branco) passam a preencher o quadrado com a própria cor, como no iPhone |
+| **Mouse aéreo** | O item sob o ponteiro ganha o foco, com a lupa do Dock, como passar o mouse no Mac. O tremor da mão parada não rouba o foco de quem usa as setas, e a roda rola as fileiras |
+| **Pouca memória** | Quando o Android avisa que a memória está acabando e a tela inicial está escondida, ela solta o papel de parede e as capas (no teste: de 76 MB para 37 MB) e recarrega na volta |
+| **Tela de emergência** | Se o Início fechar sozinho 3 vezes em 5 minutos, abre uma tela simples com "Tentar de novo", os Ajustes do Android e a lista de apps. Sem ela, com o launcher do fabricante desativado, o projetor ficaria sem tela inicial |
+
+O que ele **não** faz, de propósito: nada roda em segundo plano. Sem serviço, sem sincronização,
+sem vídeo de fundo. Com a tela parada, o processador fica em 0%.
+
+## Passo 6 · Tornar o launcher a tela padrão (a parte mais difícil)
+
+Em um Android normal, basta instalar o launcher, apertar Início e escolher "Sempre". **Neste
+firmware não funcionou**, e entender o porquê levou um tempo:
+
+1. O botão Início não abre a tela padrão do Android. Ele abre uma tela intermediária do
+   fabricante, `com.newlink.provision/.FallbackHome`.
+2. Essa tela lê uma chave própria, `settings global nl_curr_home_launcher`, e abre o app que
+   estiver nela, pela categoria `LAUNCHER` (e não `HOME`).
+3. O launcher do fabricante **regrava essa chave toda vez que roda**. Mudar a chave com ele aberto
+   não adianta.
+
+O que resolveu:
+
+```bash
+# 1. O launcher precisa declarar também a categoria LAUNCHER (o Início já declara, veja o AndroidManifest)
+# 2. Parar o launcher do fabricante antes de mudar a chave
+adb shell am force-stop com.zeasn.launcher.projector
+adb shell settings put global nl_curr_home_launcher br.gui.inicio
+adb shell cmd package set-home-activity br.gui.inicio/.home.HomeActivity
+# 3. Depois de testar bem o novo, desativar o do fabricante (foi ele que instalou o adware)
+adb shell pm disable-user --user 0 com.zeasn.launcher.projector
+```
+
+Para voltar atrás, os comandos estão em [ALTERACOES.md](ALTERACOES.md), itens 10 e 12.
+
+## Passo 7 · Pluto TV travando
+
+A Pluto TV demorava para abrir e engasgava ao navegar. Medi com
+[scripts/medir-pluto.sh](scripts/medir-pluto.sh) e descobri duas causas:
+
+- **O app ficou pesado.** A versão 17.x, de setembro de 2026, foi refeita sobre a base do app da
+  Paramount+. Segundo uma [análise das avaliações da Play Store](https://unstar.app/blog/pluto-tv-update-cant-change-channels-mute-button-reviews-2026),
+  as reclamações triplicaram nos dias seguintes a essa atualização.
+- **O fabricante fecha os apps à força.** O gerenciador de memória do firmware
+  (`com.sstar.systemcontrol`) força o fechamento de quem sai da frente. Por isso a Pluto quase
+  sempre abre do zero.
+
+O que resolveu: voltar para a **5.65.0-leanback**, a última versão feita para TV antes do
+redesenho, e compilá-la por completo. **A assinatura digital foi conferida peça por peça**
+contra a da versão instalada pela Play Store antes de instalar:
+
+```bash
+apksigner verify --print-certs base.apk     # o SHA-256 do certificado tem que ser igual ao da versão da Play
+adb uninstall tv.pluto.android               # voltar de versão exige desinstalar
+adb install-multiple base.apk split_config.armeabi_v7a.apk split_config.pt.apk split_config.en.apk split_config.xhdpi.apk
+adb shell cmd package compile -m speed -f tv.pluto.android
+```
+
+| Pluto TV (compilada por completo) | Quadros travados | 90% dos quadros em até |
+|---|---|---|
+| 17.2, tela inicial | 22% a 55% | 150 ms a 4,9 s |
+| 5.65 para TV, guia de canais | 11% a 13% | 26 a 38 ms |
+
+O tempo de abertura não mudou (cerca de 19 s até o vídeo tocar): isso é limite do aparelho. A
+navegação, sim. A 5.65 pede uma conta gratuita da Pluto. A Play Store pode atualizar o app
+sozinha de volta para a 17.x; [scripts/trocar-pluto.sh](scripts/trocar-pluto.sh) troca entre as
+duas. **Não incluí os APKs da Pluto no repositório**: baixe de uma fonte que publica a assinatura
+(eu usei o APKMirror) e confira antes de instalar.
+
+---
+
+## Bônus · A TV da avó: o mesmo método numa TCL, com uma tela para pessoa idosa
+
+Depois do projetor, veio a TV da minha avó: uma TCL com Android TV 11 que ela tinha parado de usar porque
+travava demais. Mesmo método (diagnóstico só de leitura, limpeza reversível, launcher próprio), outro objetivo: não
+um macOS na sala, e sim **a tela mais simples possível para uma pessoa idosa**, que só usa setas, OK, Voltar e
+volume. Tudo está em [`tv-tcl/`](tv-tcl).
+
+| Antes: tela do Google | Depois: a tela nova |
+|---|---|
+| ![Tela inicial do Google na TCL: banner de propaganda, cinco abas e fileiras de filmes](docs/capturas/tv-antes-google.webp) | ![Tela nova: saudação, data, relógio, clima e três botões grandes (Globoplay, Pluto TV e YouTube)](docs/capturas/tv-depois-inicio.webp) |
+
+<p align="center">
+  <img src="docs/capturas/tv-todos-os-apps.webp" width="640" alt="Todos os apps: botões grandes; os fixos na tela inicial têm a etiqueta Na tela inicial">
+</p>
+
+**O aparelho:** TCL placa C06, Android TV 11 "versão de usuário" (sem root), MediaTek MT5867 de 32 bits, 940 MB de
+memória, interface em 1280x720 e armazenamento 80% cheio.
+
+| | De fábrica | Depois |
+|---|---|---|
+| Memória livre (reiniciada e parada 2 min) | 297 MB | **444 MB** |
+| Tela inicial | Google: 157 MB, banner de propaganda, 5 abas | **22 MB**, 3 botões grandes |
+| Armazenamento livre | 515 MB | 1,1 GB |
+| Sistema | julho de 2022 | novembro de 2025 (atualização oficial da TCL) |
+
+**A tela nova** ([`tv-tcl/launcher`](tv-tcl/launcher), Kotlin sem bibliotecas, como o Início):
+
+- saudação que muda com a hora ("Bom dia", "Boa tarde", "Boa noite", com o nome da pessoa, configurável em
+  `strings.xml`), data por extenso, relógio grande e clima;
+- de 1 a 6 apps em botões grandes: até 4 numa fileira, 5 ou 6 em duas fileiras de 3; foco com borda branca grossa;
+- "Todos os apps" embaixo: OK abre; **segurar OK** fixa ou tira da tela inicial. É por ali que quem cuida da TV
+  escolhe o que a pessoa vê;
+- feita para quem se confunde: o segundo OK de um aperto duplo é ignorado (abria as Configurações, que vêm
+  selecionadas primeiro), qualquer seta devolve o foco se ele sumir, e as peças do fabricante que precisam ficar
+  no sistema somem da lista;
+- a mesma tela de emergência do Início, para o caso de ela cair 3 vezes seguidas.
+
+**A limpeza** ([`tv-tcl/ALTERACOES.md`](tv-tcl/ALTERACOES.md), cada mudança com o comando para desfazer, e
+[`tv-tcl/scripts/reverter.sh`](tv-tcl/scripts/reverter.sh) para desfazer tudo): 18 pacotes desativados, entre eles
+Chromecast, busca por voz, recomendações, Alexa e extras da TCL; tela do Google desativada; Play Store sem
+atualização automática. O [`desativar.sh`](tv-tcl/scripts/desativar.sh) da TV recusa sozinho o que derrubaria a
+imagem, o controle ou a tela inicial.
+
+**Para quem estiver com ela:** [`tv-tcl/INSTRUCOES.md`](tv-tcl/INSTRUCOES.md), uma folha curta (ligar, assistir, o
+que fazer se travar) e uma parte técnica para quem cuida.
+
+<details>
+<summary><strong>O que só a TCL ensinou</strong></summary>
+
+<br>
+
+- **A Netflix de TV fica pré-carregada:** 114 MB ocupados sem ninguém abrir. Não precisou desinstalar:
+  `cmd appops set com.netflix.ninja RUN_ANY_IN_BACKGROUND ignore` mais `cmd appops write-settings`. Ela continua
+  abrindo em uns 2 s quando escolhida e não volta sozinha depois de reiniciar.
+- **A Play Store troca a versão leve pela pesada.** A Pluto TV 5.65 (a mesma do Passo 7) virou 17.3 minutos depois
+  do login da conta Google, antes de eu desligar a atualização automática. Desligue antes de instalar.
+- **Remover a atualização de um app do sistema reativa o app.** `pm uninstall-system-updates` libera espaço, mas
+  devolve o app ao estado de fábrica, ligado. Desative de novo logo depois.
+- **O atualizador da TCL religa a Alexa a cada reinício** (`com.tcl.ttvs`, serviço `OverSeasAppShow`). Ela não fica
+  rodando nem aparece na tela; deixei assim em vez de brigar com o atualizador.
+- **Os apps da TCL "têm" permissão de entrada de vídeo sem usar:** rodam com a identidade do sistema e herdam a
+  permissão. O `desativar.sh` olha só as permissões que o app pede de verdade.
+- **O `screencap` da TCL escreve avisos antes da imagem**, e o PNG sai corrompido. Salve no aparelho
+  (`screencap -p /sdcard/t.png`) e copie com `adb pull`.
+- **A atualização do sistema precisa de espaço** (801 MB, com 738 livres). Limpar os dados da tela do Google e as
+  atualizações dos apps já desativados abriu a folga.
+- **Teste por ADB engana em dois pontos.** Cada `adb shell input keyevent` leva quase 1 s, então dois OKs em comandos
+  separados não simulam um aperto duplo (mande os dois num comando só). E conferir a tela antes de cada tecla: num
+  teste, as teclas caíram dentro das Configurações.
+
+</details>
+
+## Bônus 2 · A TV da mãe: tela de smart TV completa na mesma TCL
+
+Mesmo modelo da TV da avó, outra pessoa: minha mãe usa bem o sistema do Google, o problema era a lentidão. Aqui a
+tela não é a mais simples possível, e sim **uma tela de smart TV completa** (no jeito das LG e Samsung), leve.
+Tudo está em [`tv-tcl-mae/`](tv-tcl-mae).
+
+| Antes: tela do Google | Depois: a tela nova |
+|---|---|
+| ![Tela inicial do Google na TCL: destaque de propaganda do Prime Video, apps favoritos e fileiras de filmes](docs/capturas/tv-mae-antes-google.webp) | ![Tela nova: foto de fundo, saudação, relógio, clima, quatro atalhos, Continuar assistindo e faixa de apps](docs/capturas/tv-mae-depois-inicio.webp) |
+
+| | De fábrica | Depois |
+|---|---|---|
+| Memória livre (reiniciada e parada 2 min) | 300 MB | **440 MB** |
+| Tela inicial | Google: 163 MB | **33 MB** (com a foto de fundo) |
+
+**A tela nova** ([`tv-tcl-mae/launcher`](tv-tcl-mae/launcher), Kotlin sem bibliotecas):
+
+- foto de fundo que troca de hora em hora. As fotos não vêm no app: ficam numa pasta do aparelho, mandadas com
+  [`enviar-fotos.sh`](tv-tcl-mae/scripts/enviar-fotos.sh), já no tamanho da tela (1280x720) e em JPEG qualidade 95;
+- saudação com o nome (configurável em `strings.xml`), relógio, data e clima;
+- 4 atalhos no canto: Entrada (abre o painel de entradas da própria TCL), Wi-Fi, Bluetooth e Ajustes;
+- **Continuar assistindo** com até 4 cartões, no máximo 2 por app, com capa, progresso e "faltam X min";
+- faixa de até 8 apps e "Todos os apps", onde **segurar OK** fixa ou tira da faixa.
+
+**A limpeza** ([`tv-tcl-mae/ALTERACOES.md`](tv-tcl-mae/ALTERACOES.md), cada mudança com o comando para desfazer, e
+[`reverter.sh`](tv-tcl-mae/scripts/reverter.sh) para desfazer tudo): Chromecast, busca por voz, descanso de tela do
+Google e extras da TCL desativados; tela do Google desativada; Netflix sem rodar em segundo plano; apps que ela não
+usava desinstalados. A Play Store ficou com atualização automática de propósito: aqui não há versão leve a proteger.
+
+<details>
+<summary><strong>O que o Continuar assistindo ensinou</strong></summary>
+
+<br>
+
+A fileira lê a lista "Ver a seguir" do Android, que cada app de streaming preenche. Os dados que chegam enganam:
+
+- **A Globoplay carimba a lista inteira com a hora em que sincroniza**, não com a hora em que algo foi assistido, e
+  põe prévias com o ponto zerado. A tela só mostra o que tem progresso ou o que foi aberto por ela.
+- **O YouTube não atualiza a hora nem o ponto de um vídeo revisto.** A tela anota a hora quando um cartão é aberto e,
+  para o que é escolhido dentro do app, lê o título da sessão de mídia (a mesma que o controle de mídia usa). Isso
+  exige o acesso a notificações (`cmd notification allow_listener`), que custou uns 10 MB: no Android 11 não há
+  filtro para não receber as notificações.
+- **A Netflix 13.2 não grava nada na lista desta TV**, nem com o segundo plano liberado e o sinal
+  `INITIALIZE_PROGRAMS` enviado à mão.
+- **A TCL bloqueia serviços de apps comuns** (`TclAppBoot`: "callee_does't_have_OP_AUTO_START_permission"). Libera
+  com `cmd appops set <pacote> APP_AUTO_START allow` e `cmd appops write-settings`, e vale depois de reiniciar.
+- **O `adb shell` não lê essa lista** ("No result found"): para ver o que cada app publica, só registrando de dentro
+  de um app com a permissão.
+- **Fotos de fundo em JPEG qualidade 75 mostram blocos** em céus e degradês escuros. Mesmo na tela de 1280x720 vale
+  gerar em qualidade 95 sem subamostragem de cor; o arquivo continua pequeno (80 a 320 KB).
+
+</details>
+
+---
+
+## Diário de bordo: tudo que deu errado
+
+<details>
+<summary><strong>Os 6 cliques do vídeo e os 7 cliques do Android não existiam no menu</strong></summary>
+
+<br>
+
+O tutorial que me inspirou era de outro projetor (Touyinger Q13W), em que o atalho é clicar 6
+vezes no nome do aparelho. No Bettdow, o menu é do fabricante e não tem "Número da versão".
+Solução no [Passo 1](#passo-1--ativar-o-adb-quando-o-menu-do-fabricante-esconde-tudo).
+
+</details>
+
+<details>
+<summary><strong>O Activity Launcher não aparece na Play Store da TV</strong></summary>
+
+<br>
+
+A Play de TV filtra apps que não declaram suporte a TV. Um launcher de terceiros mostrou o ícone
+"Configurações", mas ele abria a tela do fabricante. O caminho foi o Downloader baixando o
+Activity Launcher direto do F-Droid.
+
+</details>
+
+<details>
+<summary><strong>Tela preta depois de reiniciar</strong></summary>
+
+<br>
+
+O projetor ligou num retângulo preto. Não era defeito: o próprio sistema abriu a entrada HDMI 1
+no boot (opção "Entrada na inicialização"). Um `adb shell input keyevent HOME` trouxe a tela de
+volta, e o ajuste certo é feito no menu do fabricante.
+
+</details>
+
+<details>
+<summary><strong>Remover o Downloader removeu de vez</strong></summary>
+
+<br>
+
+`pm uninstall --user 0` num app da Play Store não é só "esconder": removeu. Bastou reinstalar
+pela Play. Desde então, `adb pull` do APK vem antes de qualquer remoção.
+
+</details>
+
+<details>
+<summary><strong>O launcher novo não virava a tela padrão</strong></summary>
+
+<br>
+
+O `set-home-activity` do Android era ignorado. A tela intermediária do fabricante lê uma chave
+própria e o launcher dele a regrava sempre que roda. Detalhes no
+[Passo 6](#passo-6--tornar-o-launcher-a-tela-padrão-a-parte-mais-difícil).
+
+</details>
+
+<details>
+<summary><strong>Degradês com faixas visíveis</strong></summary>
+
+<br>
+
+O projetor desenha em 16 bits por padrão (RGB_565) e os degradês ficavam listrados. Fundos e fotos
+passaram a ser gerados em cor cheia (ARGB_8888). Os degradês são calculados em meia resolução e
+ampliados, o que mantém a memória baixa sem faixas.
+
+</details>
+
+<details>
+<summary><strong>O teste automático quase desconectou o controle Bluetooth</strong></summary>
+
+<br>
+
+Uma sequência de teclas mandada às cegas pelo ADB foi parar no menu do controle remoto, com
+"desconectar" em destaque. Nada foi apertado ali, mas desde então todo OK dos testes passa por
+[scripts/qa-seguro.sh](scripts/qa-seguro.sh), que só aperta se a tela for do launcher e o item em
+foco for o esperado.
+
+</details>
+
+<details>
+<summary><strong>O fabricante fechava o meu launcher</strong></summary>
+
+<br>
+
+Aberto direto pelo componente (`am start -n`) logo depois de um `force-stop`, o launcher era
+fechado à força pelo gerenciador de memória do fabricante (`com.sstar.systemcontrol`) e o
+Android mostrava o último app usado. Aberto pelo caminho do botão Início, ele fica numa lista de
+proteção. Os scripts passaram a abrir sempre pelo `intent` HOME.
+
+</details>
+
+<details>
+<summary><strong>Memória crescendo durante a noite</strong></summary>
+
+<br>
+
+A revisão de código encontrou: a cada troca automática de papel de parede, o esmaecimento
+guardava a foto anterior dentro da nova. Em uma noite, seriam dezenas de megabytes. Agora o
+esmaecimento parte só da camada de cima e, ao terminar, sobra só a foto nova.
+
+</details>
+
+<details>
+<summary><strong>Boruto aparecendo duas vezes no "Continuar assistindo"</strong></summary>
+
+<br>
+
+A Pluto publicou o mesmo episódio duas vezes, com título, capa e link diferentes (formato antigo e
+novo do app). O único ponto em comum era o código do episódio dentro dos endereços. A launcher
+agora junta entradas do mesmo app que compartilham esse código e mostra só a mais recente.
+
+</details>
+
+<details>
+<summary><strong>A Pluto ignorava o link do episódio</strong></summary>
+
+<br>
+
+Com o app já aberto, ele recebia o link e ficava na tela em que estava. Abrindo numa tarefa nova
+(`FLAG_ACTIVITY_CLEAR_TASK`), ele processa o link e vai direto ao player, no ponto em que parou.
+
+</details>
+
+<details>
+<summary><strong>Timer para desligar: o atalho que eu não usei</strong></summary>
+
+<br>
+
+Dava para desligar o projetor por conta própria explorando uma permissão mal configurada do
+serviço de energia do fabricante. Descartei: contornar a proteção do sistema não é algo que um
+launcher deve fazer. O bloco "Timer para desligar" abre a tela oficial de desligamento
+programado do projetor.
+
+</details>
+
+<details>
+<summary><strong>O botão "Liberar memória" que não liberava nada</strong></summary>
+
+<br>
+
+A Central de Controle tinha um "Liberar memória" que fechava os apps parados e mostrava quanto voltou
+("Liberados 288 MB"). Um dos projetos que inspiraram a versão 1.3 diz para nunca ter isso, então medi
+com [scripts/avaliar-liberar-memoria.sh](scripts/avaliar-liberar-memoria.sh), depois de usar a Pluto:
+
+| | Livre ao voltar | Logo depois | 2 minutos depois | Reabrir a Pluto |
+|---|---|---|---|---|
+| Sem o botão | 371 MB | 371 MB | 387 MB | 2,0 s |
+| Com o botão | 324 MB | 393 MB | 383 MB | 1,9 s |
+
+O botão liberava uns 70 MB na hora, mas em 2 minutos o próprio Android liberava a mesma coisa sozinho, e o
+app reabria no mesmo tempo. Uma rodada de cada, mas a direção é clara. Tirei o botão.
+
+</details>
+
+<details>
+<summary><strong>A Central de Controle que só funcionava com o mouse</strong></summary>
+
+<br>
+
+Para o clique do mouse fora de um painel fechá-lo, marquei o painel como clicável. Desde o Android 8, uma
+view clicável vira focável sozinha: as setas do controle passaram a parar no painel inteiro, sem
+selecionar nenhum item, e só o mouse aéreo funcionava. Resolveu marcar o painel como não focável.
+Neste firmware há outro detalhe: o clique do mouse liga o "modo de toque" do Android, que apaga o foco até
+alguém apertar uma seta.
+
+</details>
+
+<details>
+<summary><strong>Netflix com o erro -1007, e o atalho escondido que virava as setas em volume</strong></summary>
+
+<br>
+
+A Netflix que vem de fábrica (8.87, de abril de 2025) passou a mostrar "Não foi possível acessar
+o serviço Netflix (-1007)". Rede e DNS estavam certos: o servidor recusava a versão antiga.
+Atualizei para a 9.89 (APKMirror, mesmo certificado da de fábrica). A versão para TV
+(`com.netflix.ninja`) não serve: este projetor não tem certificação da Netflix, e ela trava ou
+diz que o aparelho não é compatível.
+
+A 9.89 é a versão de celular e não desenha foco. Pior: o firmware tem um ajuste escondido no
+`framework.jar` que simula o foco na Netflix procurando botões por IDs fixos da 8.87. Na 9.89 ele
+se perde e as setas do controle passam a mudar o volume. Ele liga pela propriedade
+`sys.nl.netflix.simulate.focus.control`, lida quando a base dos apps inicia. O que resolveu de
+verdade foi usar o mouse aéreo do controle, que dispensa o foco.
+
+</details>
+
+<details>
+<summary><strong>HBO Max e Stremio: funcionaram, e eu desinstalei</strong></summary>
+
+<br>
+
+A HBO Max para TV é recusada pelo servidor (o mesmo problema de certificação). A de celular
+7.0.0.82 funciona com o mouse aéreo, em 768x384 por causa da proteção de vídeo básica (Widevine
+L3); a 7.14 trava na escolha de perfil e a 6.10 é recusada. O Stremio instala pela Play Store
+sem drama. Mas os dois voltavam a rodar sozinhos sem ninguém abrir, por gatilhos de inicialização
+e notificação: uns 46 MB ocupados o tempo todo num aparelho que trabalha com 250 MB livres. Como
+eu não ia usar, desinstalei. App instalado e parado só ocupa armazenamento; o problema é app que
+acorda sozinho.
+
+</details>
+
+---
+
+## Adaptar para o seu aparelho
+
+O tutorial vale para qualquer Android TV ou projetor Android. O que muda de aparelho para aparelho:
+
+| O que | Onde mudar |
+|---|---|
+| Pacotes do fabricante a desativar | Seu diagnóstico (Passo 3). Os nomes do meu estão em [ALTERACOES.md](ALTERACOES.md) |
+| Atalhos da Central de Controle (keystone, zoom, foco) | [`Shortcuts.kt`](launcher/app/src/main/java/br/gui/inicio/data/Shortcuts.kt): cada atalho tenta uma ação padrão do Android e depois a tela do fabricante. Descubra as suas com `adb shell cmd package query-activities` |
+| Tela padrão | Passo 6. Em aparelhos sem a tela intermediária do fabricante, o `set-home-activity` sozinho resolve |
+| Nome no descanso de tela | `DEVICE_NAME` em [`ScreensaverView.kt`](launcher/app/src/main/java/br/gui/inicio/home/ScreensaverView.kt) |
+| IP do projetor nos scripts | Variável `DEV=IP:5555` ou o argumento de cada script |
+
+## Compilar e instalar o launcher
+
+```bash
+cd launcher
+cp keystore.properties.example keystore.properties   # e preencha (veja abaixo)
+./gradlew :app:testDebugUnitTest                       # 127 testes, sem aparelho
+./gradlew :app:assembleRelease
+adb install -r app/build/outputs/apk/release/app-release.apk
+```
+
+A chave de assinatura é sua: crie uma vez e **guarde uma cópia**. Sem ela, para atualizar o
+launcher é preciso desinstalar antes.
+
+```bash
+keytool -genkeypair -v -keystore inicio.jks -alias inicio -keyalg RSA -keysize 2048 -validity 10000
+```
+
+Só quer experimentar? `./gradlew :app:assembleDebug` gera um APK de teste assinado
+automaticamente, em `app/build/outputs/apk/debug/`.
+
+**Requisitos do launcher:** Android 12 ou mais novo (minSdk 31), tela 16:9. As medidas são
+pensadas para 1920x1080 e escalam para outras resoluções.
+
+## Scripts
+
+| Script | O que faz |
+|---|---|
+| [`scripts/reverter.sh`](scripts/reverter.sh) | Desfaz tudo: reativa apps, devolve o launcher do fabricante, volta a Pluto da Play |
+| [`scripts/enviar-wallpaper.sh`](scripts/enviar-wallpaper.sh) | Recorta uma foto em 1920x1080 no computador e manda para o launcher |
+| [`scripts/medir-launcher.sh`](scripts/medir-launcher.sh) | O launcher como ele é usado: abrir do zero, voltar de um app, fluidez nas setas, processador parado e memória estável |
+| [`scripts/desativar.sh`](scripts/desativar.sh) | Desativa um app com segurança: recusa quem fornece o HDMI (e o processo onde ele roda), a tela inicial e o sistema |
+| [`scripts/auditar-privacidade.sh`](scripts/auditar-privacidade.sh) | Só leitura: assistente de voz, quem pode usar e quem usou microfone e localização, telemetria e acessos especiais |
+| [`scripts/conferir.sh`](scripts/conferir.sh) | Confere se a limpeza continua de pé depois de atualização ou reset; `--corrigir` reaplica |
+| [`scripts/sem-segundo-plano.sh`](scripts/sem-segundo-plano.sh) | Lista os apps rodando sem estar na tela e impede um app de rodar em segundo plano, sem desinstalar |
+| [`scripts/achar-projetor.sh`](scripts/achar-projetor.sh) | Acha o projetor na rede quando o IP muda |
+| [`scripts/avaliar-liberar-memoria.sh`](scripts/avaliar-liberar-memoria.sh) | Compara memória livre e tempo de reabrir um app com e sem fechar os apps parados |
+| [`scripts/medir-pluto.sh`](scripts/medir-pluto.sh) | Abertura e quadros travados da Pluto TV ao navegar |
+| [`scripts/trocar-pluto.sh`](scripts/trocar-pluto.sh) | Alterna a Pluto entre a versão leve para TV e a da Play Store |
+| [`scripts/qa-seguro.sh`](scripts/qa-seguro.sh) | Funções de teste por ADB que só apertam OK se a tela e o item em foco forem os esperados |
+
+**Se aparecer uma atualização do sistema:** os atualizadores do fabricante estão desativados, de propósito (a
+atualização vem do mesmo fabricante que entregou o aparelho com adware). Para atualizar, reative os dois, atualize
+pelo menu do fabricante e depois rode `scripts/conferir.sh --corrigir`, que reaplica o que a atualização desfizer.
+O passo a passo está no [ALTERACOES.md](ALTERACOES.md#se-aparecer-uma-atualização-do-sistema).
+
+**Auditoria de privacidade (29/10/2026):** nenhum assistente de voz, nenhum app de telemetria do Google, e só o
+YouTube usou o microfone (busca por voz). Um leitor de notificações configurado de fábrica aponta para um app que
+nem existe no aparelho. O descanso de tela do fabricante tinha internet, localização e permissão para desligar o
+aparelho; como o Início tem o próprio descanso, ele foi desativado. Detalhes no [ALTERACOES.md](ALTERACOES.md#auditoria-de-privacidade-29102026-scriptsauditar-privacidadesh-só-leitura).
+
+## Decisões que não são óbvias
+
+<details>
+<summary><strong>Nenhuma biblioteca, nem AndroidX</strong></summary>
+
+<br>
+
+Cada biblioteca soma memória na abertura de um app que fica aberto o dia inteiro. A interface
+inteira usa só as Views do Android. O APK final tem cerca de 2 MB.
+
+</details>
+
+<details>
+<summary><strong>Vidro sem desfoque ao vivo</strong></summary>
+
+<br>
+
+Desfoque em tempo real custa processamento a cada quadro. O papel de parede é desfocado **uma vez**,
+em 1/8 do tamanho, e cada painel de vidro só recorta o pedaço que fica atrás dele.
+
+</details>
+
+<details>
+<summary><strong>Nada em segundo plano</strong></summary>
+
+<br>
+
+Clima, "Continuar assistindo" e troca de fundo só trabalham quando a tela inicial aparece. A foto
+da vez da troca automática é calculada pelo relógio (`instante / intervalo`, módulo o número de
+fotos), sem nenhum processo marcando tempo.
+
+</details>
+
+<details>
+<summary><strong>A tela inicial não pode cair</strong></summary>
+
+<br>
+
+Uma launcher que trava deixa o aparelho sem tela. Todo trabalho fora da tela passa por
+`Guard.run`, que transforma qualquer erro (inclusive falta de memória) num valor de reserva e
+registra no log.
+
+</details>
+
+<details>
+<summary><strong>O link do episódio só abre o app que o publicou</strong></summary>
+
+<br>
+
+O "Continuar assistindo" executa links vindos de outros apps. Um link que aponte para outro app,
+ou para telas internas da própria launcher, é recusado, e o cartão abre o app de origem.
+
+</details>
+
+<details>
+<summary><strong>Capas guardadas, e gravadas de forma atômica</strong></summary>
+
+<br>
+
+As capas dos episódios vêm da internet só na primeira vez. Depois a fileira aparece em menos de
+meio segundo. Cada capa é baixada para um temporário, recortada e só então renomeada: se o
+processo morrer no meio, não fica imagem pela metade no cache.
+
+</details>
+
+<details>
+<summary><strong>Ícone antigo vira quadrado cheio, ícone adaptativo fica como está</strong></summary>
+
+<br>
+
+A launcher amostra 12 pontos da borda do ícone. Se a borda é opaca (Pluto, Crunchyroll), o ícone
+ocupa o quadrado inteiro e o que sobrar ganha a cor dele. Se é transparente (Play Store), o logo
+fica centralizado sobre o branco. Assim, app instalado depois também fica bonito sem ajuste manual.
+
+</details>
+
+## Testes
+
+127 testes da lógica pura, sem aparelho e sem emulador:
+
+```bash
+cd launcher && ./gradlew :app:testDebugUnitTest
+```
+
+Eles defendem decisões, não só o caminho feliz:
+
+- a troca de foto por horário dá o mesmo resultado em qualquer aparelho e não precisa de processo
+  rodando
+- a tecla que acorda do descanso é consumida inteira, inclusive quando segurada
+- relógio que volta no tempo conta como clima velho
+- o mesmo episódio publicado duas vezes, com título e capa diferentes, aparece uma vez só
+- link de episódio para outro app é recusado
+- à noite o clima não diz "Predomínio de sol"
+- o ponteiro parado sobre um ícone não puxa o foco de volta depois que as setas o levaram para outro
+- 3 quedas em 5 minutos abrem a tela de emergência; quedas antigas e relógio que volta no tempo não contam
+
+No aparelho, cada versão teve um roteiro escrito antes do teste e executado com capturas:
+[docs/qa](docs/qa).
+
+## Como foi construído
+
+Comecei a partir de um vídeo em que alguém otimizava o próprio projetor com a ajuda do
+[Claude Code](https://claude.com/claude-code), e fiz o mesmo: o Claude Code rodou os comandos ADB,
+escreveu e testou o launcher e mediu cada versão no aparelho, enquanto eu decidia o que manter, o
+design e o que valia o risco.
+
+O processo seguiu uma ordem fixa: diagnóstico só de leitura, aprovação antes de qualquer
+alteração, protótipos antes do código, especificação, testes antes da implementação, revisão de
+código independente e roteiro de testes no aparelho. Os documentos de cada etapa estão neste
+repositório:
+
+| Documento | O que tem |
+|---|---|
+| [RELATORIO-DIAGNOSTICO.md](RELATORIO-DIAGNOSTICO.md) | Estado do aparelho antes de qualquer mudança |
+| [ALTERACOES.md](ALTERACOES.md) | Cada alteração, com o comando usado e o de volta |
+| [RELATORIO-FINAL.md](RELATORIO-FINAL.md) | Antes e depois, com as medições |
+| [CHANGELOG.md](CHANGELOG.md) | Versões 1.0, 1.1 e 1.2 do launcher |
+| [docs/superpowers](docs/superpowers) | Especificações e plano de implementação |
+| [docs/qa](docs/qa) | Roteiros e resultados dos testes no aparelho |
+
+## Ainda não existe
+
+Fotos pelo pendrive, Dock que se reorganiza pelo uso, tema claro, outras resoluções além de 16:9 e
+suporte a Android anterior ao 12.
+
+## Créditos e avisos
+
+- Ideias da versão 1.3 (foco pelo mouse aéreo, aviso de pouca memória e volta automática quando o launcher
+  cai) vieram da leitura de dois projetos parecidos:
+  [free-my-tv](https://github.com/simbasjungles/free-my-tv) e
+  [cleanyourtv](https://github.com/Gathin23/cleanyourtv). O código daqui foi escrito do zero.
+- Fonte [Inter](https://rsms.me/inter/), de Rasmus Andersson, licença SIL OFL 1.1
+  ([docs/LICENCA-INTER.txt](docs/LICENCA-INTER.txt)).
+- Clima: [Open-Meteo](https://open-meteo.com). Cidade pelo IP: [GeoJS](https://www.geojs.io).
+- Projeto pessoal, sem relação com Bettdow, Apple, Pluto TV ou qualquer marca citada. Os nomes
+  aparecem só para descrever o aparelho e os apps.
+- Mexer no seu aparelho é por sua conta. Tudo aqui foi feito sem root e é reversível, mas leia
+  cada comando antes de rodar.
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
+ 
+===== CHANGELOG.md ===== 
+# Changelog
+
+## Início 1.5.2 (03/11/2026)
+- Continuar assistindo com o SmartTube (YouTube sem anúncios): ele informa o código do vídeo, então o cartão abre o vídeo no SmartTube no ponto em que parou, com barra de progresso (o YouTube oficial só abria o app).
+- Segunda linha do cartão só com o canal: o SmartTube manda "Canal • 2 mi de visualizações • há 4 dias", e visualizações e data envelhecem no cartão. Vale também para o que já estava anotado.
+
+## Início 1.5.1 (03/11/2026)
+- Ícone do S0undTV (cliente de Twitch) com o "S" menor: o desenho ia de borda a borda do quadrado.
+
+## Início 1.5 (03/11/2026)
+- Continuar assistindo com YouTube, Netflix e Spotify. Neste projetor esses apps não publicam na lista "Ver a seguir" do Android (conferido no banco do sistema: só a Pluto e, depois do login, o Crunchyroll). O Início passa a anotar o que toca, pelo que cada app informa ao sistema enquanto toca (a mesma sessão de mídia que o controle usa): título, segunda linha (canal, artista, "P1:E1 - Capítulo 1"), imagem e ponto em que parou. Conta só depois de 30 s tocando, para prévias e trailers não virarem cartão. Precisa do acesso a notificações (`cmd notification allow_listener br.gui.inicio/br.gui.inicio.data.PlayingListener`); o filtro do manifesto não deixa chegar notificação nenhuma. Medido: 63 a 64 MB contra 55 a 60 MB da 1.4.
+- No máximo 2 cartões por app; música fica com 1, o da última que tocou, sem barra de progresso nem "faltam X min".
+- Episódio que chegou ao fim (menos de 2 min para acabar) sai da fileira, venha de onde vier: o Crunchyroll publicava um episódio já terminado.
+- Segurar OK (ou a tecla Menu) num cartão: "Abrir" ou "Remover do Continuar assistindo", que tira a série de vez. Os apps não dizem de qual perfil é o item, e o Crunchyroll publicou o que foi visto no perfil de outra pessoa.
+- A fileira é refeita quando algo novo é anotado com a tela aberta, e uma mudança que chega durante uma leitura não se perde.
+- YouTube, Netflix e Spotify abrem o app (nenhum informa um código que dê para abrir de fora); Pluto e Crunchyroll seguem abrindo direto no episódio.
+
+### Scripts
+- `enviar-wallpaper.sh`: fotos em JPEG qualidade 95 com a cor em resolução cheia (era 85 com a cor reduzida, e contornos e céus perdiam nitidez).
+
+## Início 1.4 (29/10/2026)
+- Descanso de tela mais leve: o zoom lento das fotos é desenhado 20 vezes por segundo, e não a cada quadro da tela. A foto anda menos de 1 pixel por passo, então o visual é o mesmo. Medido no projetor: 657 para 439 quadros em 22 s; processador do launcher de 19,8% para 13,9% e do compositor de tela de 11,2% para 7,9%.
+- Central de Controle: as setas do controle voltaram a funcionar. Desde a 1.3, o painel (que passou a ser clicável, para o clique fora fechá-lo) virava focável sozinho, e as setas paravam nele inteiro, sem selecionar item nenhum. Só o mouse aéreo funcionava. O mesmo valia para os outros painéis.
+- Central de Controle sem "Liberar memória": medido no projetor, o botão liberava uns 70 MB na hora, mas em 2 minutos o próprio Android liberava a mesma coisa sozinho (387 MB livres sem o botão, 383 MB com ele) e a Pluto reabria no mesmo tempo (2,0 s contra 1,9 s). A promessa ("Liberados 288 MB") não se sustentava. Sai também a permissão de fechar apps.
+- Central de Controle sem "Modo de imagem", a pedido do dono. Ficam 8 blocos, 4 fileiras de 2.
+- Descanso de tela: uma foto que ainda carregava quando o descanso parou e voltou entrava no descanso novo e as trocas passavam a acontecer no dobro da velocidade. Agora cada descanso só aceita as próprias fotos.
+
+### Scripts
+- `achar-projetor.sh`: acha o projetor na rede pelo modelo, porque o roteador pode trocar o IP quando ele religa. Os outros scripts usam ele quando não recebem endereço.
+- `conferir.sh`: confere se a limpeza continua de pé (adware fora, apps desativados, Início como tela padrão, animações em 0,5x); `--corrigir` reaplica o que mudou. Útil depois de atualização de firmware ou reset.
+- `sem-segundo-plano.sh`: lista os apps rodando sem estar na tela e impede um app de rodar em segundo plano sem desinstalar (`cmd appops ... RUN_ANY_IN_BACKGROUND ignore`, gravado para valer depois de reiniciar).
+- `medir-launcher.sh` mede o uso real: abertura do zero e volta de um app pelo botão Início (mediana), fluidez nas setas (quadros travados e percentis), processador com a tela parada e memória 2 minutos depois, sem deixar o descanso de tela entrar na medida.
+- `avaliar-liberar-memoria.sh`: compara, depois de usar um app, a memória livre e o tempo para reabrir com e sem fechar os apps parados (foi o que mostrou que o botão não ajudava).
+- `desativar.sh`: desativa um app com segurança. Recusa quem fornece entrada de vídeo (o HDMI roda dentro de `com.sstar.systemcontrol`, o gerenciador de memória do fabricante), a tela inicial e as peças do sistema, e pede confirmação para quem tem permissão de entrada de vídeo.
+- `auditar-privacidade.sh`: só leitura. Assistente de voz, quem pode usar e quem usou microfone e localização, telemetria conhecida e acessos especiais.
+- Correções da revisão: `qa-seguro.sh` acha o projetor também quando carregado com `source`; o localizador tem tempo limite (uma conexão antiga podia travar tudo) e desconecta o que não for o projetor; `conferir.sh` diz "sem conexão" (saída 2) em vez de acusar diferenças falsas; `reverter.sh` e `medir-pluto.sh` param se não acharem o projetor; `medir-launcher.sh` aceita o jeito antigo de chamar.
+
+## Início 1.3 (29/10/2026)
+- Mouse aéreo: o item sob o ponteiro ganha o foco (com a lupa e a legenda do Dock), em todas as telas do Início. O tremor da mão parada sobre um ícone não rouba o foco de quem anda com as setas: depois de usar as setas, o ponteiro só volta a mandar quando anda de verdade. Neste firmware o clique do mouse liga o "modo de toque", que apaga o foco; o ponteiro agora o devolve. A roda do mouse rola a fileira de papéis de parede. Campos de texto só ganham foco no clique, para o teclado não abrir sozinho.
+- Descanso de tela: mexer o mouse de verdade (60 px ou mais) ou clicar acorda; o tremor do controle parado, não. O clique que acorda não abre o app escondido embaixo (antes abria). Mexer o mouse na tela inicial também adia o descanso.
+- Painéis (menu Início, Central de Controle, calendário, menu de um app): com o painel aberto, clicar fora dele fecha o painel, em vez de abrir o que está atrás.
+- Aviso de pouca memória do Android: com outro app na frente, a tela inicial solta o papel de parede e as capas e recarrega na volta. Uma carga que termina com a tela escondida não ocupa memória de novo. No teste, o Início caiu de 61 MB para 32 MB com outro app aberto, e a volta continuou instantânea.
+- Proteção contra quedas: se o Início fechar sozinho 3 vezes em 5 minutos, abre uma tela de emergência simples (só peças do Android) com "Tentar a tela inicial de novo", "Ajustes do Android" e a lista de apps. Ela abre uma vez só (o botão Início não empilha outras) e se fecha quando você sai para um app. Se ela mesma cair, o projetor abre os Ajustes do Android. Antes, como o launcher do fabricante está desativado, o projetor ficaria sem tela inicial.
+
+## Início 1.2 (26/10/2026)
+- Fileira "Continuar assistindo" com o que você estava vendo na Pluto TV, Crunchyroll e YouTube (lista "Ver a seguir" do Android TV): capa, progresso, temporada, episódio e quanto falta. OK abre direto no episódio, no ponto em que parou. A Netflix deste aparelho não publica nessa lista.
+- Capas guardadas no aparelho: depois da primeira vez, a fileira aparece em menos de meio segundo.
+- Relógio e data no canto superior esquerdo e clima no direito, alinhados com a fileira.
+- Ícones: apps com ícone antigo (logo sobre fundo branco) passam a preencher o quadrado inteiro com a própria cor (Pluto TV, Crunchyroll, Miracast, Gerenciador); N da Netflix em tamanho médio. Vale também para apps instalados depois.
+- Descanso de tela no estilo da tela de bloqueio do macOS: data e hora grandes no alto, widgets de clima e do último episódio, "Projetor do Gui" no rodapé. OK sai do descanso e abre o episódio; as outras teclas só voltam.
+- À noite o clima diz "Predomínio de céu limpo" em vez de "Predomínio de sol".
+- Novas permissões: ler a lista "Ver a seguir" (`READ_EPG_DATA` e `READ_TV_LISTINGS`).
+- Ícone da Pluto TV 5.x com o logo inteiro (o "tv" saía cortado).
+- Ícones da HBO Max e do Stremio sem cortes: o logo da HBO encostava nas bordas e o losango do Stremio saía cortado nas pontas.
+- "Continuar assistindo" mostra no máximo 4 blocos: um 5º sairia cortado na borda da tela e o foco iria para fora dela.
+- Central de Controle: bloco "Liberar memória", que fecha os apps parados em segundo plano (nunca a tela inicial, o sistema ou o projetor) e mostra quanto voltou. No teste, a memória livre foi de 176 MB para 343 MB. Bom para usar antes de abrir apps pesados como HBO Max e Stremio.
+- Descanso de tela: nova opção de 2 minutos parado (menu Início > Descanso de tela). Ele só aparece na tela inicial, nunca dentro de um app.
+
+## Início 1.1 (26/10/2026)
+- Widget de clima abaixo do relógio (Open-Meteo, sem conta). Cidade detectada pela internet na primeira vez; "Cidade do clima…" no menu Início para buscar outra.
+- Papel de parede que troca sozinho entre as fotos enviadas (a cada 1, 3 ou 6 horas, ou 1 vez por dia), com esmaecimento.
+- Descanso de tela estilo Apple TV após 5 min parado (fotos com zoom lento, relógio e clima). Ajustável no menu: desligado, 5, 10, 15 ou 30 min.
+- Central de Controle com volume de verdade (← →) e o bloco "Timer para desligar", que abre o "Desligamento programado" do projetor.
+- Correções da revisão da 1.0: foco volta ao Dock, Bluetooth atualizado, fotos minúsculas, panoramas, EXIF, preferências corrompidas, mover no Dock, páginas de Todos os apps.
+- Nova permissão: internet (só para o clima).
+- Correções da revisão final: a troca de papel de parede não acumula mais as fotos anteriores na memória; o clima busca em fila própria (sem internet de verdade, o Dock não fica vazio) e espera 10 min depois de uma falha; segurar uma tecla para sair do descanso não move o foco; o botão Início sai do descanso; trocar de cidade durante a busca não mostra o clima da anterior.
+
+## Início 1.0 (26/10/2026)
+- Tela inicial estilo macOS: relógio grande, barra de menu de vidro navegável, Dock de vidro com favoritos e atalhos.
+- Todos os apps (Launchpad) com páginas, ponto azul em app novo e menu de contexto.
+- Central de Controle (foco, keystone, zoom, modo de imagem, projeção, som, fontes, ajustes) e calendário.
+- Organizar Dock, papel de parede (degradês, fotos incluídas, fotos enviadas pelo computador).
+- Sem internet, sem serviços em segundo plano, uma única permissão.
+ 
+===== ALTERACOES.md ===== 
+# Registro de alterações | Projetor Bettdow 1073
+
+Para desfazer tudo: `scripts/reverter.sh` (ou os comandos individuais abaixo).
+
+## 26/10/2026, etapa 2 (aprovada pelo dono do aparelho)
+
+| # | Alteração | Comando aplicado | Como desfazer |
+|---|---|---|---|
+| 1 | Removido adware `com.android.media.module.services` | `adb uninstall com.android.media.module.services` | `adb install backup/apk/com.android.media.module.services/base.apk` |
+| 2 | Removido `com.android.docks` (já vinha desativado) | `adb uninstall com.android.docks` | `adb install backup/apk/com.android.docks/base.apk` |
+| 3 | Desativada loja do fabricante | `pm disable-user --user 0 zeasn.open.technical.tv.store` | `pm enable zeasn.open.technical.tv.store` |
+| 4 | Desativado OfficeSuite | `pm disable-user --user 0 com.mobisystems.editor.office_registered` | `pm enable com.mobisystems.editor.office_registered` |
+| 5 | Desativado teclado chinês | `pm disable-user --user 0 com.android.inputmethod.pinyin` | `pm enable com.android.inputmethod.pinyin` |
+| 6 | Desativado serviço de impressão | `pm disable-user --user 0 com.android.printspooler` | `pm enable com.android.printspooler` |
+| 7 | Desativado atualizador de firmware | `pm disable-user --user 0 com.uv.droid.uota` e `com.uv.droid.uotaback` | `pm enable` nos dois |
+| 8 | Animações em 0.5x | `settings put global {window,transition}_animation_scale 0.5` e `animator_duration_scale 0.5` | mesmos comandos com `1.0` |
+
+Hashes SHA-256 dos APKs salvos:
+- `com.android.media.module.services`: `146cf9897933ce6c2771cf5a1363387c30930f2a02fcd043b14507b384d95638`
+- `com.android.docks`: `2a0cf5bbc68318925e68dedaf6b5b30e7ad58ab59dbe75c56eb4225859e2434b`
+
+## Verificação logo após aplicar
+
+- Os dois apps removidos não aparecem mais em `pm list packages`.
+- Os 6 desativados aparecem em `pm list packages -d`. Nenhum processo `uota` rodando.
+- YouTube, Netflix, Crunchyroll, Pluto TV, Projectivy, Play Store e Gboard continuam ativos. Gboard segue como teclado padrão.
+- `MemAvailable`: 140 MB antes (com 3 apps abertos), 233 MB depois. Não é uma comparação justa; a medição definitiva será feita após reiniciar.
+
+## 26/10/2026, launcher Início
+
+| # | Alteração | Comando aplicado | Como desfazer |
+|---|---|---|---|
+| 9 | Instalado o launcher Início 1.0 (`br.gui.inicio`) | `adb install apk/Inicio-1.0.apk` | `adb uninstall br.gui.inicio` |
+| 10 | Início como tela padrão (feito pelo ADB). Neste firmware o botão Início abre `com.newlink.provision/.FallbackHome`, que lê `settings global nl_curr_home_launcher` e abre MAIN+LAUNCHER do pacote | `cmd package set-home-activity br.gui.inicio/.home.HomeActivity` e `settings put global nl_curr_home_launcher br.gui.inicio` (o launcher do fabricante regrava essa chave quando roda, por isso foi encerrado antes com `am force-stop`) | `settings put global nl_curr_home_launcher com.zeasn.launcher.projector` e `cmd package set-home-activity com.zeasn.launcher.projector/com.zeasn.launcher.ui.WelcomeActivity` |
+| 11 | Downloader (`com.esaba.downloader`) removido por engano durante os testes | `pm uninstall --user 0 com.esaba.downloader` | reinstalar pela Play Store |
+| 12 | Launcher do fabricante desativado (foi quem instalou o adware; com ele ativo, regrava `nl_curr_home_launcher`) | `pm disable-user --user 0 com.zeasn.launcher.projector` | `pm enable com.zeasn.launcher.projector` (e os comandos da linha 10) |
+
+| 13 | Launcher Início atualizado para a 1.1 (clima, descanso de tela, troca de fundo, volume, timer). Nova permissão: internet | `adb install -r apk/Inicio-1.1.apk` | `adb install -r -d apk/Inicio-1.0.apk` (volta para a 1.0) |
+| 14 | Launcher Início atualizado para a 1.2 (Continuar assistindo, ícones, relógio à esquerda, descanso estilo macOS). Novas permissões: `READ_EPG_DATA` e `READ_TV_LISTINGS` (concedida pelo próprio firmware na instalação) | `adb install -r apk/Inicio-1.2.apk` | `adb install -r -d apk/Inicio-1.1.apk` (volta para a 1.1) |
+| 15 | Pluto TV compilada por completo (antes: só a parte mais usada). Navegação com menos travadas (quadros travados de 37-55% para 22-47%); abertura igual, uns 12 s | `cmd package compile -m speed -f tv.pluto.android` | `cmd package compile -m speed-profile -f tv.pluto.android` (atualização da Pluto pela Play Store também desfaz) |
+| 16 | Projectivy Launcher (`com.spocky.projengmenu` 4.72, da Play Store) desinstalado a pedido do dono: a Início faz o que ele fazia | `adb uninstall com.spocky.projengmenu` | reinstalar pela Play Store |
+| 17 | Pluto TV trocada da 17.2.0 (Play Store, base do app da Paramount+) pela 5.65.0-leanback (feita para TV, de antes do redesenho de setembro de 2026), baixada do APKMirror com assinatura oficial conferida (`29946c49…e96c`) e compilada por completo. Guia de canais: 11-13% de quadros travados contra 22-55% na 17.2. Pede conta grátis da Pluto | `scripts/trocar-pluto.sh leve` | `scripts/trocar-pluto.sh atual` (cópia da 17.2 em `backup/apk`) |
+| 18 | Netflix de fábrica (8.87, de abril de 2025, em `/system/app`) parou de abrir com o erro -1007 ("Não foi possível acessar o serviço Netflix"): rede e DNS ok, o servidor recusava a versão antiga. Atualizada para a 9.89.0 (APKMirror, mesmo certificado oficial da de fábrica para Android até 12: `363863…4e6b`). A Netflix para TV (`com.netflix.ninja` 13.2.1) foi testada e descartada: trava no motor de vídeo neste aparelho | `adb install -r netflix-9.89.0.apk` | `adb uninstall com.netflix.mediaclient` (remove só a atualização e volta para a 8.87 de fábrica) |
+
+Nota sobre a Netflix (27/10/2026): a 9.89 é a versão de celular e não desenha foco. O firmware tem um ajuste escondido no `framework.jar` (`ViewRootImpl$ViewPostImeInputStage`, log "NetFilx Hook") que simula o foco e guia as setas, mas procura os botões por IDs fixos da 8.87; na 9.89 ele se perde e as setas viram volume. O ajuste liga pela propriedade `sys.nl.netflix.simulate.focus.control` (padrão ligado, lida quando a base dos apps inicia; `setprop ... false` + reiniciar a base desliga até o próximo boot). As versões para TV (`com.netflix.ninja` 13.2.1 trava; 8.3.11 dá "não é compatível com seu dispositivo (-13)") não servem: o projetor não tem certificação da Netflix. Solução adotada: usar a Netflix com o mouse aéreo do controle.
+
+| 19 | Stremio 1.12.0 (`com.stremio.one`) instalado pela Play Store e logado na conta do dono (os addons vêm da conta). Usa ~110 MB de memória | Play Store | `adb uninstall com.stremio.one` |
+| 20 | HBO Max: a Play Store do projetor diz "device isn't compatible". A versão para TV (`com.wbd.stream` 7.14.0.69, APKMirror) instala mas fica presa na abertura: o servidor responde vazio ao `bootstrap` (aparelho sem certificação). Ficou a versão de celular 7.14.0.530 (APKMirror, mesmo certificado `619cbb…73a8` nas 35 partes), para usar com o mouse aéreo | `adb install-multiple base.apk split_config.armeabi_v7a.apk split_config.pt.apk split_config.en.apk split_config.xhdpi.apk` | `adb uninstall com.wbd.stream` |
+| 21 | HBO Max de celular 7.14.0.530 travava na escolha de perfil (app pesado demais: 145 MB, quadros pulados) e a 6.10.2.2 é recusada ("É hora de atualizar"). Ficou a 7.0.0.82 (APKMirror, certificado `619cbb…73a8`): entra no perfil, toca vídeo e som (testado com A Casa do Dragão). Qualidade limitada a 768x384 pela proteção de vídeo básica do projetor (Widevine L3). A Play Store pode atualizar sozinha para a 7.14 | `adb install-multiple -r` da 7.0.0.82 | `adb uninstall com.wbd.stream` |
+| 22 | HBO Max (`com.wbd.stream` 7.0.0.82) e Stremio (`com.stremio.one` 1.12.0) desinstalados a pedido do dono, que não vai usá-los. Mesmo sem abrir, os dois voltavam a rodar sozinhos (gatilhos de inicialização e de notificação): ~36 MB da HBO e ~10 MB do servidor do Stremio ocupados o tempo todo | `adb uninstall com.wbd.stream` e `adb uninstall com.stremio.one` | Stremio pela Play Store; HBO pelo caminho da linha 21 |
+| 23 | Launcher Início atualizado para a 1.3 (mouse aéreo, aviso de pouca memória, tela de emergência após 3 quedas em 5 minutos). Sem permissão nova | `adb install -r apk/Inicio-1.3.apk` | `adb install -r -d apk/Inicio-1.2.apk` (volta para a 1.2) |
+| 24 | Launcher Início atualizado para a 1.4 (descanso de tela desenhado a 20 quadros por segundo, setas de volta na Central de Controle, sem "Liberar memória" e sem "Modo de imagem"). Sai a permissão `KILL_BACKGROUND_PROCESSES` | `adb install -r apk/Inicio-1.4.apk` | `adb install -r -d apk/Inicio-1.3.apk` |
+| 25 | Descanso de tela do fabricante (`com.newlink.screensaver`) desativado: tinha internet, localização, desligar o aparelho e alterar configurações protegidas, e o Início já tem o próprio descanso. Conferido depois: HDMI registrado e a tela de Fontes abre | `scripts/desativar.sh com.newlink.screensaver` | `adb shell pm enable com.newlink.screensaver` |
+| 26 | Launcher Início atualizado para a 1.5: o Continuar assistindo passa a mostrar YouTube, Netflix e Spotify, que não publicam na lista do Android neste projetor (só a Pluto e, depois do login, o Crunchyroll publicam). Um serviço do Início lê o que toca (sessão de mídia: título, segunda linha, imagem e ponto) e anota em `files/tocados.txt`; o filtro do manifesto não deixa chegar notificação nenhuma. Episódio terminado sai da fileira; segurar OK num cartão tira a série de vez (o Crunchyroll publica o perfil de outra pessoa sem dizer qual é). Medido: 63 a 64 MB contra 55 a 60 MB da 1.4. O `auditar-privacidade.sh` passa a listar o Início como leitor de notificações | `adb install -r apk/Inicio-1.5.apk` e `cmd notification allow_listener br.gui.inicio/br.gui.inicio.data.PlayingListener` | `cmd notification disallow_listener br.gui.inicio/br.gui.inicio.data.PlayingListener` e `adb install -r -d apk/Inicio-1.4.apk` |
+| 27 | S0undTV 1.5.10 (`com.s0und.s0undtv`), cliente de Twitch nativo para Android TV, no lugar do app oficial (a Play Store entrega a versão de celular, que travava). APK do GitHub do autor (github.com/S0und/S0undTV, release v1.5.10x, SHA-256 `6dec7096…5e70`), assinado por Ferenc Gyenezs (certificado `3561f1eb…b632`). Atualiza-se sozinho. Pede para iniciar com o aparelho (aviso de streamer ao vivo): conferir se fica rodando escondido | `adb install S0undTV_v1.5.10_143_standalone.apk` | `adb uninstall com.s0und.s0undtv` |
+| 28 | S0undTV sem segundo plano: subia sozinho cerca de 1 min depois de ligar o projetor (cerca de 80 MB), para conferir quem entrou ao vivo e para estatística de uso. Bloqueado a pedido do dono; continua abrindo normal, sem o aviso de streamer ao vivo. Conferido: depois do Home ficava só na fila de apps recentes, sem serviço próprio | `scripts/sem-segundo-plano.sh bloquear com.s0und.s0undtv` | `scripts/sem-segundo-plano.sh liberar com.s0und.s0undtv` |
+| 29 | Launcher Início 1.5.1: ícone do S0undTV com o "S" menor (ia de borda a borda) | `adb install -r apk/Inicio-1.5.1.apk` | `adb install -r -d apk/Inicio-1.5.apk` |
+| 30 | Instalados para teste, todos do GitHub do autor com a assinatura conferida, versão 32 bits (armeabi-v7a): SmartTube 32.68 (`org.smarttube.stable`, YouTube sem anúncios), TV Bro 2.1.6 (`com.phlox.tvwebbrowser`, navegador; versão sem o motor do Firefox, usa o WebView do sistema), Aerial Views 1.8.5 (`com.neilturner.aerialviews`, só instalado: o descanso do sistema continua o de antes; qualidade ajustada para 1080p H.264, o padrão HEVC HDR não roda neste chip) e LeanKey 6.1.31 (`org.liskovsoft.androidtv.rukeyboard`, instalado mas o teclado continua o do Google). Capturas em `docs/capturas-apps/` (.webp aqui) | `adb install <apk>` | `adb uninstall <pacote>` |
+| 31 | Aerial Views e LeanKey desinstalados depois do teste: o dono preferiu o descanso do Início (relógio, fotos, episódio para continuar; o Aerial Views baixa vídeo sem parar) e o teclado do Google para TV, que já é bom. Ficam SmartTube e TV Bro | `adb uninstall com.neilturner.aerialviews` e `org.liskovsoft.androidtv.rukeyboard` | reinstalar os APKs da linha 30 |
+| 32 | SmartTube sem segundo plano: subia sozinho no boot e ficava parado com cerca de 64 MB. Bloqueado como o S0undTV; conferido que continua abrindo normal, com a conta | `scripts/sem-segundo-plano.sh bloquear org.smarttube.stable` | `scripts/sem-segundo-plano.sh liberar org.smarttube.stable` |
+| 33 | Launcher Início 1.5.2: o cartão do SmartTube abre o vídeo no ponto em que parou (conferido: abriu em 90 s, onde estava anotado) e mostra só o canal na segunda linha | `adb install -r apk/Inicio-1.5.2.apk` | `adb install -r -d apk/Inicio-1.5.1.apk` |
+| 34 | SmartTube no lugar do YouTube: no Dock, na mesma posição (preferência `dock` do Início), e o YouTube de fábrica (`com.google.android.youtube.tv`) desativado, não desinstalado. O cartão dele sai do Continuar assistindo sozinho | `pm disable-user --user 0 com.google.android.youtube.tv` | `pm enable com.google.android.youtube.tv` e trocar o ícone de volta segurando OK no Dock |
+
+Nota (29/10/2026): conferido que nenhum pacote desativado fornece entrada de vídeo. O HDMI vem de `com.sstar.tv.inputservice` (ativo). Os atualizadores `com.uv.droid.uota` e `uotaback` têm a permissão `TV_INPUT_HARDWARE`, mas não registram entrada nenhuma.
+
+## Se aparecer uma atualização do sistema
+
+Os atualizadores do fabricante (`com.uv.droid.uota` e `uotaback`) estão desativados, então o projetor não baixa
+atualização sozinho. Foi de propósito: a atualização vem de um servidor do fabricante, o mesmo que entregou o
+aparelho com adware. Se um dia quiser atualizar:
+
+1. Reativar: `adb shell pm enable com.uv.droid.uota` e `adb shell pm enable com.uv.droid.uotaback`.
+2. Atualizar pelo menu de atualização do fabricante e deixar o projetor reiniciar.
+3. Rodar `scripts/conferir.sh`. Ele aponta o que a atualização desfez (adware de volta, apps reativados, outra
+   tela padrão, animações). `scripts/conferir.sh --corrigir` reaplica tudo, inclusive desativa os atualizadores
+   de novo.
+4. Testar o HDMI (Central de Controle > Fontes) e o botão Início.
+
+## Auditoria de privacidade (29/10/2026, `scripts/auditar-privacidade.sh`, só leitura)
+
+- Nenhum assistente de voz, nenhum administrador do aparelho, nenhum app de telemetria do Google instalado.
+- Microfone: só o YouTube usou (busca por voz). Play Store, Crunchyroll, Netflix e o teclado têm a permissão,
+  sem uso registrado.
+- Leitor de notificações configurado: `com.siliconworks.firmware`, que nem está instalado. Resto inofensivo de
+  fábrica.
+- Descanso de tela do fabricante (`com.newlink.screensaver`): tem internet, localização, desligar o aparelho e
+  alterar configurações protegidas, e está configurado como descanso do sistema. Na prática não roda: o sistema
+  só o chamaria ao dormir, e a tela nunca dorme (`screen_off_timeout` no máximo). Desativado mesmo assim (linha 25),
+  a pedido do dono: permissões demais para um app que não é usado.
+
+O launcher do fabricante continua instalado, mas desativado. Conferido após reiniciar: a tela padrão continua sendo o Início.
+ 
+===== launcher\settings.gradle.kts ===== 
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "Inicio"
+include(":app")
+ 
+===== launcher\build.gradle.kts ===== 
+plugins {
+    id("com.android.application") version "8.13.2" apply false
+    id("org.jetbrains.kotlin.android") version "2.2.20" apply false
+}
+ 
+===== launcher\gradle.properties ===== 
+org.gradle.jvmargs=-Xmx2g -Dfile.encoding=UTF-8
+kotlin.code.style=official
+android.nonTransitiveRClass=true
+ 
+===== launcher\app\build.gradle.kts ===== 
+import java.util.Properties
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
+android {
+    namespace = "br.gui.inicio"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "br.gui.inicio"
+        minSdk = 31
+        targetSdk = 34
+        versionCode = 8
+        versionName = "1.5.2"
+    }
+
+    signingConfigs {
+        create("release") {
+            val file = rootProject.file("keystore.properties")
+            if (file.exists()) {
+                val p = Properties().apply { file.inputStream().use { load(it) } }
+                storeFile = rootProject.file(p.getProperty("storeFile"))
+                storePassword = p.getProperty("storePassword")
+                keyAlias = p.getProperty("keyAlias")
+                keyPassword = p.getProperty("keyPassword")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            signingConfig = signingConfigs.getByName("release")
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+kotlin {
+    compilerOptions { jvmTarget.set(JvmTarget.JVM_17) }
+}
+
+dependencies {
+    testImplementation("junit:junit:4.13.2")
+    // org.json já vem no Android; nos testes da JVM é preciso a implementação de verdade.
+    testImplementation("org.json:json:20240303")
+}
+ 
+===== launcher\app\src\main\AndroidManifest.xml ===== 
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 1.1: widget de clima (Open-Meteo) e detecção da cidade na primeira vez. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 1.2: ler a lista "Ver a seguir" que os apps de streaming publicam (nível normal, sem pedido na tela). -->
+    <uses-permission android:name="com.android.providers.tv.permission.READ_EPG_DATA" />
+    <!-- Sem esta (confirmada na tela uma vez), o Android só mostra a cada app o que ele mesmo publicou. -->
+    <uses-permission android:name="android.permission.READ_TV_LISTINGS" />
+    <!-- Central de Controle > Liberar memória: fecha só apps parados (nível normal, sem pedido na tela). -->
+
+    <uses-feature android:name="android.software.leanback" android:required="false" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+
+    <!-- Visibilidade de pacotes sem QUERY_ALL_PACKAGES: só apps abríveis e as telas do fabricante. -->
+    <queries>
+        <provider android:authorities="android.media.tv" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+        </intent>
+        <package android:name="com.zhiying.settings" />
+        <package android:name="com.zhiying.autofocus" />
+        <package android:name="com.newlink.source" />
+        <package android:name="com.android.tv" />
+        <package android:name="com.android.tv.settings" />
+        <package android:name="com.android.vending" />
+        <package android:name="com.zeasn.launcher.projector" />
+        <!-- Ações usadas pelos atalhos: continuam visíveis mesmo se uma atualização mudar o pacote que as atende. -->
+        <intent><action android:name="android.settings.SETTINGS" /></intent>
+        <intent><action android:name="android.settings.SOURCE" /></intent>
+        <intent><action android:name="android.settings.WIFI_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.BLUETOOTH_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.DATE_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.SOUND_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.PROJECTION" /></intent>
+        <intent><action android:name="android.intent.action.FOUR_POINT" /></intent>
+        <intent><action android:name="android.intent.action.Scale" /></intent>
+        <intent><action android:name="com.zhiying.PICTUREMODE" /></intent>
+        <intent><action android:name="com.zhiying.AUTO_FOCUS" /></intent>
+        <intent><action android:name="android.settings.OTHER_SETTINGS" /></intent>
+    </queries>
+
+    <application
+        android:name=".InicioApp"
+        android:allowBackup="false"
+        android:banner="@drawable/banner"
+        android:icon="@drawable/ic_app"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.Inicio">
+
+        <activity
+            android:name=".home.HomeActivity"
+            android:clearTaskOnLaunch="true"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|uiMode"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:resumeWhilePausing="true"
+            android:screenOrientation="landscape"
+            android:stateNotNeeded="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+            <!-- A tela intermediária do fabricante (com.newlink.provision/.FallbackHome) abre o launcher escolhido
+                 procurando MAIN + LAUNCHER no pacote; sem esta entrada ela volta para o launcher de fábrica. -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".apps.AllAppsActivity" android:exported="false" android:screenOrientation="landscape" />
+        <activity android:name=".settings.DockEditorActivity" android:exported="false" android:screenOrientation="landscape" />
+        <activity android:name=".settings.WallpaperActivity" android:exported="false" android:screenOrientation="landscape" />
+        <activity
+            android:name=".settings.CityActivity"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:windowSoftInputMode="adjustPan|stateVisible" />
+        <!-- Emergência: aberta pela tela inicial depois de 3 quedas em 5 minutos. -->
+        <activity
+            android:name=".rescue.RescueActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:screenOrientation="landscape" />
+
+        <!--
+            Vê o que toca nos apps (sessão de mídia) para o Continuar assistindo. O filtro deixa passar só
+            notificações de conversa, que um projetor não tem: o serviço não recebe notificação nenhuma.
+        -->
+        <service
+            android:name=".data.PlayingListener"
+            android:exported="true"
+            android:label="Continuar assistindo"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.notification.default_filter_types"
+                android:value="conversations" />
+        </service>
+    </application>
+</manifest>
+ 
+===== launcher\app\src\main\java\br\gui\inicio\home\HomeActivity.kt ===== 
+package br.gui.inicio.home
+
+import android.app.Activity
+import android.graphics.drawable.BitmapDrawable
+import android.graphics.Bitmap
+import android.graphics.drawable.TransitionDrawable
+import android.os.Handler
+import android.os.Looper
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.content.pm.PackageManager
+import android.graphics.Color
+import android.os.Bundle
+import android.util.Log
+import android.view.Gravity
+import android.view.KeyEvent
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.TextView
+import android.widget.Toast
+import br.gui.inicio.apps.AllAppsActivity
+import br.gui.inicio.core.ClockFormat
+import br.gui.inicio.core.Guard
+import br.gui.inicio.core.MemoryTrim
+import br.gui.inicio.core.PointerWake
+import br.gui.inicio.core.NewAppsTracker
+import br.gui.inicio.core.Options
+import br.gui.inicio.core.City
+import br.gui.inicio.core.Screensaver
+import br.gui.inicio.core.WakeKey
+import br.gui.inicio.core.WatchNextItem
+import br.gui.inicio.core.WatchNextList
+import br.gui.inicio.core.WeatherSchedule
+import br.gui.inicio.data.PlayedStore
+import br.gui.inicio.data.WatchNextRepository
+import br.gui.inicio.data.WeatherRepository
+import br.gui.inicio.settings.CityActivity
+import br.gui.inicio.rescue.CrashLog
+import br.gui.inicio.rescue.RescueActivity
+import br.gui.inicio.core.WallpaperChoice
+import br.gui.inicio.data.AppEntry
+import br.gui.inicio.data.AppRepository
+import br.gui.inicio.data.Prefs
+import br.gui.inicio.data.ShortcutResolver
+import br.gui.inicio.data.Shortcuts
+import br.gui.inicio.settings.DockEditorActivity
+import br.gui.inicio.settings.WallpaperActivity
+import br.gui.inicio.ui.CalendarPanel
+import br.gui.inicio.ui.ControlCenterPanel
+import br.gui.inicio.ui.GlassDrawable
+import br.gui.inicio.ui.GlassSource
+import br.gui.inicio.ui.Glyph
+import br.gui.inicio.ui.IconFactory
+import br.gui.inicio.ui.MenuEntry
+import br.gui.inicio.ui.MenuPanel
+import br.gui.inicio.ui.PanelHost
+import br.gui.inicio.ui.PointerFocus
+import br.gui.inicio.ui.Theme
+import br.gui.inicio.ui.invalidateTree
+import br.gui.inicio.wallpaper.WallpaperLoader
+import java.time.LocalDate
+import java.time.LocalDateTime
+import java.util.concurrent.ExecutorService
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+
+/** Tela inicial estilo macOS. Nada roda com ela oculta: receptores ligados em onStart e desligados em onStop. */
+class HomeActivity : Activity() {
+    private lateinit var prefs: Prefs
+    private lateinit var repo: AppRepository
+    private lateinit var shortcuts: ShortcutResolver
+    private lateinit var loader: WallpaperLoader
+    private lateinit var root: FrameLayout
+    private lateinit var wallpaperView: ImageView
+    private lateinit var clock: ClockView
+    private lateinit var menuBar: MenuBarView
+    private lateinit var dock: DockView
+    private lateinit var tooltip: TextView
+    private lateinit var panels: PanelHost
+    private lateinit var status: StatusMonitor
+    private val io: ExecutorService = Executors.newSingleThreadExecutor()
+    /** Rede do clima em fila própria: DNS sem resposta não segura o Dock nem o papel de parede. */
+    private val net: ExecutorService = Executors.newSingleThreadExecutor()
+    /** Capas do "Continuar assistindo" em fila própria, para não esperar atrás do clima. */
+    private val media: ExecutorService = Executors.newSingleThreadExecutor()
+    private lateinit var watchNext: WatchNextRepository
+    private lateinit var watchRow: WatchNextRow
+    private var loadedChoice: WallpaperChoice? = null
+    private var dockLoaded = false
+    private lateinit var weatherView: WeatherView
+    private lateinit var weather: WeatherRepository
+    private lateinit var screensaver: ScreensaverView
+    private val main = Handler(Looper.getMainLooper())
+    private val startScreensaver = Runnable { enterScreensaver() }
+    private var weatherLoading = false
+    private var watchLoading = false
+    /** Algo novo foi anotado durante uma leitura: lê de novo ao terminar, senão a mudança se perderia. */
+    private var watchPending = false
+    private var watchCards: List<WatchNextCard> = emptyList()
+    private var postersLoading = false
+    private val posterFailedAt = java.util.concurrent.ConcurrentHashMap<String, Long>()
+    /** Espera cada capa com prazo; o download roda em [posterIo], onde uma conexão presa não segura as próximas. */
+    private val posterWait: ExecutorService = Executors.newSingleThreadExecutor()
+    private val posterIo: ExecutorService = Executors.newCachedThreadPool()
+    private var weatherAttemptMs = 0L
+    private var weatherAttemptCity: City? = null
+    /** Telas abertas pelo menu "Início" devolvem o foco ao Dock na volta (e não à barra). */
+    private var returnFocusToDock = false
+    /** A tecla que tirou do descanso de tela é consumida inteira (descer e subir), para não abrir nada por engano. */
+    private val wakeKey = WakeKey()
+    private val pointer = PointerFocus()
+    private val pointerWake = PointerWake()
+    /** Movimento do mouse fora do descanso: só adia o descanso depois de andar de verdade, não com o tremor. */
+    private val pointerActivity = PointerWake()
+    /** O clique que acordou do descanso é engolido inteiro, até soltar o botão, para não abrir o que está embaixo. */
+    private var swallowTouch = false
+    /** Entre onStart e onStop: com a tela à vista, o aviso de pouca memória não solta nada. */
+    private var visible = false
+
+    private val timeReceiver = object : BroadcastReceiver() {
+        override fun onReceive(c: Context, i: Intent) = tick()
+    }
+    private val packageReceiver = object : BroadcastReceiver() {
+        override fun onReceive(c: Context, i: Intent) = refreshApps()
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        // Caiu 3 vezes em 5 minutos: não tenta de novo, abre a tela de emergência (que não usa nada daqui).
+        if (CrashLog.shouldRescue(this)) {
+            // Se a própria tela de emergência caiu, vai direto para os Ajustes do Android.
+            val rescue = if (CrashLog.rescueFailed(this)) Intent(android.provider.Settings.ACTION_SETTINGS) else Intent(this, RescueActivity::class.java)
+            startActivity(rescue.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+            finish()
+            return
+        }
+        CrashLog.homeOpened(this)
+        Theme.init(this)
+        prefs = Prefs(this)
+        repo = AppRepository(this)
+        shortcuts = ShortcutResolver(this)
+        loader = WallpaperLoader(this)
+        val match = FrameLayout.LayoutParams.MATCH_PARENT
+        val wrap = FrameLayout.LayoutParams.WRAP_CONTENT
+
+        root = FrameLayout(this).apply {
+            clipChildren = false
+            setBackgroundColor(Color.BLACK)
+        }
+        wallpaperView = ImageView(this).apply { scaleType = ImageView.ScaleType.CENTER_CROP }
+        root.addView(wallpaperView, FrameLayout.LayoutParams(match, match))
+        clock = ClockView(this)
+        root.addView(clock, FrameLayout.LayoutParams(wrap, wrap, Gravity.TOP or Gravity.START).apply {
+            topMargin = Theme.si(TOP_ROW)
+            leftMargin = Theme.si(SIDE)
+        })
+        // Clima no canto superior direito, espelhando o relógio: mesmo topo e mesma margem lateral.
+        weatherView = WeatherView(this)
+        root.addView(weatherView, FrameLayout.LayoutParams(wrap, wrap, Gravity.TOP or Gravity.END).apply {
+            topMargin = Theme.si(TOP_ROW)
+            rightMargin = Theme.si(SIDE)
+        })
+        watchRow = WatchNextRow(this)
+        root.addView(watchRow, FrameLayout.LayoutParams(wrap, wrap, Gravity.TOP or Gravity.START).apply {
+            topMargin = Theme.si(400f)
+            leftMargin = Theme.si(SIDE)
+        })
+        menuBar = MenuBarView(this, ::onBarItem)
+        root.addView(menuBar, FrameLayout.LayoutParams(match, Theme.si(56f), Gravity.TOP))
+        dock = DockView(this)
+        root.addView(dock, FrameLayout.LayoutParams(wrap, wrap, Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL).apply { bottomMargin = Theme.si(46f) })
+        tooltip = Theme.text(this, 22f, 500).apply {
+            visibility = View.INVISIBLE
+            setPadding(Theme.si(18f), Theme.si(8f), Theme.si(18f), Theme.si(8f))
+        }
+        tooltip.background = GlassDrawable(tooltip, Theme.s(14f))
+        root.addView(tooltip, FrameLayout.LayoutParams(wrap, wrap, Gravity.TOP or Gravity.START))
+        panels = PanelHost(this)
+        root.addView(panels, FrameLayout.LayoutParams(match, match))
+        screensaver = ScreensaverView(this, loader, io)
+        root.addView(screensaver, FrameLayout.LayoutParams(match, match))
+        setContentView(root)
+        weather = WeatherRepository(prefs)
+        watchNext = WatchNextRepository(this, loader)
+
+        status = StatusMonitor(this) { wifi, bt -> menuBar.setStatus(wifi, bt) }
+        // Ordem vertical do foco: barra, "Continuar assistindo" (se houver), Dock.
+        dock.onUp = { if (watchRow.hasItems) watchRow.focus() else menuBar.focusFirst() }
+        dock.onFocusItem = ::showTooltip
+        menuBar.onDown = { if (watchRow.hasItems) watchRow.focus() else dock.focusLast() }
+        watchRow.onUp = { menuBar.focusFirst() }
+        watchRow.onDown = { dock.focusLast() }
+        pointer.onFocusByPointer = { scheduleScreensaver() }
+        root.viewTreeObserver.addOnGlobalFocusChangeListener { _, now ->
+            if (now == null || now.parent !== dock) tooltip.visibility = View.INVISIBLE
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        visible = true
+        val time = IntentFilter().apply {
+            addAction(Intent.ACTION_TIME_TICK)
+            addAction(Intent.ACTION_TIME_CHANGED)
+            addAction(Intent.ACTION_TIMEZONE_CHANGED)
+        }
+        val packages = IntentFilter().apply {
+            addAction(Intent.ACTION_PACKAGE_ADDED)
+            addAction(Intent.ACTION_PACKAGE_REMOVED)
+            addAction(Intent.ACTION_PACKAGE_CHANGED)
+            addDataScheme("package")
+        }
+        registerReceiver(timeReceiver, time, Context.RECEIVER_NOT_EXPORTED)
+        registerReceiver(packageReceiver, packages, Context.RECEIVER_NOT_EXPORTED)
+        status.start()
+        tick()
+        loadWallpaper()
+        refreshApps()
+        showWeather()
+        refreshWatchNext()
+        PlayedStore.onChange = { if (visible) refreshWatchNext() }
+        askTvListingsOnce()
+        scheduleScreensaver()
+        if (returnFocusToDock) {
+            returnFocusToDock = false
+            if (dockLoaded) dock.focusLast()
+        }
+    }
+
+    override fun onStop() {
+        visible = false
+        PlayedStore.onChange = null
+        unregisterReceiver(timeReceiver)
+        unregisterReceiver(packageReceiver)
+        status.stop()
+        main.removeCallbacks(startScreensaver)
+        screensaver.stop()
+        super.onStop()
+    }
+
+    override fun onDestroy() {
+        io.shutdownNow()
+        net.shutdownNow()
+        media.shutdownNow()
+        posterWait.shutdownNow()
+        posterIo.shutdownNow()
+        super.onDestroy()
+    }
+
+    /** Botão Início com a tela já aberta: fecha o painel e volta o foco ao Dock. */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        if (screensaver.isRunning) screensaver.stop()
+        scheduleScreensaver()
+        panels.close()
+        dock.focusFirst()
+    }
+
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        val down = event.action == KeyEvent.ACTION_DOWN
+        when (wakeKey.handle(down, event.keyCode, event.repeatCount, screensaver.isRunning)) {
+            WakeKey.Decision.WAKE -> {
+                val episode = screensaver.episode
+                screensaver.stop()
+                scheduleScreensaver()
+                // OK no descanso abre o episódio do widget; as outras teclas só voltam para a tela inicial.
+                if (episode != null && Screensaver.opensEpisode(event.keyCode)) episode.onOpen()
+                return true
+            }
+            WakeKey.Decision.CONSUME -> return true // repetições e o UP da tecla que acordou
+            WakeKey.Decision.PASS -> if (screensaver.isRunning) return true
+        }
+        if (event.action == KeyEvent.ACTION_DOWN) scheduleScreensaver() // qualquer tecla reinicia a contagem
+        if (event.keyCode == KeyEvent.KEYCODE_BACK) {
+            if (event.action == KeyEvent.ACTION_DOWN && panels.isOpen) panels.close()
+            return true // na tela inicial, Voltar nunca sai
+        }
+        if (event.keyCode == KeyEvent.KEYCODE_MENU && event.action == KeyEvent.ACTION_DOWN) {
+            if (!panels.isOpen) openStartMenu(menuBar.startItem, opener = currentFocus ?: menuBar.startItem)
+            return true
+        }
+        return super.dispatchKeyEvent(event)
+    }
+
+    /** Mouse aéreo: foco pelo ponteiro e roda nas fileiras; no descanso de tela, um movimento de verdade acorda. */
+    override fun dispatchGenericMotionEvent(event: MotionEvent): Boolean {
+        if (screensaver.isRunning) {
+            if (event.actionMasked == MotionEvent.ACTION_HOVER_MOVE && pointerWake.moved(event.x, event.y)) wakeFromScreensaver()
+            return true
+        }
+        val moved = event.actionMasked == MotionEvent.ACTION_HOVER_MOVE && pointerActivity.moved(event.x, event.y)
+        if (moved || event.actionMasked == MotionEvent.ACTION_SCROLL) {
+            pointerActivity.reset()
+            scheduleScreensaver()
+        }
+        return pointer.handle(root, event) || super.dispatchGenericMotionEvent(event)
+    }
+
+    /** Clique do mouse: no descanso de tela só acorda (o gesto inteiro é engolido); fora dele, adia o descanso. */
+    override fun dispatchTouchEvent(event: MotionEvent): Boolean {
+        if (event.actionMasked == MotionEvent.ACTION_DOWN) {
+            swallowTouch = screensaver.isRunning
+            if (swallowTouch) wakeFromScreensaver() else scheduleScreensaver()
+        }
+        if (swallowTouch) {
+            if (event.actionMasked == MotionEvent.ACTION_UP || event.actionMasked == MotionEvent.ACTION_CANCEL) swallowTouch = false
+            return true
+        }
+        return super.dispatchTouchEvent(event)
+    }
+
+    private fun wakeFromScreensaver() {
+        screensaver.stop()
+        scheduleScreensaver()
+    }
+
+    /**
+     * Pouca memória com a tela inicial escondida: solta papel de parede e capas (uns 10 MB) para o sistema não
+     * precisar fechar o Início inteiro. Na volta, onStart recarrega os dois (as capas vêm do cache em disco).
+     */
+    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        if (!::root.isInitialized) return
+        if (!MemoryTrim.shouldRelease(level, visible)) return
+        wallpaperView.setImageDrawable(null)
+        loadedChoice = null
+        watchCards = emptyList()
+        watchRow.setItems(emptyList())
+        Log.i(TAG, "pouca memória (nível $level): papel de parede e capas liberados")
+    }
+
+    private fun tick() {
+        val now = LocalDateTime.now()
+        clock.update(now)
+        menuBar.setTime(ClockFormat.menuBar(now))
+        screensaver.tick(now)
+        status.refresh() // Bluetooth relido a cada minuto
+        if (::weather.isInitialized) showWeather()
+        // Troca automática: se a foto da vez mudou, carrega com esmaecimento.
+        if (dockLoaded && loader.effective(prefs.wallpaper, prefs.rotateMinutes, System.currentTimeMillis()) != loadedChoice) loadWallpaper()
+    }
+
+    private fun loadWallpaper() {
+        val choice = loader.effective(prefs.wallpaper, prefs.rotateMinutes, System.currentTimeMillis())
+        if (choice == loadedChoice && GlassSource.blurred != null) return
+        val m = resources.displayMetrics
+        io.execute {
+            Guard.run({ Log.w(TAG, "falha ao carregar o papel de parede", it) }) {
+                val result = loader.load(choice, m.widthPixels, m.heightPixels)
+                runOnUiThread {
+                    // Escondida, não ocupa memória com o resultado: o onStart carrega de novo (loadedChoice não mudou).
+                    if (isDestroyed || !visible) return@runOnUiThread
+                    val current = wallpaperView.drawable
+                    // Só a camada de cima de um esmaecimento anterior: senão cada troca guarda a foto anterior inteira.
+                    val old = (current as? TransitionDrawable)?.getDrawable(1) ?: current
+                    if (old != null && result.full != null) {
+                        // Esmaece do fundo anterior para o novo e, terminado, fica só a foto nova.
+                        val next = BitmapDrawable(resources, result.full)
+                        val fade = TransitionDrawable(arrayOf(old, next)).apply { isCrossFadeEnabled = true }
+                        wallpaperView.setImageDrawable(fade)
+                        fade.startTransition(FADE_MS)
+                        main.postDelayed({ if (wallpaperView.drawable === fade) wallpaperView.setImageDrawable(next) }, FADE_MS + 100L)
+                    } else {
+                        wallpaperView.setImageBitmap(result.full)
+                    }
+                    GlassSource.blurred = result.blurred
+                    loadedChoice = choice
+                    root.invalidateTree()
+                }
+            }
+        }
+    }
+
+    private fun refreshApps() {
+        io.execute {
+            // Se a montagem falhar, o Dock anterior continua na tela; a Home nunca cai.
+            Guard.run({ Log.w(TAG, "falha ao montar o Dock", it) }) {
+                val apps = repo.launchable()
+                val installed = apps.mapTo(HashSet()) { it.pkg }
+                prefs.updateNewApps { NewAppsTracker.ensureInitialized(it, System.currentTimeMillis()) }
+                val items = buildDock(apps, installed)
+                runOnUiThread {
+                    if (isDestroyed) return@runOnUiThread
+                    // Na primeira carga o foco vai para o Dock, mesmo que a barra tenha pego o foco antes.
+                    val hadFocus = !dockLoaded || dock.hasFocusedItem() || currentFocus == null
+                    dock.setItems(items)
+                    dockLoaded = true
+                    if (hadFocus && !panels.isOpen) dock.focusLast()
+                }
+            }
+        }
+    }
+
+    private fun buildDock(apps: List<AppEntry>, installed: Set<String>): List<DockItem> {
+        val size = Theme.si(112f)
+        val byPkg = apps.associateBy { it.pkg }
+        val items = mutableListOf<DockItem>()
+        prefs.dock.visible(installed).mapNotNull { byPkg[it] }.forEach { e ->
+            items += DockItem(e.pkg, e.label, repo.iconBitmap(e, size)) { openApp(e) }
+        }
+        val fixed = mutableListOf<DockItem>()
+        byPkg[AppRepository.PLAY_STORE]?.let { e ->
+            fixed += DockItem(e.pkg, e.label, repo.iconBitmap(e, size), groupStart = fixed.isEmpty()) { openApp(e) }
+        }
+        if (shortcuts.isAvailable(Shortcuts.SOURCE)) {
+            fixed += DockItem("hdmi", "HDMI", IconFactory.glyph(Glyph.INPUT, BLUE_TOP, BLUE_BOTTOM, size), groupStart = fixed.isEmpty()) {
+                shortcuts.open(Shortcuts.SOURCE)
+            }
+        }
+        if (shortcuts.isAvailable(Shortcuts.SETTINGS)) {
+            fixed += DockItem("settings", "Ajustes", IconFactory.glyph(Glyph.GEAR, GRAY_TOP, GRAY_BOTTOM, size), groupStart = fixed.isEmpty()) {
+                shortcuts.open(Shortcuts.SETTINGS)
+            }
+        }
+        items += fixed
+        items += DockItem("all", "Todos os apps", IconFactory.glyph(Glyph.GRID, LIGHT_TOP, LIGHT_BOTTOM, size), groupStart = true) {
+            startActivity(Intent(this, AllAppsActivity::class.java))
+        }
+        return items
+    }
+
+    private fun openApp(e: AppEntry) {
+        prefs.updateNewApps { NewAppsTracker.markOpened(it, e.pkg, System.currentTimeMillis()) }
+        if (!repo.launch(e)) Toast.makeText(this, "Não foi possível abrir ${e.label}", Toast.LENGTH_SHORT).show()
+    }
+
+    private fun showTooltip(anchor: View, item: DockItem) {
+        tooltip.text = item.label
+        tooltip.visibility = View.VISIBLE
+        tooltip.post {
+            // Posição final do ícone (layout do Dock), sem a animação em curso: o ícone em foco volta ao centro do seu lugar.
+            val loc = IntArray(2)
+            dock.getLocationOnScreen(loc)
+            tooltip.x = loc[0] + anchor.left + anchor.width / 2f - tooltip.width / 2f
+            val grownTop = loc[1] + anchor.top - anchor.height * (DockView.FOCUS_SCALE - 1f) - Theme.s(16f)
+            tooltip.y = grownTop - tooltip.height - Theme.s(18f)
+            tooltip.invalidate() // o vidro depende da posição na tela
+        }
+    }
+
+    private fun locked(): List<ViewGroup> = listOf(menuBar, watchRow, dock)
+
+    private fun onBarItem(item: BarItem, anchor: View) {
+        when (item) {
+            BarItem.START -> openStartMenu(anchor)
+            BarItem.BLUETOOTH -> shortcuts.open(Shortcuts.BLUETOOTH)
+            BarItem.WIFI -> shortcuts.open(Shortcuts.WIFI)
+            BarItem.CONTROL -> openControlCenter(anchor)
+            BarItem.CLOCK -> openCalendar(anchor)
+        }
+    }
+
+    private fun openStartMenu(anchor: View, opener: View = anchor) {
+        val saver = prefs.screensaverMinutes
+        val entries = mutableListOf(
+            MenuEntry("Papel de parede…") { openFromMenu(WallpaperActivity::class.java) },
+            MenuEntry("Organizar Dock…") { openFromMenu(DockEditorActivity::class.java) },
+            MenuEntry("Cidade do clima…") { openFromMenu(CityActivity::class.java) },
+            MenuEntry("Descanso de tela: ${if (saver == 0) "desligado" else "$saver min"}") { cycleScreensaver() },
+        )
+        val firstOfGroup = entries.size
+        if (shortcuts.isAvailable(Shortcuts.SETTINGS)) {
+            entries += MenuEntry("Ajustes do projetor", separatorBefore = entries.size == firstOfGroup) { shortcuts.open(Shortcuts.SETTINGS) }
+        }
+        if (shortcuts.isAvailable(Shortcuts.SOURCE)) {
+            entries += MenuEntry("Fontes de entrada (HDMI)", separatorBefore = entries.size == firstOfGroup) { shortcuts.open(Shortcuts.SOURCE) }
+        }
+        if (shortcuts.isAvailable(Shortcuts.ORIGINAL_LAUNCHER)) {
+            entries += MenuEntry("Launcher original do fabricante", separatorBefore = true) { shortcuts.open(Shortcuts.ORIGINAL_LAUNCHER) }
+        }
+        val loc = IntArray(2).also { anchor.getLocationOnScreen(it) }
+        panels.show(MenuPanel(this, null, entries) { panels.close() }, PanelHost.below(start = loc[0]), opener, locked())
+    }
+
+    private fun openFromMenu(screen: Class<out Activity>) {
+        returnFocusToDock = true
+        startActivity(Intent(this, screen))
+    }
+
+    private fun cycleScreensaver() {
+        val next = Options.next(Screensaver.OPTIONS, prefs.screensaverMinutes)
+        prefs.screensaverMinutes = next
+        Toast.makeText(this, if (next == 0) "Descanso de tela desligado" else "Descanso de tela depois de $next min parado", Toast.LENGTH_SHORT).show()
+        scheduleScreensaver()
+    }
+
+    private fun scheduleScreensaver() {
+        main.removeCallbacks(startScreensaver)
+        val minutes = prefs.screensaverMinutes
+        if (minutes > 0) main.postDelayed(startScreensaver, minutes * 60_000L)
+    }
+
+    /** Só entra com a tela inicial à vista e sem painel aberto; senão tenta de novo depois. */
+    private fun enterScreensaver() {
+        if (panels.isOpen || !hasWindowFocus()) {
+            scheduleScreensaver()
+            return
+        }
+        val photos = loader.userFiles().map { WallpaperChoice.UserFile(it) }
+        val slides = photos.ifEmpty { (0 until WallpaperChoice.GRADIENT_COUNT).map { WallpaperChoice.Gradient(it) } }
+        pointerWake.reset()
+        screensaver.start(slides, SaverInfo(weather.cached(), prefs.weatherCity?.name, watchCards.firstOrNull()))
+    }
+
+    /** A lista "Ver a seguir" pede uma permissão que o Android confirma na tela; perguntamos uma única vez. */
+    private fun askTvListingsOnce() {
+        if (checkSelfPermission(TV_LISTINGS) == PackageManager.PERMISSION_GRANTED || prefs.askedTvListings) return
+        prefs.askedTvListings = true
+        requestPermissions(arrayOf(TV_LISTINGS), REQ_TV_LISTINGS)
+    }
+
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode == REQ_TV_LISTINGS && grantResults.firstOrNull() == PackageManager.PERMISSION_GRANTED) refreshWatchNext()
+    }
+
+    /** Lê a lista "Ver a seguir" e as capas fora da tela; a fileira só aparece se houver algo. */
+    private fun refreshWatchNext() {
+        if (watchLoading) {
+            watchPending = true
+            return
+        }
+        watchLoading = true
+        // Capa decodificada já no tamanho do cartão em foco (12% maior), para não ficar borrada ao crescer.
+        val w = Theme.si(WatchNextRow.CARD_W * WatchNextRow.FOCUS_SCALE)
+        val h = Theme.si(WatchNextRow.CARD_H * WatchNextRow.FOCUS_SCALE)
+        val badgeSize = Theme.si(WatchNextRow.BADGE)
+        media.execute {
+            val cards = Guard.run({ Log.w(TAG, "falha ao ler o Continuar assistindo", it); emptyList() }) {
+                val started = System.currentTimeMillis()
+                val names = HashMap<String, String>()
+                val badges = HashMap<String, Bitmap?>()
+                val items = watchNext.items()
+                watchNext.prunePosters(items, w, h)
+                val missing = ArrayList<WatchNextItem>()
+                items.map { item ->
+                    val app = names.getOrPut(item.pkg) { watchNext.appName(item.pkg) }
+                    val poster = watchNext.cachedPoster(item, w, h)
+                    if (poster == null && item.poster != null) missing += item
+                    WatchNextCard(
+                        title = item.title,
+                        meta = WatchNextList.meta(item, app),
+                        progress = WatchNextList.progress(item),
+                        poster = poster,
+                        badge = badges.getOrPut(item.pkg) { watchNext.badge(item.pkg, badgeSize) },
+                        onOpen = { watchNext.open(item) },
+                        onMenu = { anchor -> showWatchMenu(item, anchor) },
+                    )
+                }.also {
+                    Log.i(TAG, "Continuar assistindo: ${it.size} itens em ${System.currentTimeMillis() - started} ms, ${missing.size} capas a baixar")
+                    runOnUiThread { downloadPosters(missing, w, h) }
+                }
+            }
+            runOnUiThread {
+                watchLoading = false
+                if (!isDestroyed && visible) {
+                    watchCards = cards
+                    watchRow.setItems(cards)
+                }
+                if (watchPending) {
+                    watchPending = false
+                    if (!isDestroyed && visible) refreshWatchNext()
+                }
+            }
+        }
+    }
+
+    /** Segurar OK num cartão: abrir ou tirar a série da fileira (os apps não dizem de qual perfil ela é). */
+    private fun showWatchMenu(item: WatchNextItem, anchor: View) {
+        val menu = MenuPanel(this, item.title, listOf(
+            MenuEntry("Abrir") { watchNext.open(item) },
+            MenuEntry("Remover do Continuar assistindo") {
+                watchNext.hide(item)
+                refreshWatchNext()
+            },
+        )) { panels.close() }
+        panels.show(menu, PanelHost.centered(), anchor, locked())
+    }
+
+    /**
+     * Fase 2 da fileira: baixa as capas que faltam, cada uma com prazo total de [POSTER_DEADLINE_MS] (o tempo-limite
+     * da conexão não cobre DNS nem um app que não responde). Se alguma chegou, a fileira é relida, já com ela.
+     * Capa que falhou só é tentada de novo depois de 10 min.
+     */
+    private fun downloadPosters(missing: List<WatchNextItem>, w: Int, h: Int) {
+        val now = System.currentTimeMillis()
+        val todo = missing.filter { (posterFailedAt[it.poster] ?: 0L) + POSTER_RETRY_MS < now }
+        if (postersLoading || todo.isEmpty() || isDestroyed) return
+        postersLoading = true
+        posterWait.execute {
+            var any = false
+            for (item in todo) {
+                val job = posterIo.submit<Boolean> { watchNext.downloadPoster(item, w, h) }
+                val ok = Guard.run({ job.cancel(true); false }) { job.get(POSTER_DEADLINE_MS, TimeUnit.MILLISECONDS) }
+                if (ok) any = true else item.poster?.let { posterFailedAt[it] = System.currentTimeMillis() }
+            }
+            runOnUiThread {
+                postersLoading = false
+                if (any && !isDestroyed) refreshWatchNext()
+            }
+        }
+    }
+
+    /** Mostra o clima guardado na hora; se estiver velho, busca de novo em segundo plano (no máximo a cada 10 min). */
+    private fun showWeather() {
+        val now = System.currentTimeMillis()
+        weatherView.show(weather.cached(), prefs.weatherCity, prefs.weatherAt, now)
+        val city = prefs.weatherCity
+        val lastAttempt = if (city == weatherAttemptCity) weatherAttemptMs else 0L // cidade nova não espera
+        if (weatherLoading || !WeatherSchedule.shouldFetch(now, prefs.weatherAt, lastAttempt)) return
+        weatherLoading = true
+        weatherAttemptMs = now
+        weatherAttemptCity = city
+        net.execute {
+            Guard.run({ Log.w(TAG, "falha ao buscar o clima", it) }) { weather.refresh() }
+            runOnUiThread {
+                weatherLoading = false
+                if (!isDestroyed) weatherView.show(weather.cached(), prefs.weatherCity, prefs.weatherAt, System.currentTimeMillis())
+            }
+        }
+    }
+
+    private fun openControlCenter(anchor: View) {
+        val loc = IntArray(2).also { anchor.getLocationOnScreen(it) }
+        val end = resources.displayMetrics.widthPixels - (loc[0] + anchor.width)
+        val panel = ControlCenterPanel(this, shortcuts.available(Shortcuts.CONTROL_CENTER)) { s ->
+            panels.close()
+            shortcuts.open(s)
+        }
+        panels.show(panel, PanelHost.below(end = end), anchor, locked())
+    }
+
+    private fun openCalendar(anchor: View) {
+        val panel = CalendarPanel(this, LocalDate.now()) {
+            panels.close()
+            shortcuts.open(Shortcuts.DATE)
+        }
+        panels.show(panel, PanelHost.below(end = Theme.si(16f)), anchor, locked())
+    }
+
+    private companion object {
+        const val TAG = "Inicio"
+        private const val FADE_MS = 1000
+        /** Topo do relógio e do clima, e a margem lateral comum a relógio, clima e fileira (px de uma tela 1920). */
+        private const val TOP_ROW = 110f
+        private const val SIDE = 110f
+        private const val POSTER_DEADLINE_MS = 15_000L
+        private const val POSTER_RETRY_MS = 10 * 60_000L
+        private const val TV_LISTINGS = "android.permission.READ_TV_LISTINGS"
+        private const val REQ_TV_LISTINGS = 12
+        const val BLUE_TOP = 0xFF3A7BFD.toInt()
+        const val BLUE_BOTTOM = 0xFF1F4FD8.toInt()
+        const val GRAY_TOP = 0xFF9A9CA3.toInt()
+        const val GRAY_BOTTOM = 0xFF5D5F66.toInt()
+        const val LIGHT_TOP = 0xFFC7C9D1.toInt()
+        const val LIGHT_BOTTOM = 0xFF8E9099.toInt()
+    }
+}
+
+==========================================
+HASH SHA256 DOS ARQUIVOS
+==========================================
+304B17ACE7DD81DE615AABFF30818EF1B3E781FD0B11D47347D4F0ECB4BBD2C6  C:\plataform-tools\PROJETOR-ORIGINAL\.gitignore
+CB39A03A85BE3BE4358710210947F24C0F8ABA977E6E81AF5C3F62F0100E65FA  C:\plataform-tools\PROJETOR-ORIGINAL\ALTERACOES.md
+A8BB1BC9EE2269FBFB6C7BA7A5D3DF420530E33382F079A03E05FF6A1A3EFA5F  C:\plataform-tools\PROJETOR-ORIGINAL\CHANGELOG.md
+74C312F822AC96B3D23E52E5EAB81A0E2D5682CF718181C8D228BD90BE739670  C:\plataform-tools\PROJETOR-ORIGINAL\LICENSE
+0B6A7B5AA0E994D1A8FD80E2CB6E2A5EE3B6E0B9A050FDF58B16C795E055AD56  C:\plataform-tools\PROJETOR-ORIGINAL\README.md
+90A52A86603416AC7F960CE3A7290118FF1E849F56B1FA09C513C07A70623DAE  C:\plataform-tools\PROJETOR-ORIGINAL\RELATORIO-DIAGNOSTICO.md
+7E95C1CE3728FAA1EB1F1B8A40AC5038A99EB320BB2FB01834289763B5BC58E8  C:\plataform-tools\PROJETOR-ORIGINAL\RELATORIO-FINAL.md
+2E3459F150C84388AF8339648AB99D685E9825B10CEAC978E869F1DF4F3D3C85  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\meminfo-antes.txt
+A688FE857781188D84C8B47CB485C9203512EF22FCED8696D7C3C8E8516AA1FE  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\meminfo-depois-reboot.txt
+CAFA978CFC6F2EC5BBA8856239AE3840247C5764141729F33503E6CF138565C6  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\proc-meminfo-antes.txt
+9F317DE096EB8742FA71A6C6908E40DE10CCA956987B0561AF0DAEDC156D32F1  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\proc-meminfo-depois-reboot.txt
+F6A281D2116D7DE47D69DB054F2D0AAE01BD97243F3257110B24E29E21CE84E8  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\processos.txt
+67F69DC2EFF46D83C38D78907EFB49A3323CDDBDE9678EFABB3A9F0E8525B802  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\projectivy.png
+C5E12FF5913E91AFF3D7AB513292FA661C9CB01EDBDF30E4EF69106B48D5869E  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\servicos.txt
+C8E58C5CEDB6BF1D0B36F26AC087E4511BBDE5C20CA895F736E0846D578A0E23  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\tela-apos-home.png
+05377A96972306B771D4474D00222AF062992F86AB1A12B2688F0CF8DA5BA55B  C:\plataform-tools\PROJETOR-ORIGINAL\diagnostico\tela-preta.png
+FEAB71D4ACDBB0D5AB66195E034BA743C1939371ED2FE345372C2906AE2855F0  C:\plataform-tools\PROJETOR-ORIGINAL\docs\CREDITOS.md
+262481E844521B326F5ECD053E59B98C8B2DA78C8EE1BDBB6E8174305E54935A  C:\plataform-tools\PROJETOR-ORIGINAL\docs\LICENCA-INTER.txt
+C597DEA02B2642DA132341B25272FF368E16FDACE57716B0AF8DDE586A28C4CE  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\01-inicio.webp
+A4277C61FEA9D8316E2DC4597B47DA86F16E45940A36553F51FF59F7DB12D258  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\02-fabricante-antes.webp
+E3CC4DA531AF7CA01F859A03563662F5C71D14FC9B7BBA7257B9A5A5E9FAB034  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\03-opcoes-desenvolvedor.webp
+90074F570DA6398595A5B7ACAF8C25A342DF7BBC8631CC7DEF7639AC557357EC  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\04-continuar-assistindo.webp
+C967F8822FF598C1FA0794709DBBB59860F1D389A9D306152FF058C6D882F01C  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\05-menu-inicio.webp
+23C43FB3DFC591E54D3644709A9A5E13452F5AAB47F530DEFFB078FAB48F0090  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\06-central-controle.webp
+839864EB83BD44837365CF138EC7AB90646C77EB40077B4FF39B3C3CCE78095D  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\07-calendario.webp
+1B21D948A9ACFA825971D1BEE4C9EF3B6EDF820EB8700B224543CCA303F46B6C  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\08-todos-os-apps.webp
+5BB03CA9E25F91A883250BB126F4328E59121F8A6C3D743ACEA5959C74C0CD9D  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\09-menu-do-app.webp
+A0C205CDD0C3CD099E97F470C94DD817BF6EA6FBE443324BCC589BFC3248CFDF  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\10-papel-de-parede.webp
+F036A50FF66189CF71063B8588A29EF5453F1E8826FDB92EEA20351A4EBBC095  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\11-organizar-dock.webp
+5D877619EE6A6A10026A7AE41EBEE6CED55C431D9853C79EEC6631646806AFD3  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\12-cidade-do-clima.webp
+86902821BF97961DE6AA8FB256E39798C26A33F9441415332197B96F74FDA9AD  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\13-descanso.webp
+A6AD27968CAABEBA33EB716EAD464773850B02AFF75AB99AFC9F2E2B5100A1F1  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\tv-antes-google.webp
+AEE014AAEB69AE6817229038EBF01FF335ED1DA02369C92D26C21C07FD0D9AEC  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\tv-depois-inicio.webp
+E0C617BBDCBE706C36C59166B27A0BAAA485B3B1914852E93C71669425ED2989  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\tv-mae-antes-google.webp
+1084CBF6CB946A363758DD3535E4B15183A4AA4FB5DB3B4A306AFEEB6A067368  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\tv-mae-depois-inicio.webp
+1062FE773DCAD5C821BCF41F22C08C45EA5F4EBFB53D28DB68CDF9CAB78D2BBD  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas\tv-todos-os-apps.webp
+AF3BC40781FE76CAD60211C2E524BFC922365EAFBDC1F4ED38089C64D45ECF63  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas-apps\aerial-dunas.webp
+76C1AB357194512A2478512B1794E8ED063D86C35AB2047FAE4EC1BF46ECD975  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas-apps\aerial-recife.webp
+F2CD20816465AC269C0A2B30CBA3B479484686F3D595F9EF79DF45CF42B4D751  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas-apps\teclado-google.webp
+02C757B58049FAE9AAB48D195CB2AB62EA19550424652F3419A51E37B392CCB8  C:\plataform-tools\PROJETOR-ORIGINAL\docs\capturas-apps\teclado-leankey.webp
+229FD6F910F50DA45AF9B1DA3EE55A153EBBB19D2417EE4CC830A878327F2BC5  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\dock-espacamento.jpg
+D83EE393FAD7718FE07F174B78ECF91F6B5FB9D21B6BFDF521919238A16F2A70  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\resultado-launcher-v1.1.md
+F0ACFBA919E2AF01962EB4439E9B4E1BED3A0D857DD85906C48A33CAB93BC004  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\resultado-launcher-v1.2.md
+FA3D12D05E125AE4DEB2A891CC162E3705E31C18339694526376C522B281F792  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\resultado-launcher.md
+77490140AAB6E5FD5E0D857FCEA4DFF646F323A2F0674610DBD7CFA7228789C2  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\roteiro-launcher-v1.1.md
+ECCBCCF4078A668B4D5DC80480A9C87E32166CB33E8D42FE7FB77309DFDE1779  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\roteiro-launcher-v1.2.md
+2B7BE16A8D3222DEB2D8F542FDD6CC8EB64E6E1488729F42167D22647911D876  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\roteiro-launcher-v1.3.md
+85EBF7A3D309B2F548338AAC1DEEC31B26C4BEBC1FED80EFD1281FDEF50141E5  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\roteiro-launcher.md
+09650CD9D20D01B14FA2C081DCC91D698B6FCB547C3A908FA77A204B842C132C  C:\plataform-tools\PROJETOR-ORIGINAL\docs\qa\wallpapers-novos.jpg
+E0256A977C99ACCE707E5F739EA871C181C00C12CA2D70DC51C2B658FD1363F9  C:\plataform-tools\PROJETOR-ORIGINAL\docs\superpowers\plans\2026-10-26-launcher-inicio.md
+1D673B2990BC5FE7716B4E3ABABE8BCB16023442142646D85BFA568CE8509A65  C:\plataform-tools\PROJETOR-ORIGINAL\docs\superpowers\specs\2026-10-26-launcher-macos-design.md
+991705030D12C74A3F1ACD33294CF1FA644B4E08DB7BF819A0FCE895F3D3F053  C:\plataform-tools\PROJETOR-ORIGINAL\docs\superpowers\specs\2026-10-26-launcher-v1.1-design.md
+8B4700B89194FCFB3CE0266CF15553E3094B34DEDE178C7224F1CBFF90D86055  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\build.gradle.kts
+B438DD402DC91749C2C4D855C44D1B7FC94CA279BC4910BB61661E61372000D3  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\gradle.properties
+B187B4C52E749F5760AFDD6FADC31B2A98AD35FB249BF0DFF03B72650F320409  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\gradlew
+1D297E00BD21DE3ACE22B4D7F2DE1F9DFA858883D66BBF7C1CCBECCCEC8F4F3B  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\gradlew.bat
+70E19FDCA17E916E26680D389C640CD936A31A9668E710B8F05E05955C5526CD  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\keystore.properties.example
+3ED0665001A9373550B1A7A567F61F2B673C8E2918FFFF4931FF0A19E40CE07A  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\settings.gradle.kts
+6D93C5CA4E7B86F32EADA18633E0370B37B72C985E3637CF81D6063E1F2208B6  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\build.gradle.kts
+0228C8A21667BF9BB3D1571FD6BBD9EDE8B3E4415DEC372162E288E27AAD75E6  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\proguard-rules.pro
+255948614AADD2648BD6A927F96490D8BEBE6344D0B122CAB85AC9ABC0521DD0  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\AndroidManifest.xml
+94F20896A811D1E1AECB6A7628DEA4FAF24FC612B3DF9B2D97FADB5D9EBAB7E1  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\InicioApp.kt
+C299EE1AB59105077B47D2F50F07D8993F880E27F9D0E6FAC6199408FF3511EC  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\apps\AllAppsActivity.kt
+DF1D920F806DE0CAFA1AD9B7CC4A49D3D08F1A3DF9736C7CCE51C0C578C7B18C  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\BoxBlur.kt
+2D44221F439A7B1AA6E8C4909C056660ABE0364AF399AD15BAB895B4EDD59039  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\CalendarMath.kt
+9756E461C70FC4500F77C8D57BF7F54981CFEE2E9F8F2C12D0C039D481523E16  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\ClockFormat.kt
+AEFEBA7D1E80503D4BF42E86AFF5717D32D017B7901DF6EC5464809C92BDD09A  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\DockConfig.kt
+A41E53B2EA491F2506DDB5A61217F3DE8822F2749CB5491A788D1588BC79EE39  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\Guard.kt
+E96051EC69C58B6BA748BFF9280C6D912048885DB1819C84997DB139DF44C957  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\ImageMath.kt
+66E17BFF6588855B742DE0E747563AE6CAD91DF81011824D9B849B0189352CF1  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\NewAppsTracker.kt
+671B26A6B9D5DA9122D7B4B630916B33EF9058F352804D06ADFF6A8B9037830C  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\Settings11.kt
+31562BB8245AABFF41924595EBC153425CFEE5FD76296CCFE3781F166E4A28F2  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\V12.kt
+DF214A750148332D0E9AA5560E3B5126C7C20E6D72FE8AEFB9504D230F4CAD24  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\V13.kt
+E7E4B5BFEB8D60B2DCFD24B9814CDD9A64D64378E725CE1AAD2715C898666BBA  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\V14.kt
+C3A721DF070682C5CE24E469C4B5013EF74D41E7E37F1A679A0B79E7F0EA45BF  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\V15.kt
+7901D8FC204A915A7D37D900FBD688CE3FCB96D7A168C56099BCD674356D3B00  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\WakeKey.kt
+D28D971D72568C5D52562DB0C7BF722B574B76F4E33D8DADD57613776A7BB11E  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\WallpaperChoice.kt
+DC09A8F734E2BF3E0A1B63D890CEAA6B2E6423F1677028427EB4D26FBF47451E  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\core\Weather.kt
+16EF29302A6F0BF730FC8874E419944BEE4CE3F1261045A734083A421CAE8A24  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\AppRepository.kt
+183F916A66848CD898A104D9C17A43E5CAE2AE930C825499A75823E6D839EFC8  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\PlayedStore.kt
+C7C2161AC07FE3B5E219E31D41B015205EF317A8A230BF7AF95AFD8785A03810  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\PlayingListener.kt
+E097A93457BA498AD4CF91F1255E2E90C4316384823C015F41A66CEAC3638A00  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\Prefs.kt
+826A42F5A350DFF3F9ED4DE5475DB1EA3F823E765B49AEFD24FEAABD2E280574  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\Shortcuts.kt
+ECC00431867414FF73DF733F89869F22D4B8A141500BF8973595C36DC40C6FFE  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\WatchNextRepository.kt
+D6E4326DF5C340DBA864F2E9A52D9FC49AA4567F052D39E05CC7C87C1BEAB543  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\data\WeatherRepository.kt
+9D017AF78F6C83ADB194E67A44B91245D6D3D5DFD6BAA08D349FA2B660E5E100  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\ClockView.kt
+962E6E4990CE0D615529B869733C89A88C6F0451D0AFCF8AA429CC8BF35F09D0  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\DockView.kt
+195298781336F4DECC71192F3F7D52CD15BEB433DB86E97C82E1DFAD612E0B88  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\HomeActivity.kt
+F388B9DE16AAE50B046A1B8616A436445CD26C3CF771D7357950D4D427824B9C  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\MenuBarView.kt
+BA50BB420881A4DE720F46DCD1F6D02FAADC029D883327923ED37D52C09BCA26  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\ProgressLine.kt
+84A353F6F57A48B468DAD9A8F2F239D7AD2E28A14D6643B791343DBB36E95791  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\ScreensaverView.kt
+445D7C3BF1E35016A6DB93DB3E66BE6666CC14258652941C743CC8326814FEF1  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\StatusMonitor.kt
+F2670F7E5117BB2D8F27B16D4D301559262162599AEF129BA63AE585F142A405  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\WatchNextRow.kt
+881A215AFABCE5960DE96EE7D81ADEA189F3EA89296DC41F9081F2C5B9DC56B6  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\home\WeatherView.kt
+96B2F36FCB683E6BFB2EF70E811EFF88C21228CEBD6350570C8A8C79122B8646  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\rescue\CrashLog.kt
+7D4A56365CBF441CE8F963343DCBEE83E78FC040725D7BA6CC210B14AE4673BC  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\rescue\RescueActivity.kt
+A6C9998E1D813B4CBC03B5FCE6721C36FEB3ABEB9F3DDDFBAF9EEFEB558DCCD6  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\settings\CityActivity.kt
+A6F588296EE4298DD58AA87FE3A50CA15742E1B3A83E97AB0F91D50D0B858BD7  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\settings\DockEditorActivity.kt
+83F640DF30E483648B3331EA4A4893B727A68F49B8DB6FEF4400F6B21890AD60  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\settings\WallpaperActivity.kt
+A92C978BC5FCCC4AE93B4954C892A184C59C9FAD0B4EA891209C0E085BCDB2C5  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\Backdrop.kt
+02CE632CBF6B3E7AC6C9943F6598DE22A25C9CBA1E93002EB2E0C3D7BE6DAF31  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\CalendarPanel.kt
+BF469AF2C1A5074D4120D9F5568AECB9C5A70CEBEB9871AC7BD02483A7949A69  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\ControlCenterPanel.kt
+462EA9B9E1AE88FBAF566D42DD6F62801A4C1229FD57AD10E193014B40431259  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\Glass.kt
+85408477F55F4B021B2944723EC71E572B6A49F0E868AC7FDA550AECC1A94E72  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\Glyphs.kt
+484617F170B7E2FC724D38F61A21AA9A4A5A2E5331DAD44B34E068C1D35CC22E  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\IconFactory.kt
+224F66412BC2C6AFEF6566BFA44911A10E256F7FB2144F3F7396E4EC61098FE5  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\MenuPanel.kt
+4629E9BE0A9538F85F0720AD57803FBFB113885A9596769AAED1B6472C5C1A54  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\PanelHost.kt
+4A75E63A94BFF6DDEE03850926350D2129F49B589DBB6BA39727FEF138C1317D  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\PointerFocus.kt
+CC55A62F0EDF86A66199A1D71595C67BBA70961663975FC38679F2D95D93FA10  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\Theme.kt
+26F9397FF74E42840332555FAA453DA2EE66A1F158C88441D0980EC78A3838B6  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\ui\WeatherIconView.kt
+D3774096B20DF659D5406D9A6951C0C861403BFFE0A5174E1617AA528D12BDCC  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\wallpaper\Gradients.kt
+BDAB47A610F5A394D5EFE103FC9EBCFD3EBEE1B83AC3DB54690E73D4B738CD32  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\java\br\gui\inicio\wallpaper\WallpaperLoader.kt
+303D46A06FD04ADB7635A7E909280A3C0630464CC2D36FB992F857DE83AA5025  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\drawable\banner.xml
+B43359A230F747598531EB9669BB14E37EB6911F9F48E7BDFC85145A9EC41573  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\drawable\ic_app.xml
+288316099B1E0A47A4716D159098005EEF7C0066921F34E3200393DBDB01947F  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\font\inter_bold.ttf
+97AD806F526E41546D46365BB3A393145F75B7B1568913DB74549AD8B8DBA872  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\font\inter_medium.ttf
+40D692FCE188E4471E2B3CBA937BE967878F631AD3EBBBDCD587687C7EBE0C82  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\font\inter_regular.ttf
+78A843FADE9D4612A5567302FB595B56976EB5FCEBF4FEA5A5912D638BAFCDE3  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\font\inter_semibold.ttf
+282280C4DD9B88606B1B3BA009C2AB0EDB4FB1766D5C48C334B60ADC1D71A135  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\values\strings.xml
+9175915CE0384B1575AAAB4F322622E50F5D5BA2FDAA12FFAD1C90B9208B2DD2  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\main\res\values\themes.xml
+7FCEEA56498B5DFD98891CD5E3CA2236E342FBB855B0A08D238920708B7B642F  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\BoxBlurTest.kt
+F478B8FA46A409DD673CB2D708AB621F0981AD50CEF719FBF399B422118575EC  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\CalendarMathTest.kt
+316F0E3C9A27C6D61D133EBEB4F9D5F92CF45D91C061E8E1793F017FC51FE23F  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\ClockFormatTest.kt
+7B86FF1FB7320AAAC62BFCB0A9FDA242DD5D2AE3DDEB9183E3C7663E95E6CDAC  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\DockConfigTest.kt
+28EC8505CFE5870E7297B0B5A2044114A37FFE71132D4D02F4E6AA80571ECDA0  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\GuardTest.kt
+4C73839178E336DF19CD502F77225BDC74939894112A3AAF3903BF9F64FB8E1D  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\ImageMathTest.kt
+D109D6497E06A967DB849A10E2D751BD81A66CDECEA7ABDDFE18517433C83346  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\NewAppsTrackerTest.kt
+58AD2ABC8A480C7288793EDF2E103B8009B1163DE6EF3041DE49BCAA4245B80C  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\V11FixesTest.kt
+FB837E04F89CA445B69CE9EB76DF3F10B160A85B5B2357489003D93A6BDF6F8A  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\V11LogicTest.kt
+CF50AE60E7A054114F9CEB0E8675D3FB99BC72B1B9498AB2502CA86650167BA4  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\V12Test.kt
+A32D694900DB802C080A404B6CE547BFF1372DFA9F2882700A81D692FA970B65  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\V13Test.kt
+6022B84CEBDB76905703E2CD87017ED1CB01F146D21F89F50E76B6D1EF06DEC7  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\V14Test.kt
+65A7A560B3157FD6630D3660CBF70E972213CCE6BEAD7964D7965E6FC367AB6D  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\V15Test.kt
+C635C433CBA7A39F3FC73BFC2332FADE45B3A1C3215B9231669BF1832BA286D5  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\WallpaperChoiceTest.kt
+867817D5EF456D3FEAA82393CD061E0875BC7DCB83BF0BBAF0EF4CC1CB90D5D6  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\app\src\test\java\br\gui\inicio\core\WeatherTest.kt
+7D3A4AC4DE1C32B59BC6A4EB8ECB8E612CCD0CF1AE1E99F66902DA64DF296172  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\gradle\wrapper\gradle-wrapper.jar
+4566BDFE046C74DD7AA93FA2494E914D29B7B14C86064C2C35885C3603BF117D  C:\plataform-tools\PROJETOR-ORIGINAL\launcher\gradle\wrapper\gradle-wrapper.properties
+433E3F4104A320FF6E029C9EE41E89646D321D922E43383239A594562C7C4807  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\achar-projetor.sh
+3FE61018F6B3ADFD47D62FA45E7208628D09B0E6FE78147A7D4EB5F0F27BCED5  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\auditar-privacidade.sh
+445AD1E43DD86D04ABDCE38D5C8C0C46F5252B581FD2EAF435CDD791CE330ED9  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\avaliar-liberar-memoria.sh
+2610374EFF5F8DE0532483B39374B8D95DA2BF82A1DC6E461BFF559E1A46D87B  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\conferir.sh
+67FCAA36C5BEDA1847BE313FBE28551830F5D04C6E0B043B9DB8FE7499F0EBBC  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\desativar.sh
+61B85E824A84C98FC6379299D5EEE4AD36A18D036DC66495B9C42861E6C40E87  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\enviar-wallpaper.sh
+FB6AC78763F772C7F8CB498D14D66D3D3E07C2FC099BFE4C9819FE97E445DA04  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\medir-launcher.sh
+1A12F30DE19AC67CCBD746D32EE26CD122EF04685A9DEFB0E940BEB8C0CC998D  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\medir-pluto.sh
+CC2D9D8C2D952399778D7E9717792DB5D43320CA618D1DA3EFEDECF93231F2FA  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\qa-seguro.sh
+94B32025AC19889B2F3F2C89BB8FC3D39E4F341C1471131B0F983E16A9C197BC  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\reverter.sh
+5A828A4BE5C7213981E42F3FF542FDF65857CB148B8A5900E2EF9F513B3CDE00  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\sem-segundo-plano.sh
+DA20DD191A0ECB58798AF8506E6411F9F3EC5DFAC7C07643A4831ADB1D0B5980  C:\plataform-tools\PROJETOR-ORIGINAL\scripts\trocar-pluto.sh
+08B6766920F25ADC1E6962CB948A5224ED48E9DCB9ED4051659713D3FC2FBD58  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\ALTERACOES.md
+07497ABC0516DC5F92F32B70A11855255D7654EDFC8705B1710FD0590939D332  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\INSTRUCOES.md
+EC8C9A7D1EDB7958A35BC7C7CE97439BB949D71B0F5BEEEA7547D300CC1F6910  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\RELATORIO-DIAGNOSTICO.md
+1043867D69CC175F21E9D61B07FF83A221414BF7C40C50F904477A4876A85039  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\docs\prototipos\tela-inicial.html
+BD767125BAF970C01ED56691757F079C70DE234B1AB9E5E926D7F25324BE060E  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\docs\qa\roteiro-tela-v1.1.md
+8B4700B89194FCFB3CE0266CF15553E3094B34DEDE178C7224F1CBFF90D86055  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\build.gradle.kts
+B438DD402DC91749C2C4D855C44D1B7FC94CA279BC4910BB61661E61372000D3  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\gradle.properties
+B187B4C52E749F5760AFDD6FADC31B2A98AD35FB249BF0DFF03B72650F320409  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\gradlew
+1D297E00BD21DE3ACE22B4D7F2DE1F9DFA858883D66BBF7C1CCBECCCEC8F4F3B  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\gradlew.bat
+4C46CA631C0C6BAA0069618E89519F4DA6D38F63613EBD027C90E58EEB1FDF4F  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\keystore.properties.example
+0FF23E2F97AEEA2440E55301067ECA4CE00DE2CD77247254449B8658DEA2D46C  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\settings.gradle.kts
+06A8F36EFED72C7B59EB521D8061BBC7FD23F32253E4830F6DF7B40CAC7149E3  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\build.gradle.kts
+0228C8A21667BF9BB3D1571FD6BBD9EDE8B3E4415DEC372162E288E27AAD75E6  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\proguard-rules.pro
+8680931CDB5B040CA05DB4AAC6A4C93CF21442D8FCB5190F309AB7D074F24A83  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\AndroidManifest.xml
+2015CCB880F4AACE7EBC3E3078981168418701EC3B0157117B5C8E62A76E1E91  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\TvAvoApp.kt
+A9A8CC60CE9FB02A88C0DA4EC75F4FFD5E795082800AB27F87BFDE923A3748ED  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\apps\AllAppsActivity.kt
+D3523737C9E776640D7FA5B480D9F6F63B1DC6C1F47623D6AA74FD1D786E910D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\City.kt
+B09FEF257F5320D57E21ECDDE8C9829A4625A06969789E2A9393AFB8B8694B1C  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\ClockFormat.kt
+A423C136B98AC487A81F07FC1E66602706135B4E163697C37ACE7E0E5BC43D66  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\CrashGuard.kt
+19E5AFB9AF1D901E5C23DAA26FAB89C49161B6B4354DA51FF6FE4A692A7BAE67  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\Guard.kt
+CDE57F18CF72B195A930044F4459AAD21B5096F71A2BF148EF9297751D86134E  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\Home.kt
+E8E08D8554C7C3687CB0F7AD960F708D841DE0D797E31CC3BDCF5E216561CFEC  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\IconStyle.kt
+6A8A855E5372F31466B4FA7852FF8DC7B27EEA6D06DD1C756D047C8269B01861  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\core\Weather.kt
+757D0EA5AB884607B31BD8D188FFBD4C4F37DA740EEA58BD22BDE7677568496E  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\data\Apps.kt
+2EF8ADB09969D001DC6C5FB4F1DDBF32653357E421E45E7CE78908E297ED5C03  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\data\Prefs.kt
+0C7A6AC48221AED661CBCA19624D276EB085A02A933C061D2979290D8AF91CB7  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\data\WeatherRepository.kt
+25A1BD56B7D0BA26EF0DCF1DDEA7FA137287A9CA45034FC396D4AB36BEE236A7  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\home\HomeActivity.kt
+E1F64384E42F3B87754A4AFDB772166047F613779206DC0F38017247032CD9D8  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\rescue\CrashLog.kt
+352D732B0170A9EF8CB922481A3091DB509588E783F2CBEDDD6F08E18FB58FF2  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\rescue\RescueActivity.kt
+253ADF575316E09A1A833C0EAF6C994157965F93C7EE91758285BB9D62E52B52  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\ui\GridDots.kt
+C2CCDDE88C640A7E457C0AE51EAE3E1BC1E89433EE42EAFAEA23FF4AA7C5C67A  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\java\br\gui\tvavo\ui\Theme.kt
+303D46A06FD04ADB7635A7E909280A3C0630464CC2D36FB992F857DE83AA5025  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\drawable\banner.xml
+B43359A230F747598531EB9669BB14E37EB6911F9F48E7BDFC85145A9EC41573  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\drawable\ic_app.xml
+288316099B1E0A47A4716D159098005EEF7C0066921F34E3200393DBDB01947F  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\font\inter_bold.ttf
+97AD806F526E41546D46365BB3A393145F75B7B1568913DB74549AD8B8DBA872  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\font\inter_medium.ttf
+40D692FCE188E4471E2B3CBA937BE967878F631AD3EBBBDCD587687C7EBE0C82  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\font\inter_regular.ttf
+78A843FADE9D4612A5567302FB595B56976EB5FCEBF4FEA5A5912D638BAFCDE3  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\font\inter_semibold.ttf
+78DCA716B233F14420877905A12C3BBC7670A9FE6387B6FF84B9E7D29E640133  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\values\strings.xml
+ED4C21C80A3BE5EBDD500AAC0DD1591C0BB8E4C7EA2963632AA0F43B735C1F75  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\main\res\values\themes.xml
+29F0980811351553B82BB886C84FCB47DFEF90C1486E3F6FCBE6C02DA943B69B  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\test\java\br\gui\tvavo\core\ClockFormatTest.kt
+731024F697B394F0D2D3691611E81B8E23CE4FC8448DC0665BC70A26C6AA857F  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\test\java\br\gui\tvavo\core\CrashGuardTest.kt
+01D9E330D2C95CAAE589FB877985A2C81DACC723E292660B5AF505DEAA245E2D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\test\java\br\gui\tvavo\core\GuardTest.kt
+FECC5CC2EA83AEA7C3DF9E94FB9F17CEEB93448808C54CA91B5DE8F169F456B6  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\test\java\br\gui\tvavo\core\HomeTest.kt
+364BBEE209896F3B76809CD45364CBB2BEBF98D95B57E4FC2BDE63BBFACD34B9  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\test\java\br\gui\tvavo\core\IconStyleTest.kt
+675096D772F6D22B6A680DF57359DB1F06AC25A3D2F8722AE48F6F6ED8AB7E59  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\app\src\test\java\br\gui\tvavo\core\WeatherTest.kt
+7D3A4AC4DE1C32B59BC6A4EB8ECB8E612CCD0CF1AE1E99F66902DA64DF296172  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\gradle\wrapper\gradle-wrapper.jar
+4566BDFE046C74DD7AA93FA2494E914D29B7B14C86064C2C35885C3603BF117D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\launcher\gradle\wrapper\gradle-wrapper.properties
+C3ACFC52B8758EDAD6551E20E947D29B09ADA5F5C9BBEEBC2ECC864713257283  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\scripts\achar-tv.sh
+0941BCF277619858366A546DF5847FE81981BF68738B806BE8C6866D74932264  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\scripts\desativar.sh
+B583786395B8711F10ED139DB675388ED2865C2F6DB4F026475C874D69CEEF89  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl\scripts\reverter.sh
+661E759863689CA2B15FCA8533535B22C3BBF02E20893ED510DA7ABB3A1ECFFE  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\ALTERACOES.md
+8B4700B89194FCFB3CE0266CF15553E3094B34DEDE178C7224F1CBFF90D86055  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\build.gradle.kts
+B438DD402DC91749C2C4D855C44D1B7FC94CA279BC4910BB61661E61372000D3  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\gradle.properties
+B187B4C52E749F5760AFDD6FADC31B2A98AD35FB249BF0DFF03B72650F320409  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\gradlew
+1D297E00BD21DE3ACE22B4D7F2DE1F9DFA858883D66BBF7C1CCBECCCEC8F4F3B  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\gradlew.bat
+48893DB53E25EDBA9C4B436D56CD12A4843FBC5E3F2C09DCCB36E741F53380F2  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\keystore.properties.example
+88442FAD5980BFFF1151FBB59B8FD07D2DEC8B168FEF5086B2A71035BF338F22  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\settings.gradle.kts
+7A9D8664F074918A02ADABD745DC2AF4F72F98DF0A868DF102AAA1BA4DB29A30  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\build.gradle.kts
+0228C8A21667BF9BB3D1571FD6BBD9EDE8B3E4415DEC372162E288E27AAD75E6  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\proguard-rules.pro
+252672C4EF82FDE92E662433660158B7253C71DEAAA1EFAD16F415E013CFE3D6  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\AndroidManifest.xml
+52A4770D8D27457B7AD6044FE1B524D52601893C4F863E3F943BCA39738286A8  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\TvMaeApp.kt
+FBBF5814C46F577035B5A1D9D461F87B94A94184B9B3E756ADED26902A44B354  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\apps\AllAppsActivity.kt
+FEBB4C6DA8232AA0521E5020566CDA0D5E9F592B8865C6CDF862385A49E11F98  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\City.kt
+A6983EC662CDBEE0741DDDFD3FC9C044306BFD5333604F2D17736FA597C27A68  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\ClockFormat.kt
+3A6EB97DFBB2A713A9903EAF1CFA444F1A7E55C204F7523140961F4F2412C676  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\CrashGuard.kt
+34E76DFA897E2787A2F94E685166ED6A5CC8F49DB76039DC589F2BB6F7BA50E6  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\Guard.kt
+C95276E3D8283392B3CD1F01F4F54E7F0C562B17CCCC44BD7443B1E12532B4DA  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\Home.kt
+871B49330B6ECA590B0075BE6969C6821C234C5F8A0D5F5C483ADAD0D5FE055C  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\IconStyle.kt
+CFBECCB4BD0CAB958150C645665E03F10A79A95AE4698FCE3DA8FC7C99383E86  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\ImageMath.kt
+C2E134844C5D20C1D4C3AC0D37F5C1F8DD150DC6CCB938201DA1887B5C14E0D1  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\Rotation.kt
+9DED25CCE063682114AEC4A6B2E60BD9FF86056D879EA6AFAF9738D5A3D532B9  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\WatchNext.kt
+56325968B5AB6DB18CB7405220FE1A442BE5D4C485F7EC5D5024BC1C4849DECA  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\core\Weather.kt
+856EF27DEDF58C7B62496A70075D600C0E5603C5F4FD629A70B3AD2372F4EF93  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\Apps.kt
+1EFA8193BCF5AC9E9B84AD3162758F72C0B730410C5A115139F66A3228492C57  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\PlayingListener.kt
+508477F17BFF44736952D4A1DDF00D24A8F5947955915410EE49E51D5A341AFF  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\Prefs.kt
+145B00B0D2A8637C8286B01C5E1726698D35B417F2C480676B9EEB7DE39CE704  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\Shortcuts.kt
+8847B4CA96E24B7BBA70B767303F48A0D81D8374D3F2F9FF3F7CE8D845A22B84  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\Wallpapers.kt
+ACA814FED8437245B221D23F36373092EFC8B96E97FC9E99AF6424E024FA6E3C  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\WatchNextRepository.kt
+A88781B4439DA0F928679327594D2877338CED006A5D71D4BDE2E4E9637129F5  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\data\WeatherRepository.kt
+077FBB39B1E8D9A3E546924BF7B20346D6E88CC1886A7030C5F0856818361953  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\home\HomeActivity.kt
+3D195EA26C9F8D813A0ABB1263169826701D7A4200A2765BB9BE4AE0B77AA0A7  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\rescue\CrashLog.kt
+9E6806FB812A61AC6BB53E07463C7299057D8DABBBA0F4E3BC0AE3BFAF367EB7  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\rescue\RescueActivity.kt
+7F27CBAD10D7DE735991C1A23E0DE638FE0F371DD1050988FD63DB038614DDFB  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\ui\Glyphs.kt
+3F8D8FBAD15C3CE2B116A6829AF0C76E66F65ECAB9BB326F1B2362FB146DC5BF  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\ui\GridDots.kt
+C5DAEF26AE77DCF4ACBC6A5379F5170347D7FFFE34B8D0C14C8B7FE05B9EE830  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\ui\Images.kt
+C25F9E07519E8C57FBC9C18B774FBA198F10ED0EF37966477B082804B11C0CC1  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\java\br\gui\tvmae\ui\Theme.kt
+303D46A06FD04ADB7635A7E909280A3C0630464CC2D36FB992F857DE83AA5025  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\drawable\banner.xml
+B43359A230F747598531EB9669BB14E37EB6911F9F48E7BDFC85145A9EC41573  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\drawable\ic_app.xml
+288316099B1E0A47A4716D159098005EEF7C0066921F34E3200393DBDB01947F  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\font\inter_bold.ttf
+97AD806F526E41546D46365BB3A393145F75B7B1568913DB74549AD8B8DBA872  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\font\inter_medium.ttf
+40D692FCE188E4471E2B3CBA937BE967878F631AD3EBBBDCD587687C7EBE0C82  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\font\inter_regular.ttf
+78A843FADE9D4612A5567302FB595B56976EB5FCEBF4FEA5A5912D638BAFCDE3  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\font\inter_semibold.ttf
+C145B33A7142B55482FDB19AAC79024716CAC69228126DBA920D54CB16C4DADF  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\values\ids.xml
+4156902FF1C265751965EECB40B2E2FD4A75C313F6437FB111A89E78A113ED4D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\values\strings.xml
+DF61732AA20C8B03F639B051318A517989D4F86A86C5141063DFE4E92F421077  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\main\res\values\themes.xml
+A6246D20C87A4CC1BC31632223D9B9C3AA899C49E3A65BFF1B49371477763E32  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\ClockFormatTest.kt
+27F20CE527A38B199A037CE01228B3D7EB8047BDD0E91674E48C8370E04D53AE  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\CrashGuardTest.kt
+4C4C8885CCB4B610F7169FE1D9FA3E38DB198709F86B28AB729E6A8C01C94941  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\GuardTest.kt
+A26ACDF35CC4B5355CF83BD2DD33931C84B74177D846FE1E4697C8527192BEA8  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\HomeTest.kt
+3801E09959D1BE9221576A5A1D6B1564303565A8B887C10B9760326CD69A6E7F  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\IconStyleTest.kt
+986A5DEF3ABEAB44EAAD0DDF99EB9865557F816BDCF45ED3F42E9E7EE16EB231  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\ImageMathTest.kt
+A955DED83B31C9BEB55C95839860EDABE1006248BD988728F1FA59CF871EE147  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\RotationTest.kt
+09F125C77CFEA12ECE3CC109261DBF47FD73AFC151A916FD840C02454A9E5FF4  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\WatchNextTest.kt
+1FF0F8EFE8E01CBDB1567B43395D1E839E5A2B00AC7108053737DADA688EA14D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\app\src\test\java\br\gui\tvmae\core\WeatherTest.kt
+7D3A4AC4DE1C32B59BC6A4EB8ECB8E612CCD0CF1AE1E99F66902DA64DF296172  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\gradle\wrapper\gradle-wrapper.jar
+4566BDFE046C74DD7AA93FA2494E914D29B7B14C86064C2C35885C3603BF117D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\launcher\gradle\wrapper\gradle-wrapper.properties
+49850A95978D97BDA3C8B0B389D382C1864CE09DC7ED23FF2F34608920B285F2  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\scripts\achar-tv.sh
+E70CC3E37FB78F7D7A212B5FB09453286259175A82C6415B564DC32402C27A9A  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\scripts\desativar.sh
+4B0AF30B57E8AA5BEC6589DB7D2F1F7CC69DE7593E64C2BFEA4AF562ADEA0889  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\scripts\enviar-fotos.sh
+3305F09364FA465D8A508A57BDC48D11281935A08264DECEB5068B5B495F282D  C:\plataform-tools\PROJETOR-ORIGINAL\tv-tcl-mae\scripts\reverter.sh
