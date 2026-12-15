@@ -1,0 +1,729 @@
+﻿**********************
+Início da transcrição do Windows PowerShell
+Hora de início: 20261215183401
+Nome de Usuário: HG-PROD\HG
+Executar como Usuário: HG-PROD\HG
+Nome da Configuração: 
+Computador: HG-PROD (Microsoft Windows NT 10.0.19045.0)
+Aplicativo Host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File FASE26_4_COMPARACAO_BYTES_CHUNKS.ps1
+ID do Processo: 11052
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==============================================
+HG.PROJETOR - FASE 26.4
+COMPARACAO BYTE A BYTE DOS CHUNKS
+==============================================
+
+Lendo resources.arsc original...
+Lendo resources.arsc extraido...
+
+TAMANHOS
+Original : 982204
+Extraido : 982204
+
+SHA256
+Original : FA823A46468D5422D35638C6C841EC19BC3F28A7E231B9791ED177AD09C5E836
+Extraido : 05EB05BED66351A1FEC2A3EA4E4B3E9DA55488DFC26EAF5E2E86C3940FEFD4F1
+
+Interpretando estrutura original...
+Interpretando estrutura extraida...
+
+QUANTIDADE DE REGISTROS
+Original : 1
+Extraido : 1
+
+==============================================
+COMPARACAO DOS CHUNKS
+==============================================
+
+CHUNK DIFERENTE: ROOT_HEADER
+Offset: 0 (0x0)
+Tipo: 0x0002
+Tamanho: 982204
+Bytes diferentes: 640
+Sequencias continuas: 610
+Primeiras diferencas:
+  0x86B65: DD -> FD
+  0x86B6E: FF -> FB
+  0x86B71: FF -> FE
+  0x86B9B: FB -> FF
+  0x86BBC: DF -> FF
+  0x86BEE: BF -> FF
+  0x86C50: FF -> FD
+  0x86CD9: FF -> DF
+  0x86CE1: FF -> FE
+  0x86D79: FD -> FF
+  0x86D9E: FF -> 7F
+  0x86DD4: FD -> FF
+  0x86E1B: BF -> FF
+  0x86E76: FF -> EF
+  0x86EA1: FF -> FE
+  0x876E8: FF -> EF
+  0x876EC: FF -> EF
+  0x8773A: DF -> FF
+  0x87746: FF -> FE
+  0x87886: BF -> FF
+  0x878D2: 7F -> FF
+  0x8790E: DF -> D7
+  0x87939: FF -> FD
+  0x87957: FB -> FF
+  0x8795B: FF -> FE
+  0x87988: FF -> DF
+  0x879B0: 3F -> 7F
+  0x879BE: FF -> 7F
+  0x879D5: CF -> EF
+  0x879E9: FD -> FF
+Sequencias de bytes diferentes:
+  Inicio=0x86B65 Fim=0x86B65 Tamanho=1
+  Inicio=0x86B6E Fim=0x86B6E Tamanho=1
+  Inicio=0x86B71 Fim=0x86B71 Tamanho=1
+  Inicio=0x86B9B Fim=0x86B9B Tamanho=1
+  Inicio=0x86BBC Fim=0x86BBC Tamanho=1
+  Inicio=0x86BEE Fim=0x86BEE Tamanho=1
+  Inicio=0x86C50 Fim=0x86C50 Tamanho=1
+  Inicio=0x86CD9 Fim=0x86CD9 Tamanho=1
+  Inicio=0x86CE1 Fim=0x86CE1 Tamanho=1
+  Inicio=0x86D79 Fim=0x86D79 Tamanho=1
+  Inicio=0x86D9E Fim=0x86D9E Tamanho=1
+  Inicio=0x86DD4 Fim=0x86DD4 Tamanho=1
+  Inicio=0x86E1B Fim=0x86E1B Tamanho=1
+  Inicio=0x86E76 Fim=0x86E76 Tamanho=1
+  Inicio=0x86EA1 Fim=0x86EA1 Tamanho=1
+  Inicio=0x876E8 Fim=0x876E8 Tamanho=1
+  Inicio=0x876EC Fim=0x876EC Tamanho=1
+  Inicio=0x8773A Fim=0x8773A Tamanho=1
+  Inicio=0x87746 Fim=0x87746 Tamanho=1
+  Inicio=0x87886 Fim=0x87886 Tamanho=1
+  Inicio=0x878D2 Fim=0x878D2 Tamanho=1
+  Inicio=0x8790E Fim=0x8790E Tamanho=1
+  Inicio=0x87939 Fim=0x87939 Tamanho=1
+  Inicio=0x87957 Fim=0x87957 Tamanho=1
+  Inicio=0x8795B Fim=0x8795B Tamanho=1
+  Inicio=0x87988 Fim=0x87988 Tamanho=1
+  Inicio=0x879B0 Fim=0x879B0 Tamanho=1
+  Inicio=0x879BE Fim=0x879BE Tamanho=1
+  Inicio=0x879D5 Fim=0x879D5 Tamanho=1
+  Inicio=0x879E9 Fim=0x879E9 Tamanho=1
+  Inicio=0x879F6 Fim=0x879F6 Tamanho=1
+  Inicio=0x87A18 Fim=0x87A18 Tamanho=1
+  Inicio=0x87A77 Fim=0x87A77 Tamanho=1
+  Inicio=0x87ABD Fim=0x87ABD Tamanho=1
+  Inicio=0x87B35 Fim=0x87B35 Tamanho=1
+  Inicio=0x87B41 Fim=0x87B41 Tamanho=1
+  Inicio=0x87B75 Fim=0x87B75 Tamanho=1
+  Inicio=0x87C07 Fim=0x87C07 Tamanho=1
+  Inicio=0x87C15 Fim=0x87C15 Tamanho=1
+  Inicio=0x87C2C Fim=0x87C2C Tamanho=1
+  Inicio=0x87C7D Fim=0x87C7D Tamanho=1
+  Inicio=0x87CA5 Fim=0x87CA5 Tamanho=1
+  Inicio=0x87CA8 Fim=0x87CA8 Tamanho=1
+  Inicio=0x87CF1 Fim=0x87CF1 Tamanho=1
+  Inicio=0x87CF7 Fim=0x87CF7 Tamanho=1
+  Inicio=0x87D13 Fim=0x87D13 Tamanho=1
+  Inicio=0x87D37 Fim=0x87D37 Tamanho=1
+  Inicio=0x87D52 Fim=0x87D52 Tamanho=1
+  Inicio=0x87D57 Fim=0x87D57 Tamanho=1
+  Inicio=0x87D68 Fim=0x87D68 Tamanho=1
+  Inicio=0x87D6C Fim=0x87D6C Tamanho=1
+  Inicio=0x87D76 Fim=0x87D76 Tamanho=1
+  Inicio=0x87D78 Fim=0x87D78 Tamanho=1
+  Inicio=0x87DD3 Fim=0x87DD3 Tamanho=1
+  Inicio=0x87DFB Fim=0x87DFB Tamanho=1
+  Inicio=0x87E64 Fim=0x87E64 Tamanho=1
+  Inicio=0x87E6B Fim=0x87E6B Tamanho=1
+  Inicio=0x87E71 Fim=0x87E71 Tamanho=1
+  Inicio=0x87E98 Fim=0x87E98 Tamanho=1
+  Inicio=0x87EA7 Fim=0x87EA7 Tamanho=1
+  Inicio=0x87EC2 Fim=0x87EC2 Tamanho=1
+  Inicio=0x87EE6 Fim=0x87EE6 Tamanho=1
+  Inicio=0x87F02 Fim=0x87F02 Tamanho=1
+  Inicio=0x87F18 Fim=0x87F18 Tamanho=1
+  Inicio=0x87F22 Fim=0x87F22 Tamanho=1
+  Inicio=0x87F26 Fim=0x87F26 Tamanho=1
+  Inicio=0x87F55 Fim=0x87F55 Tamanho=1
+  Inicio=0x87F81 Fim=0x87F81 Tamanho=1
+  Inicio=0x87FA2 Fim=0x87FA2 Tamanho=1
+  Inicio=0x87FBE Fim=0x87FBE Tamanho=1
+  Inicio=0x87FDC Fim=0x87FDC Tamanho=1
+  Inicio=0x87FEA Fim=0x87FEA Tamanho=1
+  Inicio=0x87FF3 Fim=0x87FF3 Tamanho=1
+  Inicio=0x88036 Fim=0x88036 Tamanho=1
+  Inicio=0x88098 Fim=0x88099 Tamanho=2
+  Inicio=0x88121 Fim=0x88121 Tamanho=1
+  Inicio=0x88147 Fim=0x88147 Tamanho=1
+  Inicio=0x88149 Fim=0x88149 Tamanho=1
+  Inicio=0x8815E Fim=0x8815E Tamanho=1
+  Inicio=0x8817D Fim=0x8817D Tamanho=1
+  Inicio=0x88194 Fim=0x88194 Tamanho=1
+  Inicio=0x88197 Fim=0x88197 Tamanho=1
+  Inicio=0x88290 Fim=0x88290 Tamanho=1
+  Inicio=0x88333 Fim=0x88333 Tamanho=1
+  Inicio=0x88381 Fim=0x88381 Tamanho=1
+  Inicio=0x883B8 Fim=0x883B8 Tamanho=1
+  Inicio=0x88402 Fim=0x88402 Tamanho=1
+  Inicio=0x88469 Fim=0x88469 Tamanho=1
+  Inicio=0x8850E Fim=0x8850E Tamanho=1
+  Inicio=0x88529 Fim=0x88529 Tamanho=1
+  Inicio=0x88578 Fim=0x88578 Tamanho=1
+  Inicio=0x885A7 Fim=0x885A7 Tamanho=1
+  Inicio=0x885E1 Fim=0x885E1 Tamanho=1
+  Inicio=0x88640 Fim=0x88640 Tamanho=1
+  Inicio=0x8866D Fim=0x8866D Tamanho=1
+  Inicio=0x886F0 Fim=0x886F0 Tamanho=1
+  Inicio=0x886F3 Fim=0x886F3 Tamanho=1
+  Inicio=0x88700 Fim=0x88700 Tamanho=1
+  Inicio=0x88709 Fim=0x88709 Tamanho=1
+  Inicio=0x88723 Fim=0x88723 Tamanho=1
+  Inicio=0x8873E Fim=0x8873F Tamanho=2
+  Inicio=0x88741 Fim=0x88741 Tamanho=1
+  Inicio=0x8874D Fim=0x8874D Tamanho=1
+  Inicio=0x8875F Fim=0x8875F Tamanho=1
+  Inicio=0x88762 Fim=0x88762 Tamanho=1
+  Inicio=0x88765 Fim=0x88765 Tamanho=1
+  Inicio=0x8876A Fim=0x8876A Tamanho=1
+  Inicio=0x8876E Fim=0x8876E Tamanho=1
+  Inicio=0x88776 Fim=0x88776 Tamanho=1
+  Inicio=0x88786 Fim=0x88786 Tamanho=1
+  Inicio=0x88795 Fim=0x88795 Tamanho=1
+  Inicio=0x887BF Fim=0x887BF Tamanho=1
+  Inicio=0x887D7 Fim=0x887D7 Tamanho=1
+  Inicio=0x887EF Fim=0x887EF Tamanho=1
+  Inicio=0x887F3 Fim=0x887F3 Tamanho=1
+  Inicio=0x887F5 Fim=0x887F5 Tamanho=1
+  Inicio=0x88805 Fim=0x88805 Tamanho=1
+  Inicio=0x8880D Fim=0x8880E Tamanho=2
+  Inicio=0x88810 Fim=0x88810 Tamanho=1
+  Inicio=0x88817 Fim=0x88817 Tamanho=1
+  Inicio=0x88834 Fim=0x88835 Tamanho=2
+  Inicio=0x8885C Fim=0x8885C Tamanho=1
+  Inicio=0x88890 Fim=0x88890 Tamanho=1
+  Inicio=0x88894 Fim=0x88894 Tamanho=1
+  Inicio=0x888D7 Fim=0x888D7 Tamanho=1
+  Inicio=0x888E6 Fim=0x888E6 Tamanho=1
+  Inicio=0x8890A Fim=0x8890A Tamanho=1
+  Inicio=0x88918 Fim=0x88918 Tamanho=1
+  Inicio=0x88939 Fim=0x88939 Tamanho=1
+  Inicio=0x88950 Fim=0x88950 Tamanho=1
+  Inicio=0x88961 Fim=0x88961 Tamanho=1
+  Inicio=0x8897F Fim=0x8897F Tamanho=1
+  Inicio=0x8898A Fim=0x8898A Tamanho=1
+  Inicio=0x88992 Fim=0x88992 Tamanho=1
+  Inicio=0x8899E Fim=0x8899E Tamanho=1
+  Inicio=0x889AF Fim=0x889AF Tamanho=1
+  Inicio=0x889BA Fim=0x889BA Tamanho=1
+  Inicio=0x889C5 Fim=0x889C5 Tamanho=1
+  Inicio=0x889DA Fim=0x889DA Tamanho=1
+  Inicio=0x889DD Fim=0x889DD Tamanho=1
+  Inicio=0x889E4 Fim=0x889E4 Tamanho=1
+  Inicio=0x889FF Fim=0x889FF Tamanho=1
+  Inicio=0x88A04 Fim=0x88A04 Tamanho=1
+  Inicio=0x88A0C Fim=0x88A0C Tamanho=1
+  Inicio=0x88A23 Fim=0x88A23 Tamanho=1
+  Inicio=0x88A26 Fim=0x88A26 Tamanho=1
+  Inicio=0x88A31 Fim=0x88A32 Tamanho=2
+  Inicio=0x88A3E Fim=0x88A3E Tamanho=1
+  Inicio=0x88A43 Fim=0x88A43 Tamanho=1
+  Inicio=0x88A53 Fim=0x88A53 Tamanho=1
+  Inicio=0x88A57 Fim=0x88A57 Tamanho=1
+  Inicio=0x88A59 Fim=0x88A59 Tamanho=1
+  Inicio=0x88A60 Fim=0x88A60 Tamanho=1
+  Inicio=0x88A67 Fim=0x88A67 Tamanho=1
+  Inicio=0x88A6C Fim=0x88A6C Tamanho=1
+  Inicio=0x88A81 Fim=0x88A81 Tamanho=1
+  Inicio=0x88A8F Fim=0x88A8F Tamanho=1
+  Inicio=0x88A92 Fim=0x88A92 Tamanho=1
+  Inicio=0x88AA1 Fim=0x88AA1 Tamanho=1
+  Inicio=0x88AA3 Fim=0x88AA3 Tamanho=1
+  Inicio=0x88AB3 Fim=0x88AB3 Tamanho=1
+  Inicio=0x88ACD Fim=0x88ACD Tamanho=1
+  Inicio=0x88AD3 Fim=0x88AD3 Tamanho=1
+  Inicio=0x88ED6 Fim=0x88ED6 Tamanho=1
+  Inicio=0x88EFD Fim=0x88EFD Tamanho=1
+  Inicio=0x88F69 Fim=0x88F69 Tamanho=1
+  Inicio=0x88FD1 Fim=0x88FD1 Tamanho=1
+  Inicio=0x89011 Fim=0x89011 Tamanho=1
+  Inicio=0x8901C Fim=0x8901C Tamanho=1
+  Inicio=0x8903D Fim=0x8903D Tamanho=1
+  Inicio=0x8906E Fim=0x8906E Tamanho=1
+  Inicio=0x8907B Fim=0x8907B Tamanho=1
+  Inicio=0x89116 Fim=0x89116 Tamanho=1
+  Inicio=0x8913C Fim=0x8913C Tamanho=1
+  Inicio=0x89172 Fim=0x89172 Tamanho=1
+  Inicio=0x8919B Fim=0x8919B Tamanho=1
+  Inicio=0x891AB Fim=0x891AB Tamanho=1
+  Inicio=0x891C1 Fim=0x891C1 Tamanho=1
+  Inicio=0x891C8 Fim=0x891C8 Tamanho=1
+  Inicio=0x8920A Fim=0x8920A Tamanho=1
+  Inicio=0x89227 Fim=0x89227 Tamanho=1
+  Inicio=0x89242 Fim=0x89242 Tamanho=1
+  Inicio=0x892A1 Fim=0x892A1 Tamanho=1
+  Inicio=0x892A7 Fim=0x892A7 Tamanho=1
+  Inicio=0x892AC Fim=0x892AC Tamanho=1
+  Inicio=0x89AE2 Fim=0x89AE2 Tamanho=1
+  Inicio=0x89B7F Fim=0x89B7F Tamanho=1
+  Inicio=0x89BC0 Fim=0x89BC0 Tamanho=1
+  Inicio=0x89BEB Fim=0x89BEB Tamanho=1
+  Inicio=0x89BFF Fim=0x89BFF Tamanho=1
+  Inicio=0x89C37 Fim=0x89C37 Tamanho=1
+  Inicio=0x89C41 Fim=0x89C41 Tamanho=1
+  Inicio=0x89CA5 Fim=0x89CA6 Tamanho=2
+  Inicio=0x89CDA Fim=0x89CDA Tamanho=1
+  Inicio=0x89CF9 Fim=0x89CF9 Tamanho=1
+  Inicio=0x89D01 Fim=0x89D01 Tamanho=1
+  Inicio=0x89D68 Fim=0x89D68 Tamanho=1
+  Inicio=0x89D77 Fim=0x89D77 Tamanho=1
+  Inicio=0x89D80 Fim=0x89D80 Tamanho=1
+  Inicio=0x89E00 Fim=0x89E01 Tamanho=2
+  Inicio=0x89E79 Fim=0x89E79 Tamanho=1
+  Inicio=0x89E97 Fim=0x89E97 Tamanho=1
+  Inicio=0x89F9F Fim=0x89F9F Tamanho=1
+  Inicio=0x89FB6 Fim=0x89FB6 Tamanho=1
+  Inicio=0x89FD3 Fim=0x89FD3 Tamanho=1
+  Inicio=0x8A00F Fim=0x8A00F Tamanho=1
+  Inicio=0x8A0AE Fim=0x8A0AE Tamanho=1
+  Inicio=0x8A0CF Fim=0x8A0CF Tamanho=1
+  Inicio=0x8A0EE Fim=0x8A0EE Tamanho=1
+  Inicio=0x8A0FD Fim=0x8A0FD Tamanho=1
+  Inicio=0x8A10E Fim=0x8A10E Tamanho=1
+  Inicio=0x8A12A Fim=0x8A12A Tamanho=1
+  Inicio=0x8A150 Fim=0x8A150 Tamanho=1
+  Inicio=0x8A1A2 Fim=0x8A1A2 Tamanho=1
+  Inicio=0x8A1A5 Fim=0x8A1A5 Tamanho=1
+  Inicio=0x8A21B Fim=0x8A21B Tamanho=1
+  Inicio=0x8A25C Fim=0x8A25C Tamanho=1
+  Inicio=0x8A261 Fim=0x8A261 Tamanho=1
+  Inicio=0x8A286 Fim=0x8A286 Tamanho=1
+  Inicio=0x8A29D Fim=0x8A29D Tamanho=1
+  Inicio=0x8A2AA Fim=0x8A2AB Tamanho=2
+  Inicio=0x8A2B1 Fim=0x8A2B1 Tamanho=1
+  Inicio=0xE86D5 Fim=0xE86D5 Tamanho=1
+  Inicio=0xE86E4 Fim=0xE86E4 Tamanho=1
+  Inicio=0xE86FC Fim=0xE86FC Tamanho=1
+  Inicio=0xE8765 Fim=0xE8765 Tamanho=1
+  Inicio=0xE87CF Fim=0xE87CF Tamanho=1
+  Inicio=0xE881A Fim=0xE881A Tamanho=1
+  Inicio=0xE8834 Fim=0xE8834 Tamanho=1
+  Inicio=0xE8859 Fim=0xE8859 Tamanho=1
+  Inicio=0xE8889 Fim=0xE8889 Tamanho=1
+  Inicio=0xE88A6 Fim=0xE88A6 Tamanho=1
+  Inicio=0xE88AF Fim=0xE88AF Tamanho=1
+  Inicio=0xE88D9 Fim=0xE88D9 Tamanho=1
+  Inicio=0xE88F3 Fim=0xE88F3 Tamanho=1
+  Inicio=0xE8922 Fim=0xE8922 Tamanho=1
+  Inicio=0xE893A Fim=0xE893A Tamanho=1
+  Inicio=0xE896C Fim=0xE896C Tamanho=1
+  Inicio=0xE89DB Fim=0xE89DB Tamanho=1
+  Inicio=0xE8A34 Fim=0xE8A34 Tamanho=1
+  Inicio=0xE8A8A Fim=0xE8A8A Tamanho=1
+  Inicio=0xE8AA2 Fim=0xE8AA2 Tamanho=1
+  Inicio=0xE8AA8 Fim=0xE8AA8 Tamanho=1
+  Inicio=0xE8AC3 Fim=0xE8AC3 Tamanho=1
+  Inicio=0xE8ADA Fim=0xE8ADA Tamanho=1
+  Inicio=0xE8AEA Fim=0xE8AEA Tamanho=1
+  Inicio=0xE8B1A Fim=0xE8B1A Tamanho=1
+  Inicio=0xE8B39 Fim=0xE8B39 Tamanho=1
+  Inicio=0xE8B4D Fim=0xE8B4D Tamanho=1
+  Inicio=0xE8B52 Fim=0xE8B52 Tamanho=1
+  Inicio=0xE8B68 Fim=0xE8B68 Tamanho=1
+  Inicio=0xE8B6F Fim=0xE8B6F Tamanho=1
+  Inicio=0xE8B96 Fim=0xE8B96 Tamanho=1
+  Inicio=0xE8BB3 Fim=0xE8BB3 Tamanho=1
+  Inicio=0xE8BC3 Fim=0xE8BC3 Tamanho=1
+  Inicio=0xE8BCE Fim=0xE8BCE Tamanho=1
+  Inicio=0xE8BDE Fim=0xE8BDE Tamanho=1
+  Inicio=0xE8BEA Fim=0xE8BEA Tamanho=1
+  Inicio=0xE8BF4 Fim=0xE8BF4 Tamanho=1
+  Inicio=0xE8BFE Fim=0xE8BFE Tamanho=1
+  Inicio=0xE8C0E Fim=0xE8C0E Tamanho=1
+  Inicio=0xE8C35 Fim=0xE8C35 Tamanho=1
+  Inicio=0xE8C3B Fim=0xE8C3B Tamanho=1
+  Inicio=0xE8C4B Fim=0xE8C4B Tamanho=1
+  Inicio=0xE8C70 Fim=0xE8C70 Tamanho=1
+  Inicio=0xE8C79 Fim=0xE8C79 Tamanho=1
+  Inicio=0xE8C81 Fim=0xE8C81 Tamanho=1
+  Inicio=0xE8C86 Fim=0xE8C86 Tamanho=1
+  Inicio=0xE8C8E Fim=0xE8C8E Tamanho=1
+  Inicio=0xE8C93 Fim=0xE8C93 Tamanho=1
+  Inicio=0xE8C97 Fim=0xE8C97 Tamanho=1
+  Inicio=0xE8CA8 Fim=0xE8CA8 Tamanho=1
+  Inicio=0xE8CB2 Fim=0xE8CB2 Tamanho=1
+  Inicio=0xE8CB6 Fim=0xE8CB6 Tamanho=1
+  Inicio=0xE8CD0 Fim=0xE8CD0 Tamanho=1
+  Inicio=0xE8CD7 Fim=0xE8CD7 Tamanho=1
+  Inicio=0xE8CDD Fim=0xE8CDD Tamanho=1
+  Inicio=0xE8D01 Fim=0xE8D01 Tamanho=1
+  Inicio=0xE8D03 Fim=0xE8D03 Tamanho=1
+  Inicio=0xE8D06 Fim=0xE8D06 Tamanho=1
+  Inicio=0xE8D0B Fim=0xE8D0B Tamanho=1
+  Inicio=0xE8D1C Fim=0xE8D1C Tamanho=1
+  Inicio=0xE8D2F Fim=0xE8D30 Tamanho=2
+  Inicio=0xE8D3F Fim=0xE8D3F Tamanho=1
+  Inicio=0xE8D4B Fim=0xE8D4B Tamanho=1
+  Inicio=0xE8D50 Fim=0xE8D50 Tamanho=1
+  Inicio=0xE8D91 Fim=0xE8D91 Tamanho=1
+  Inicio=0xE8D98 Fim=0xE8D98 Tamanho=1
+  Inicio=0xE8DA5 Fim=0xE8DA5 Tamanho=1
+  Inicio=0xE8DA9 Fim=0xE8DA9 Tamanho=1
+  Inicio=0xE8DAC Fim=0xE8DAC Tamanho=1
+  Inicio=0xE8DB5 Fim=0xE8DB5 Tamanho=1
+  Inicio=0xE8DDE Fim=0xE8DDE Tamanho=1
+  Inicio=0xE8DE6 Fim=0xE8DE6 Tamanho=1
+  Inicio=0xE8E01 Fim=0xE8E01 Tamanho=1
+  Inicio=0xE8E06 Fim=0xE8E06 Tamanho=1
+  Inicio=0xE8E2D Fim=0xE8E2D Tamanho=1
+  Inicio=0xE8E37 Fim=0xE8E37 Tamanho=1
+  Inicio=0xE8E45 Fim=0xE8E45 Tamanho=1
+  Inicio=0xE8E63 Fim=0xE8E63 Tamanho=1
+  Inicio=0xE8E76 Fim=0xE8E77 Tamanho=2
+  Inicio=0xE8E83 Fim=0xE8E83 Tamanho=1
+  Inicio=0xE8E85 Fim=0xE8E85 Tamanho=1
+  Inicio=0xE8E89 Fim=0xE8E89 Tamanho=1
+  Inicio=0xE8E8C Fim=0xE8E8C Tamanho=1
+  Inicio=0xE8E99 Fim=0xE8E99 Tamanho=1
+  Inicio=0xE8E9B Fim=0xE8E9B Tamanho=1
+  Inicio=0xE8EA3 Fim=0xE8EA3 Tamanho=1
+  Inicio=0xE8EA6 Fim=0xE8EA6 Tamanho=1
+  Inicio=0xE8EC9 Fim=0xE8EC9 Tamanho=1
+  Inicio=0xE8F2A Fim=0xE8F2A Tamanho=1
+  Inicio=0xE901A Fim=0xE901A Tamanho=1
+  Inicio=0xE904F Fim=0xE904F Tamanho=1
+  Inicio=0xE9061 Fim=0xE9061 Tamanho=1
+  Inicio=0xE90E9 Fim=0xE90E9 Tamanho=1
+  Inicio=0xE9120 Fim=0xE9120 Tamanho=1
+  Inicio=0xE9182 Fim=0xE9182 Tamanho=1
+  Inicio=0xE91BB Fim=0xE91BB Tamanho=1
+  Inicio=0xE92D8 Fim=0xE92D8 Tamanho=1
+  Inicio=0xE92DB Fim=0xE92DB Tamanho=1
+  Inicio=0xE92E2 Fim=0xE92E2 Tamanho=1
+  Inicio=0xE92EE Fim=0xE92EE Tamanho=1
+  Inicio=0xE92F2 Fim=0xE92F2 Tamanho=1
+  Inicio=0xE92FA Fim=0xE92FA Tamanho=1
+  Inicio=0xE92FE Fim=0xE92FE Tamanho=1
+  Inicio=0xE9309 Fim=0xE9309 Tamanho=1
+  Inicio=0xE930D Fim=0xE930D Tamanho=1
+  Inicio=0xE9325 Fim=0xE9325 Tamanho=1
+  Inicio=0xE9332 Fim=0xE9332 Tamanho=1
+  Inicio=0xE933B Fim=0xE933B Tamanho=1
+  Inicio=0xE934F Fim=0xE934F Tamanho=1
+  Inicio=0xE935B Fim=0xE935B Tamanho=1
+  Inicio=0xE9361 Fim=0xE9361 Tamanho=1
+  Inicio=0xE9374 Fim=0xE9374 Tamanho=1
+  Inicio=0xE9377 Fim=0xE9377 Tamanho=1
+  Inicio=0xE9381 Fim=0xE9382 Tamanho=2
+  Inicio=0xE9386 Fim=0xE9386 Tamanho=1
+  Inicio=0xE93C7 Fim=0xE93C7 Tamanho=1
+  Inicio=0xE93CC Fim=0xE93CC Tamanho=1
+  Inicio=0xE93D4 Fim=0xE93D4 Tamanho=1
+  Inicio=0xE93E7 Fim=0xE93E7 Tamanho=1
+  Inicio=0xE9401 Fim=0xE9401 Tamanho=1
+  Inicio=0xE9410 Fim=0xE9410 Tamanho=1
+  Inicio=0xE9417 Fim=0xE9417 Tamanho=1
+  Inicio=0xE941D Fim=0xE941D Tamanho=1
+  Inicio=0xE9435 Fim=0xE9435 Tamanho=1
+  Inicio=0xE943D Fim=0xE943D Tamanho=1
+  Inicio=0xE9445 Fim=0xE9445 Tamanho=1
+  Inicio=0xE945F Fim=0xE945F Tamanho=1
+  Inicio=0xE9467 Fim=0xE9467 Tamanho=1
+  Inicio=0xE9479 Fim=0xE9479 Tamanho=1
+  Inicio=0xE9487 Fim=0xE9487 Tamanho=1
+  Inicio=0xE948F Fim=0xE948F Tamanho=1
+  Inicio=0xE9491 Fim=0xE9491 Tamanho=1
+  Inicio=0xE94BC Fim=0xE94BC Tamanho=1
+  Inicio=0xE94D7 Fim=0xE94D8 Tamanho=2
+  Inicio=0xE94FA Fim=0xE94FA Tamanho=1
+  Inicio=0xE950C Fim=0xE950C Tamanho=1
+  Inicio=0xE9536 Fim=0xE9536 Tamanho=1
+  Inicio=0xE9539 Fim=0xE9539 Tamanho=1
+  Inicio=0xE9545 Fim=0xE9545 Tamanho=1
+  Inicio=0xE954C Fim=0xE954C Tamanho=1
+  Inicio=0xE9557 Fim=0xE9557 Tamanho=1
+  Inicio=0xE9563 Fim=0xE9563 Tamanho=1
+  Inicio=0xE956A Fim=0xE956A Tamanho=1
+  Inicio=0xE957D Fim=0xE957D Tamanho=1
+  Inicio=0xE958B Fim=0xE958B Tamanho=1
+  Inicio=0xE9591 Fim=0xE9591 Tamanho=1
+  Inicio=0xE959F Fim=0xE959F Tamanho=1
+  Inicio=0xE95B9 Fim=0xE95B9 Tamanho=1
+  Inicio=0xE95D5 Fim=0xE95D5 Tamanho=1
+  Inicio=0xE95EC Fim=0xE95EC Tamanho=1
+  Inicio=0xE95F7 Fim=0xE95F7 Tamanho=1
+  Inicio=0xE9624 Fim=0xE9624 Tamanho=1
+  Inicio=0xE9635 Fim=0xE9635 Tamanho=1
+  Inicio=0xE964B Fim=0xE964B Tamanho=1
+  Inicio=0xE9650 Fim=0xE9650 Tamanho=1
+  Inicio=0xE9652 Fim=0xE9652 Tamanho=1
+  Inicio=0xE9666 Fim=0xE9666 Tamanho=1
+  Inicio=0xE966F Fim=0xE966F Tamanho=1
+  Inicio=0xE9687 Fim=0xE9687 Tamanho=1
+  Inicio=0xE968F Fim=0xE968F Tamanho=1
+  Inicio=0xE9697 Fim=0xE9697 Tamanho=1
+  Inicio=0xE96B0 Fim=0xE96B1 Tamanho=2
+  Inicio=0xE96BE Fim=0xE96BE Tamanho=1
+  Inicio=0xE96C1 Fim=0xE96C1 Tamanho=1
+  Inicio=0xEAB0D Fim=0xEAB0D Tamanho=1
+  Inicio=0xEAB48 Fim=0xEAB48 Tamanho=1
+  Inicio=0xEABDB Fim=0xEABDB Tamanho=1
+  Inicio=0xEAC14 Fim=0xEAC14 Tamanho=1
+  Inicio=0xEAC47 Fim=0xEAC47 Tamanho=1
+  Inicio=0xEAC4F Fim=0xEAC4F Tamanho=1
+  Inicio=0xEAD03 Fim=0xEAD03 Tamanho=1
+  Inicio=0xEADEB Fim=0xEADEB Tamanho=1
+  Inicio=0xEAE52 Fim=0xEAE52 Tamanho=1
+  Inicio=0xEAE89 Fim=0xEAE89 Tamanho=1
+  Inicio=0xEAE98 Fim=0xEAE98 Tamanho=1
+  Inicio=0xEAEC2 Fim=0xEAEC2 Tamanho=1
+  Inicio=0xEBF72 Fim=0xEBF72 Tamanho=1
+  Inicio=0xEBF76 Fim=0xEBF76 Tamanho=1
+  Inicio=0xEBF8C Fim=0xEBF8C Tamanho=1
+  Inicio=0xEBF9A Fim=0xEBF9A Tamanho=1
+  Inicio=0xEBFA6 Fim=0xEBFA6 Tamanho=1
+  Inicio=0xEBFB4 Fim=0xEBFB4 Tamanho=1
+  Inicio=0xEBFB9 Fim=0xEBFB9 Tamanho=1
+  Inicio=0xEBFFA Fim=0xEBFFA Tamanho=1
+  Inicio=0xEBFFE Fim=0xEBFFE Tamanho=1
+  Inicio=0xEC001 Fim=0xEC001 Tamanho=1
+  Inicio=0xEC028 Fim=0xEC028 Tamanho=1
+  Inicio=0xEC02A Fim=0xEC02A Tamanho=1
+  Inicio=0xEC08C Fim=0xEC08C Tamanho=1
+  Inicio=0xEC09A Fim=0xEC09B Tamanho=2
+  Inicio=0xEC0C6 Fim=0xEC0C6 Tamanho=1
+  Inicio=0xEC0E7 Fim=0xEC0E7 Tamanho=1
+  Inicio=0xEC1D8 Fim=0xEC1D8 Tamanho=1
+  Inicio=0xEC1EE Fim=0xEC1EE Tamanho=1
+  Inicio=0xEC2BF Fim=0xEC2BF Tamanho=1
+  Inicio=0xEC2CB Fim=0xEC2CB Tamanho=1
+  Inicio=0xEC6E3 Fim=0xEC6E3 Tamanho=1
+  Inicio=0xEC6E5 Fim=0xEC6E5 Tamanho=1
+  Inicio=0xEC6EC Fim=0xEC6EC Tamanho=1
+  Inicio=0xEC6FD Fim=0xEC6FD Tamanho=1
+  Inicio=0xEC726 Fim=0xEC726 Tamanho=1
+  Inicio=0xEC729 Fim=0xEC729 Tamanho=1
+  Inicio=0xEC744 Fim=0xEC744 Tamanho=1
+  Inicio=0xEC759 Fim=0xEC759 Tamanho=1
+  Inicio=0xEC75C Fim=0xEC75C Tamanho=1
+  Inicio=0xEC76E Fim=0xEC76E Tamanho=1
+  Inicio=0xEC774 Fim=0xEC774 Tamanho=1
+  Inicio=0xEC777 Fim=0xEC777 Tamanho=1
+  Inicio=0xEC78C Fim=0xEC78C Tamanho=1
+  Inicio=0xEC7A5 Fim=0xEC7A5 Tamanho=1
+  Inicio=0xEC7A7 Fim=0xEC7A7 Tamanho=1
+  Inicio=0xEC7C0 Fim=0xEC7C0 Tamanho=1
+  Inicio=0xEC7D2 Fim=0xEC7D2 Tamanho=1
+  Inicio=0xEC7D4 Fim=0xEC7D4 Tamanho=1
+  Inicio=0xEC7D6 Fim=0xEC7D6 Tamanho=1
+  Inicio=0xEC7E7 Fim=0xEC7E7 Tamanho=1
+  Inicio=0xEC7EB Fim=0xEC7EB Tamanho=1
+  Inicio=0xEC7F9 Fim=0xEC7F9 Tamanho=1
+  Inicio=0xEC7FB Fim=0xEC7FB Tamanho=1
+  Inicio=0xEC810 Fim=0xEC811 Tamanho=2
+  Inicio=0xEC827 Fim=0xEC827 Tamanho=1
+  Inicio=0xEC829 Fim=0xEC82A Tamanho=2
+  Inicio=0xEC83B Fim=0xEC83B Tamanho=1
+  Inicio=0xEC857 Fim=0xEC858 Tamanho=2
+  Inicio=0xEC861 Fim=0xEC861 Tamanho=1
+  Inicio=0xEC876 Fim=0xEC876 Tamanho=1
+  Inicio=0xEC892 Fim=0xEC892 Tamanho=1
+  Inicio=0xEC895 Fim=0xEC895 Tamanho=1
+  Inicio=0xEC898 Fim=0xEC898 Tamanho=1
+  Inicio=0xEC89D Fim=0xEC89D Tamanho=1
+  Inicio=0xEC8AD Fim=0xEC8AD Tamanho=1
+  Inicio=0xEC8C0 Fim=0xEC8C0 Tamanho=1
+  Inicio=0xEC8D3 Fim=0xEC8D3 Tamanho=1
+  Inicio=0xEC8F1 Fim=0xEC8F1 Tamanho=1
+  Inicio=0xEC901 Fim=0xEC901 Tamanho=1
+  Inicio=0xEC910 Fim=0xEC910 Tamanho=1
+  Inicio=0xEC970 Fim=0xEC970 Tamanho=1
+  Inicio=0xEC972 Fim=0xEC972 Tamanho=1
+  Inicio=0xEC979 Fim=0xEC979 Tamanho=1
+  Inicio=0xEC983 Fim=0xEC984 Tamanho=2
+  Inicio=0xEC9AE Fim=0xEC9AE Tamanho=1
+  Inicio=0xEC9DF Fim=0xEC9DF Tamanho=1
+  Inicio=0xEC9EC Fim=0xEC9EC Tamanho=1
+  Inicio=0xEC9F1 Fim=0xEC9F1 Tamanho=1
+  Inicio=0xEC9F4 Fim=0xEC9F4 Tamanho=1
+  Inicio=0xEC9F6 Fim=0xEC9F6 Tamanho=1
+  Inicio=0xECA08 Fim=0xECA08 Tamanho=1
+  Inicio=0xECA2C Fim=0xECA2C Tamanho=1
+  Inicio=0xECA3A Fim=0xECA3A Tamanho=1
+  Inicio=0xECA40 Fim=0xECA40 Tamanho=1
+  Inicio=0xECA49 Fim=0xECA49 Tamanho=1
+  Inicio=0xECA4C Fim=0xECA4C Tamanho=1
+  Inicio=0xECA4E Fim=0xECA4E Tamanho=1
+  Inicio=0xECA57 Fim=0xECA57 Tamanho=1
+  Inicio=0xECA7A Fim=0xECA7A Tamanho=1
+  Inicio=0xECA81 Fim=0xECA81 Tamanho=1
+  Inicio=0xECA88 Fim=0xECA88 Tamanho=1
+  Inicio=0xECA91 Fim=0xECA91 Tamanho=1
+  Inicio=0xECA95 Fim=0xECA96 Tamanho=2
+  Inicio=0xECAA0 Fim=0xECAA0 Tamanho=1
+  Inicio=0xECAA4 Fim=0xECAA4 Tamanho=1
+  Inicio=0xECAB3 Fim=0xECAB3 Tamanho=1
+  Inicio=0xEDAD4 Fim=0xEDAD4 Tamanho=1
+  Inicio=0xEDAD9 Fim=0xEDAD9 Tamanho=1
+  Inicio=0xEDAFE Fim=0xEDAFE Tamanho=1
+  Inicio=0xEDB16 Fim=0xEDB16 Tamanho=1
+  Inicio=0xEDB34 Fim=0xEDB34 Tamanho=1
+  Inicio=0xEDB3A Fim=0xEDB3A Tamanho=1
+  Inicio=0xEDB41 Fim=0xEDB41 Tamanho=1
+  Inicio=0xEDB4E Fim=0xEDB4E Tamanho=1
+  Inicio=0xEDB58 Fim=0xEDB59 Tamanho=2
+  Inicio=0xEDB5C Fim=0xEDB5D Tamanho=2
+  Inicio=0xEDB7B Fim=0xEDB7B Tamanho=1
+  Inicio=0xEDB81 Fim=0xEDB81 Tamanho=1
+  Inicio=0xEDB89 Fim=0xEDB89 Tamanho=1
+  Inicio=0xEDB8F Fim=0xEDB8F Tamanho=1
+  Inicio=0xEDBFD Fim=0xEDBFD Tamanho=1
+  Inicio=0xEDC00 Fim=0xEDC00 Tamanho=1
+  Inicio=0xEDC04 Fim=0xEDC04 Tamanho=1
+  Inicio=0xEDC38 Fim=0xEDC38 Tamanho=1
+  Inicio=0xEDC3B Fim=0xEDC3B Tamanho=1
+  Inicio=0xEDC3E Fim=0xEDC3E Tamanho=1
+  Inicio=0xEDC4C Fim=0xEDC4C Tamanho=1
+  Inicio=0xEDCB3 Fim=0xEDCB3 Tamanho=1
+  Inicio=0xEDCBB Fim=0xEDCBB Tamanho=1
+  Inicio=0xEDCBD Fim=0xEDCBD Tamanho=1
+  Inicio=0xEDCDB Fim=0xEDCDC Tamanho=2
+  Inicio=0xEDCE6 Fim=0xEDCE7 Tamanho=2
+  Inicio=0xEDCF7 Fim=0xEDCF7 Tamanho=1
+  Inicio=0xEDD04 Fim=0xEDD04 Tamanho=1
+  Inicio=0xEDD0A Fim=0xEDD0A Tamanho=1
+  Inicio=0xEDD12 Fim=0xEDD12 Tamanho=1
+  Inicio=0xEDD17 Fim=0xEDD17 Tamanho=1
+  Inicio=0xEDD4A Fim=0xEDD4A Tamanho=1
+  Inicio=0xEDD56 Fim=0xEDD56 Tamanho=1
+  Inicio=0xEDD5C Fim=0xEDD5C Tamanho=1
+  Inicio=0xEDD5F Fim=0xEDD5F Tamanho=1
+  Inicio=0xEDD72 Fim=0xEDD72 Tamanho=1
+  Inicio=0xEDD78 Fim=0xEDD78 Tamanho=1
+  Inicio=0xEDD80 Fim=0xEDD80 Tamanho=1
+  Inicio=0xEDD86 Fim=0xEDD86 Tamanho=1
+  Inicio=0xEDD98 Fim=0xEDD98 Tamanho=1
+  Inicio=0xEDDA4 Fim=0xEDDA4 Tamanho=1
+  Inicio=0xEDDB2 Fim=0xEDDB2 Tamanho=1
+  Inicio=0xEDDC7 Fim=0xEDDC7 Tamanho=1
+  Inicio=0xEDDCA Fim=0xEDDCA Tamanho=1
+  Inicio=0xEDDD2 Fim=0xEDDD2 Tamanho=1
+  Inicio=0xEDDD5 Fim=0xEDDD5 Tamanho=1
+  Inicio=0xEDDF6 Fim=0xEDDF7 Tamanho=2
+  Inicio=0xEDDFE Fim=0xEDDFE Tamanho=1
+  Inicio=0xEDE20 Fim=0xEDE20 Tamanho=1
+  Inicio=0xEDE2D Fim=0xEDE2D Tamanho=1
+  Inicio=0xEDE3F Fim=0xEDE3F Tamanho=1
+  Inicio=0xEDE4B Fim=0xEDE4B Tamanho=1
+  Inicio=0xEDE52 Fim=0xEDE52 Tamanho=1
+  Inicio=0xEDE5B Fim=0xEDE5B Tamanho=1
+  Inicio=0xEDE6E Fim=0xEDE6E Tamanho=1
+  Inicio=0xEDE9A Fim=0xEDE9A Tamanho=1
+  Inicio=0xEDEBE Fim=0xEDEBE Tamanho=1
+  Inicio=0xEDED0 Fim=0xEDED0 Tamanho=1
+  Inicio=0xEDEE2 Fim=0xEDEE2 Tamanho=1
+  Inicio=0xEDEEE Fim=0xEDEEE Tamanho=1
+  Inicio=0xEDEF3 Fim=0xEDEF5 Tamanho=3
+  Inicio=0xEDEFB Fim=0xEDEFB Tamanho=1
+  Inicio=0xEDF07 Fim=0xEDF07 Tamanho=1
+  Inicio=0xEDF0F Fim=0xEDF0F Tamanho=1
+  Inicio=0xEDF29 Fim=0xEDF29 Tamanho=1
+  Inicio=0xEDF3B Fim=0xEDF3B Tamanho=1
+  Inicio=0xEDF41 Fim=0xEDF41 Tamanho=1
+  Inicio=0xEDF46 Fim=0xEDF46 Tamanho=1
+  Inicio=0xEDF5E Fim=0xEDF5E Tamanho=1
+  Inicio=0xEDF76 Fim=0xEDF76 Tamanho=1
+  Inicio=0xEDFB9 Fim=0xEDFB9 Tamanho=1
+  Inicio=0xEDFC9 Fim=0xEDFC9 Tamanho=1
+  Inicio=0xEDFCC Fim=0xEDFCC Tamanho=1
+  Inicio=0xEDFDF Fim=0xEDFDF Tamanho=1
+  Inicio=0xEDFF8 Fim=0xEDFF8 Tamanho=1
+  Inicio=0xEE002 Fim=0xEE002 Tamanho=1
+  Inicio=0xEE006 Fim=0xEE007 Tamanho=2
+  Inicio=0xEE00C Fim=0xEE00C Tamanho=1
+  Inicio=0xEE023 Fim=0xEE023 Tamanho=1
+  Inicio=0xEE029 Fim=0xEE029 Tamanho=1
+  Inicio=0xEE048 Fim=0xEE048 Tamanho=1
+  Inicio=0xEE056 Fim=0xEE056 Tamanho=1
+  Inicio=0xEE058 Fim=0xEE058 Tamanho=1
+  Inicio=0xEE07F Fim=0xEE07F Tamanho=1
+  Inicio=0xEE08E Fim=0xEE08E Tamanho=1
+  Inicio=0xEE094 Fim=0xEE094 Tamanho=1
+  Inicio=0xEE0B0 Fim=0xEE0B0 Tamanho=1
+  Inicio=0xEE0BC Fim=0xEE0BC Tamanho=1
+  Inicio=0xEE0C3 Fim=0xEE0C3 Tamanho=1
+  Inicio=0xEE0CB Fim=0xEE0CB Tamanho=1
+  Inicio=0xEE0E3 Fim=0xEE0E3 Tamanho=1
+  Inicio=0xEE0E7 Fim=0xEE0E7 Tamanho=1
+  Inicio=0xEE0F0 Fim=0xEE0F0 Tamanho=1
+  Inicio=0xEE0FC Fim=0xEE0FC Tamanho=1
+  Inicio=0xEE100 Fim=0xEE100 Tamanho=1
+  Inicio=0xEE104 Fim=0xEE104 Tamanho=1
+  Inicio=0xEE11C Fim=0xEE11D Tamanho=2
+  Inicio=0xEE120 Fim=0xEE120 Tamanho=1
+  Inicio=0xEE125 Fim=0xEE125 Tamanho=1
+  Inicio=0xEE13A Fim=0xEE13A Tamanho=1
+  Inicio=0xEE140 Fim=0xEE140 Tamanho=1
+  Inicio=0xEE145 Fim=0xEE146 Tamanho=2
+  Inicio=0xEE14F Fim=0xEE14F Tamanho=1
+  Inicio=0xEE162 Fim=0xEE162 Tamanho=1
+  Inicio=0xEE166 Fim=0xEE166 Tamanho=1
+  Inicio=0xEE17F Fim=0xEE17F Tamanho=1
+  Inicio=0xEE18C Fim=0xEE18C Tamanho=1
+  Inicio=0xEE1A3 Fim=0xEE1A3 Tamanho=1
+  Inicio=0xEE1A7 Fim=0xEE1A7 Tamanho=1
+  Inicio=0xEE1AC Fim=0xEE1AC Tamanho=1
+  Inicio=0xEE1B0 Fim=0xEE1B0 Tamanho=1
+  Inicio=0xEE1B6 Fim=0xEE1B6 Tamanho=1
+  Inicio=0xEE1C4 Fim=0xEE1C4 Tamanho=1
+  Inicio=0xEE1DB Fim=0xEE1DB Tamanho=1
+  Inicio=0xEE1E1 Fim=0xEE1E1 Tamanho=1
+  Inicio=0xEE1E7 Fim=0xEE1E7 Tamanho=1
+  Inicio=0xEE1F4 Fim=0xEE1F4 Tamanho=1
+  Inicio=0xEE1F9 Fim=0xEE1F9 Tamanho=1
+  Inicio=0xEE1FC Fim=0xEE1FC Tamanho=1
+  Inicio=0xEE211 Fim=0xEE211 Tamanho=1
+  Inicio=0xEE228 Fim=0xEE228 Tamanho=1
+  Inicio=0xEE270 Fim=0xEE271 Tamanho=2
+  Inicio=0xEE291 Fim=0xEE291 Tamanho=1
+  Inicio=0xEE29B Fim=0xEE29B Tamanho=1
+  Inicio=0xEE2A5 Fim=0xEE2A5 Tamanho=1
+  Inicio=0xEE2BF Fim=0xEE2BF Tamanho=1
+
+==============================================
+AUDITORIA DOS INDICES TYPE
+==============================================
+
+==============================================
+RESUMO FINAL
+==============================================
+Chunks original: 1
+Chunks extraido: 1
+Chunks comparados: 1
+Chunks ausentes no extraido: 0
+Chunks ausentes no original: 0
+Total de bytes diferentes nos chunks comparados: 640
+Total de sequencias diferentes: 610
+
+RESULTADO POR CHUNK
+
+Offset Type   Name          Size Different Runs Status    IndexStatus
+------ ----   ----          ---- --------- ---- ------    -----------
+     0 0x0002 ROOT_HEADER 982204       640  610 DIFERENTE -
+
+
+
+OBSERVACAO:
+O cabecalho do PACKAGE e comparado separadamente.
+Os filhos sao comparados individualmente para evitar dupla contagem.
+Nenhum APK foi modificado.
+Nenhum comando foi enviado ao projetor.
+
+FASE 26.4 CONCLUIDA.
+**********************
+Fim da transcrição do Windows PowerShell
+Hora de término: 20261215183403
+**********************
