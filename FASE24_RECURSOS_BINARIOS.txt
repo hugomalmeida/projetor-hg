@@ -1,0 +1,997 @@
+﻿**********************
+Início da transcrição do Windows PowerShell
+Hora de início: 20261215175337
+Nome de Usuário: HG-PROD\HG
+Executar como Usuário: HG-PROD\HG
+Nome da Configuração: 
+Computador: HG-PROD (Microsoft Windows NT 10.0.19045.0)
+Aplicativo Host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\plataform-tools\FASE24_RECURSOS_BINARIOS.ps1
+ID do Processo: 488
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcrição iniciada, o arquivo de saída é C:\plataform-tools\FASE24_RECURSOS_BINARIOS.txt
+==========================================
+ HG.PROJETOR - FASE 24
+ ANALISE BINARIA DO RESOURCES.ARSC
+ SOMENTE LEITURA
+==========================================
+
+==========================================
+ 1. IDENTIFICACAO
+==========================================
+Original: 982204 bytes
+Extraido: 982204 bytes
+SHA256 original: FA823A46468D5422D35638C6C841EC19BC3F28A7E231B9791ED177AD09C5E836
+SHA256 extraido: 05EB05BED66351A1FEC2A3EA4E4B3E9DA55488DFC26EAF5E2E86C3940FEFD4F1
+
+==========================================
+ 2. DIFERENCAS BYTE A BYTE
+==========================================
+Total de bytes diferentes: 640
+
+Primeiros 100 offsets diferentes:
+Offset 0x00086B65 (551781) | Original: DD | Extraido: FD
+Offset 0x00086B6E (551790) | Original: FF | Extraido: FB
+Offset 0x00086B71 (551793) | Original: FF | Extraido: FE
+Offset 0x00086B9B (551835) | Original: FB | Extraido: FF
+Offset 0x00086BBC (551868) | Original: DF | Extraido: FF
+Offset 0x00086BEE (551918) | Original: BF | Extraido: FF
+Offset 0x00086C50 (552016) | Original: FF | Extraido: FD
+Offset 0x00086CD9 (552153) | Original: FF | Extraido: DF
+Offset 0x00086CE1 (552161) | Original: FF | Extraido: FE
+Offset 0x00086D79 (552313) | Original: FD | Extraido: FF
+Offset 0x00086D9E (552350) | Original: FF | Extraido: 7F
+Offset 0x00086DD4 (552404) | Original: FD | Extraido: FF
+Offset 0x00086E1B (552475) | Original: BF | Extraido: FF
+Offset 0x00086E76 (552566) | Original: FF | Extraido: EF
+Offset 0x00086EA1 (552609) | Original: FF | Extraido: FE
+Offset 0x000876E8 (554728) | Original: FF | Extraido: EF
+Offset 0x000876EC (554732) | Original: FF | Extraido: EF
+Offset 0x0008773A (554810) | Original: DF | Extraido: FF
+Offset 0x00087746 (554822) | Original: FF | Extraido: FE
+Offset 0x00087886 (555142) | Original: BF | Extraido: FF
+Offset 0x000878D2 (555218) | Original: 7F | Extraido: FF
+Offset 0x0008790E (555278) | Original: DF | Extraido: D7
+Offset 0x00087939 (555321) | Original: FF | Extraido: FD
+Offset 0x00087957 (555351) | Original: FB | Extraido: FF
+Offset 0x0008795B (555355) | Original: FF | Extraido: FE
+Offset 0x00087988 (555400) | Original: FF | Extraido: DF
+Offset 0x000879B0 (555440) | Original: 3F | Extraido: 7F
+Offset 0x000879BE (555454) | Original: FF | Extraido: 7F
+Offset 0x000879D5 (555477) | Original: CF | Extraido: EF
+Offset 0x000879E9 (555497) | Original: FD | Extraido: FF
+Offset 0x000879F6 (555510) | Original: FF | Extraido: FD
+Offset 0x00087A18 (555544) | Original: FD | Extraido: FF
+Offset 0x00087A77 (555639) | Original: DF | Extraido: FF
+Offset 0x00087ABD (555709) | Original: FF | Extraido: BF
+Offset 0x00087B35 (555829) | Original: FF | Extraido: BF
+Offset 0x00087B41 (555841) | Original: FF | Extraido: F7
+Offset 0x00087B75 (555893) | Original: FF | Extraido: F7
+Offset 0x00087C07 (556039) | Original: DF | Extraido: 9F
+Offset 0x00087C15 (556053) | Original: BD | Extraido: BF
+Offset 0x00087C2C (556076) | Original: FE | Extraido: FF
+Offset 0x00087C7D (556157) | Original: FD | Extraido: FF
+Offset 0x00087CA5 (556197) | Original: FF | Extraido: FE
+Offset 0x00087CA8 (556200) | Original: FE | Extraido: FF
+Offset 0x00087CF1 (556273) | Original: 7F | Extraido: FF
+Offset 0x00087CF7 (556279) | Original: BF | Extraido: BE
+Offset 0x00087D13 (556307) | Original: BF | Extraido: FF
+Offset 0x00087D37 (556343) | Original: FD | Extraido: FF
+Offset 0x00087D52 (556370) | Original: FF | Extraido: DF
+Offset 0x00087D57 (556375) | Original: FF | Extraido: BF
+Offset 0x00087D68 (556392) | Original: FF | Extraido: FD
+Offset 0x00087D6C (556396) | Original: FF | Extraido: EF
+Offset 0x00087D76 (556406) | Original: FB | Extraido: FF
+Offset 0x00087D78 (556408) | Original: FF | Extraido: FD
+Offset 0x00087DD3 (556499) | Original: FF | Extraido: FD
+Offset 0x00087DFB (556539) | Original: EF | Extraido: FF
+Offset 0x00087E64 (556644) | Original: 6F | Extraido: 7F
+Offset 0x00087E6B (556651) | Original: FF | Extraido: FE
+Offset 0x00087E71 (556657) | Original: FF | Extraido: BF
+Offset 0x00087E98 (556696) | Original: FF | Extraido: FB
+Offset 0x00087EA7 (556711) | Original: FF | Extraido: FD
+Offset 0x00087EC2 (556738) | Original: FE | Extraido: FF
+Offset 0x00087EE6 (556774) | Original: BF | Extraido: FF
+Offset 0x00087F02 (556802) | Original: 7E | Extraido: FE
+Offset 0x00087F18 (556824) | Original: F7 | Extraido: FF
+Offset 0x00087F22 (556834) | Original: FF | Extraido: FE
+Offset 0x00087F26 (556838) | Original: FF | Extraido: FB
+Offset 0x00087F55 (556885) | Original: FB | Extraido: FF
+Offset 0x00087F81 (556929) | Original: EF | Extraido: FF
+Offset 0x00087FA2 (556962) | Original: FF | Extraido: 7F
+Offset 0x00087FBE (556990) | Original: FF | Extraido: 7F
+Offset 0x00087FDC (557020) | Original: FF | Extraido: DF
+Offset 0x00087FEA (557034) | Original: BF | Extraido: FF
+Offset 0x00087FF3 (557043) | Original: BB | Extraido: FB
+Offset 0x00088036 (557110) | Original: FF | Extraido: EF
+Offset 0x00088098 (557208) | Original: FF | Extraido: FE
+Offset 0x00088099 (557209) | Original: DF | Extraido: FF
+Offset 0x00088121 (557345) | Original: FE | Extraido: FF
+Offset 0x00088147 (557383) | Original: FF | Extraido: F7
+Offset 0x00088149 (557385) | Original: FF | Extraido: FD
+Offset 0x0008815E (557406) | Original: FF | Extraido: F7
+Offset 0x0008817D (557437) | Original: FF | Extraido: F7
+Offset 0x00088194 (557460) | Original: 7F | Extraido: FF
+Offset 0x00088197 (557463) | Original: DF | Extraido: FF
+Offset 0x00088290 (557712) | Original: 9F | Extraido: BF
+Offset 0x00088333 (557875) | Original: FF | Extraido: 7F
+Offset 0x00088381 (557953) | Original: EF | Extraido: FF
+Offset 0x000883B8 (558008) | Original: FB | Extraido: EB
+Offset 0x00088402 (558082) | Original: FF | Extraido: FB
+Offset 0x00088469 (558185) | Original: DF | Extraido: FF
+Offset 0x0008850E (558350) | Original: F7 | Extraido: FF
+Offset 0x00088529 (558377) | Original: FE | Extraido: FA
+Offset 0x00088578 (558456) | Original: FF | Extraido: FD
+Offset 0x000885A7 (558503) | Original: FD | Extraido: FF
+Offset 0x000885E1 (558561) | Original: DF | Extraido: FF
+Offset 0x00088640 (558656) | Original: FE | Extraido: FF
+Offset 0x0008866D (558701) | Original: FD | Extraido: FF
+Offset 0x000886F0 (558832) | Original: F7 | Extraido: FF
+Offset 0x000886F3 (558835) | Original: EF | Extraido: FF
+Offset 0x00088700 (558848) | Original: F7 | Extraido: FF
+Offset 0x00088709 (558857) | Original: FD | Extraido: FF
+
+==========================================
+ 3. AGRUPAMENTO DAS DIFERENCAS
+==========================================
+Total de blocos diferentes: 610
+
+Inicio    Fim Quantidade
+------    --- ----------
+551781 551781          1
+551790 551790          1
+551793 551793          1
+551835 551835          1
+551868 551868          1
+551918 551918          1
+552016 552016          1
+552153 552153          1
+552161 552161          1
+552313 552313          1
+552350 552350          1
+552404 552404          1
+552475 552475          1
+552566 552566          1
+552609 552609          1
+554728 554728          1
+554732 554732          1
+554810 554810          1
+554822 554822          1
+555142 555142          1
+555218 555218          1
+555278 555278          1
+555321 555321          1
+555351 555351          1
+555355 555355          1
+555400 555400          1
+555440 555440          1
+555454 555454          1
+555477 555477          1
+555497 555497          1
+555510 555510          1
+555544 555544          1
+555639 555639          1
+555709 555709          1
+555829 555829          1
+555841 555841          1
+555893 555893          1
+556039 556039          1
+556053 556053          1
+556076 556076          1
+556157 556157          1
+556197 556197          1
+556200 556200          1
+556273 556273          1
+556279 556279          1
+556307 556307          1
+556343 556343          1
+556370 556370          1
+556375 556375          1
+556392 556392          1
+556396 556396          1
+556406 556406          1
+556408 556408          1
+556499 556499          1
+556539 556539          1
+556644 556644          1
+556651 556651          1
+556657 556657          1
+556696 556696          1
+556711 556711          1
+556738 556738          1
+556774 556774          1
+556802 556802          1
+556824 556824          1
+556834 556834          1
+556838 556838          1
+556885 556885          1
+556929 556929          1
+556962 556962          1
+556990 556990          1
+557020 557020          1
+557034 557034          1
+557043 557043          1
+557110 557110          1
+557208 557209          2
+557345 557345          1
+557383 557383          1
+557385 557385          1
+557406 557406          1
+557437 557437          1
+557460 557460          1
+557463 557463          1
+557712 557712          1
+557875 557875          1
+557953 557953          1
+558008 558008          1
+558082 558082          1
+558185 558185          1
+558350 558350          1
+558377 558377          1
+558456 558456          1
+558503 558503          1
+558561 558561          1
+558656 558656          1
+558701 558701          1
+558832 558832          1
+558835 558835          1
+558848 558848          1
+558857 558857          1
+558883 558883          1
+558910 558911          2
+558913 558913          1
+558925 558925          1
+558943 558943          1
+558946 558946          1
+558949 558949          1
+558954 558954          1
+558958 558958          1
+558966 558966          1
+558982 558982          1
+558997 558997          1
+559039 559039          1
+559063 559063          1
+559087 559087          1
+559091 559091          1
+559093 559093          1
+559109 559109          1
+559117 559118          2
+559120 559120          1
+559127 559127          1
+559156 559157          2
+559196 559196          1
+559248 559248          1
+559252 559252          1
+559319 559319          1
+559334 559334          1
+559370 559370          1
+559384 559384          1
+559417 559417          1
+559440 559440          1
+559457 559457          1
+559487 559487          1
+559498 559498          1
+559506 559506          1
+559518 559518          1
+559535 559535          1
+559546 559546          1
+559557 559557          1
+559578 559578          1
+559581 559581          1
+559588 559588          1
+559615 559615          1
+559620 559620          1
+559628 559628          1
+559651 559651          1
+559654 559654          1
+559665 559666          2
+559678 559678          1
+559683 559683          1
+559699 559699          1
+559703 559703          1
+559705 559705          1
+559712 559712          1
+559719 559719          1
+559724 559724          1
+559745 559745          1
+559759 559759          1
+559762 559762          1
+559777 559777          1
+559779 559779          1
+559795 559795          1
+559821 559821          1
+559827 559827          1
+560854 560854          1
+560893 560893          1
+561001 561001          1
+561105 561105          1
+561169 561169          1
+561180 561180          1
+561213 561213          1
+561262 561262          1
+561275 561275          1
+561430 561430          1
+561468 561468          1
+561522 561522          1
+561563 561563          1
+561579 561579          1
+561601 561601          1
+561608 561608          1
+561674 561674          1
+561703 561703          1
+561730 561730          1
+561825 561825          1
+561831 561831          1
+561836 561836          1
+563938 563938          1
+564095 564095          1
+564160 564160          1
+564203 564203          1
+564223 564223          1
+564279 564279          1
+564289 564289          1
+564389 564390          2
+564442 564442          1
+564473 564473          1
+564481 564481          1
+564584 564584          1
+564599 564599          1
+564608 564608          1
+564736 564737          2
+564857 564857          1
+564887 564887          1
+565151 565151          1
+565174 565174          1
+565203 565203          1
+565263 565263          1
+565422 565422          1
+565455 565455          1
+565486 565486          1
+565501 565501          1
+565518 565518          1
+565546 565546          1
+565584 565584          1
+565666 565666          1
+565669 565669          1
+565787 565787          1
+565852 565852          1
+565857 565857          1
+565894 565894          1
+565917 565917          1
+565930 565931          2
+565937 565937          1
+952021 952021          1
+952036 952036          1
+952060 952060          1
+952165 952165          1
+952271 952271          1
+952346 952346          1
+952372 952372          1
+952409 952409          1
+952457 952457          1
+952486 952486          1
+952495 952495          1
+952537 952537          1
+952563 952563          1
+952610 952610          1
+952634 952634          1
+952684 952684          1
+952795 952795          1
+952884 952884          1
+952970 952970          1
+952994 952994          1
+953000 953000          1
+953027 953027          1
+953050 953050          1
+953066 953066          1
+953114 953114          1
+953145 953145          1
+953165 953165          1
+953170 953170          1
+953192 953192          1
+953199 953199          1
+953238 953238          1
+953267 953267          1
+953283 953283          1
+953294 953294          1
+953310 953310          1
+953322 953322          1
+953332 953332          1
+953342 953342          1
+953358 953358          1
+953397 953397          1
+953403 953403          1
+953419 953419          1
+953456 953456          1
+953465 953465          1
+953473 953473          1
+953478 953478          1
+953486 953486          1
+953491 953491          1
+953495 953495          1
+953512 953512          1
+953522 953522          1
+953526 953526          1
+953552 953552          1
+953559 953559          1
+953565 953565          1
+953601 953601          1
+953603 953603          1
+953606 953606          1
+953611 953611          1
+953628 953628          1
+953647 953648          2
+953663 953663          1
+953675 953675          1
+953680 953680          1
+953745 953745          1
+953752 953752          1
+953765 953765          1
+953769 953769          1
+953772 953772          1
+953781 953781          1
+953822 953822          1
+953830 953830          1
+953857 953857          1
+953862 953862          1
+953901 953901          1
+953911 953911          1
+953925 953925          1
+953955 953955          1
+953974 953975          2
+953987 953987          1
+953989 953989          1
+953993 953993          1
+953996 953996          1
+954009 954009          1
+954011 954011          1
+954019 954019          1
+954022 954022          1
+954057 954057          1
+954154 954154          1
+954394 954394          1
+954447 954447          1
+954465 954465          1
+954601 954601          1
+954656 954656          1
+954754 954754          1
+954811 954811          1
+955096 955096          1
+955099 955099          1
+955106 955106          1
+955118 955118          1
+955122 955122          1
+955130 955130          1
+955134 955134          1
+955145 955145          1
+955149 955149          1
+955173 955173          1
+955186 955186          1
+955195 955195          1
+955215 955215          1
+955227 955227          1
+955233 955233          1
+955252 955252          1
+955255 955255          1
+955265 955266          2
+955270 955270          1
+955335 955335          1
+955340 955340          1
+955348 955348          1
+955367 955367          1
+955393 955393          1
+955408 955408          1
+955415 955415          1
+955421 955421          1
+955445 955445          1
+955453 955453          1
+955461 955461          1
+955487 955487          1
+955495 955495          1
+955513 955513          1
+955527 955527          1
+955535 955535          1
+955537 955537          1
+955580 955580          1
+955607 955608          2
+955642 955642          1
+955660 955660          1
+955702 955702          1
+955705 955705          1
+955717 955717          1
+955724 955724          1
+955735 955735          1
+955747 955747          1
+955754 955754          1
+955773 955773          1
+955787 955787          1
+955793 955793          1
+955807 955807          1
+955833 955833          1
+955861 955861          1
+955884 955884          1
+955895 955895          1
+955940 955940          1
+955957 955957          1
+955979 955979          1
+955984 955984          1
+955986 955986          1
+956006 956006          1
+956015 956015          1
+956039 956039          1
+956047 956047          1
+956055 956055          1
+956080 956081          2
+956094 956094          1
+956097 956097          1
+961293 961293          1
+961352 961352          1
+961499 961499          1
+961556 961556          1
+961607 961607          1
+961615 961615          1
+961795 961795          1
+962027 962027          1
+962130 962130          1
+962185 962185          1
+962200 962200          1
+962242 962242          1
+966514 966514          1
+966518 966518          1
+966540 966540          1
+966554 966554          1
+966566 966566          1
+966580 966580          1
+966585 966585          1
+966650 966650          1
+966654 966654          1
+966657 966657          1
+966696 966696          1
+966698 966698          1
+966796 966796          1
+966810 966811          2
+966854 966854          1
+966887 966887          1
+967128 967128          1
+967150 967150          1
+967359 967359          1
+967371 967371          1
+968419 968419          1
+968421 968421          1
+968428 968428          1
+968445 968445          1
+968486 968486          1
+968489 968489          1
+968516 968516          1
+968537 968537          1
+968540 968540          1
+968558 968558          1
+968564 968564          1
+968567 968567          1
+968588 968588          1
+968613 968613          1
+968615 968615          1
+968640 968640          1
+968658 968658          1
+968660 968660          1
+968662 968662          1
+968679 968679          1
+968683 968683          1
+968697 968697          1
+968699 968699          1
+968720 968721          2
+968743 968743          1
+968745 968746          2
+968763 968763          1
+968791 968792          2
+968801 968801          1
+968822 968822          1
+968850 968850          1
+968853 968853          1
+968856 968856          1
+968861 968861          1
+968877 968877          1
+968896 968896          1
+968915 968915          1
+968945 968945          1
+968961 968961          1
+968976 968976          1
+969072 969072          1
+969074 969074          1
+969081 969081          1
+969091 969092          2
+969134 969134          1
+969183 969183          1
+969196 969196          1
+969201 969201          1
+969204 969204          1
+969206 969206          1
+969224 969224          1
+969260 969260          1
+969274 969274          1
+969280 969280          1
+969289 969289          1
+969292 969292          1
+969294 969294          1
+969303 969303          1
+969338 969338          1
+969345 969345          1
+969352 969352          1
+969361 969361          1
+969365 969366          2
+969376 969376          1
+969380 969380          1
+969395 969395          1
+973524 973524          1
+973529 973529          1
+973566 973566          1
+973590 973590          1
+973620 973620          1
+973626 973626          1
+973633 973633          1
+973646 973646          1
+973656 973657          2
+973660 973661          2
+973691 973691          1
+973697 973697          1
+973705 973705          1
+973711 973711          1
+973821 973821          1
+973824 973824          1
+973828 973828          1
+973880 973880          1
+973883 973883          1
+973886 973886          1
+973900 973900          1
+974003 974003          1
+974011 974011          1
+974013 974013          1
+974043 974044          2
+974054 974055          2
+974071 974071          1
+974084 974084          1
+974090 974090          1
+974098 974098          1
+974103 974103          1
+974154 974154          1
+974166 974166          1
+974172 974172          1
+974175 974175          1
+974194 974194          1
+974200 974200          1
+974208 974208          1
+974214 974214          1
+974232 974232          1
+974244 974244          1
+974258 974258          1
+974279 974279          1
+974282 974282          1
+974290 974290          1
+974293 974293          1
+974326 974327          2
+974334 974334          1
+974368 974368          1
+974381 974381          1
+974399 974399          1
+974411 974411          1
+974418 974418          1
+974427 974427          1
+974446 974446          1
+974490 974490          1
+974526 974526          1
+974544 974544          1
+974562 974562          1
+974574 974574          1
+974579 974581          3
+974587 974587          1
+974599 974599          1
+974607 974607          1
+974633 974633          1
+974651 974651          1
+974657 974657          1
+974662 974662          1
+974686 974686          1
+974710 974710          1
+974777 974777          1
+974793 974793          1
+974796 974796          1
+974815 974815          1
+974840 974840          1
+974850 974850          1
+974854 974855          2
+974860 974860          1
+974883 974883          1
+974889 974889          1
+974920 974920          1
+974934 974934          1
+974936 974936          1
+974975 974975          1
+974990 974990          1
+974996 974996          1
+975024 975024          1
+975036 975036          1
+975043 975043          1
+975051 975051          1
+975075 975075          1
+975079 975079          1
+975088 975088          1
+975100 975100          1
+975104 975104          1
+975108 975108          1
+975132 975133          2
+975136 975136          1
+975141 975141          1
+975162 975162          1
+975168 975168          1
+975173 975174          2
+975183 975183          1
+975202 975202          1
+975206 975206          1
+975231 975231          1
+975244 975244          1
+975267 975267          1
+975271 975271          1
+975276 975276          1
+975280 975280          1
+975286 975286          1
+975300 975300          1
+975323 975323          1
+975329 975329          1
+975335 975335          1
+975348 975348          1
+975353 975353          1
+975356 975356          1
+975377 975377          1
+975400 975400          1
+975472 975473          2
+975505 975505          1
+975515 975515          1
+975525 975525          1
+975551 975551          1
+
+
+
+==========================================
+ 4. CONTEXTO HEXADECIMAL
+==========================================
+
+Bloco: 0x86B65 ate 0x86B65
+Original:
+FF FF BF FF FF FD FF FF FF FF FF FF FF FD FF FF DD FF FF FF FF FF FF FF F7 FF FF FD FF FF FF FF FF
+Extraido:
+FF FF BF FF FF FD FF FF FF FF FF FF FF FD FF FF FD FF FF FF FF FF FF FF F7 FB FF FD FE FF FF FF FF
+
+Bloco: 0x86B6E ate 0x86B6E
+Original:
+FF FF FF FF FD FF FF DD FF FF FF FF FF FF FF F7 FF FF FD FF FF FF FF FF FF FF FF FF FF FF FF FF FE
+Extraido:
+FF FF FF FF FD FF FF FD FF FF FF FF FF FF FF F7 FB FF FD FE FF FF FF FF FF FF FF FF FF FF FF FF FE
+
+Bloco: 0x86B71 ate 0x86B71
+Original:
+FF FD FF FF DD FF FF FF FF FF FF FF F7 FF FF FD FF FF FF FF FF FF FF FF FF FF FF FF FF FE FF FF FF
+Extraido:
+FF FD FF FF FD FF FF FF FF FF FF FF F7 FB FF FD FE FF FF FF FF FF FF FF FF FF FF FF FF FE FF FF FF
+
+Bloco: 0x86B9B ate 0x86B9B
+Original:
+FF FF FF FF FF EF FF FF FF FF FF FF FF FF FF F7 FB FF FF FF FF FF FF FF 7F FF FF FF FF FF FF FF 7F
+Extraido:
+FF FF FF FF FF EF FF FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF FF 7F FF FF FF FF FF FF FF 7F
+
+Bloco: 0x86BBC ate 0x86BBC
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF DF FF FF FE FF FE FF FF FF FF FF FF FF FF FF 7F FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FE FF FE FF FF FF FF FF FF FF FF FF 7F FF
+
+Bloco: 0x86BEE ate 0x86BEE
+Original:
+FF FF FF FF FF FF 7F 7F FF FF FF FF FB FF FF FF BF FF FF FF FF FF FF FE FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF 7F 7F FF FF FF FF FB FF FF FF FF FF FF FF FF FF FF FE FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x86C50 ate 0x86C50
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x86CD9 ate 0x86CD9
+Original:
+FF FF FF FF FF F7 FF FF FF FF FF FF 7F FF FF FF FF FF FF FF EF FF BF FF FF FF FF FF FF FF FE FF FF
+Extraido:
+FF FF FF FF FF F7 FF FF FF FF FF FF 7F FF FF FF DF FF FF FF EF FF BF FF FE FF FF FF FF FF FE FF FF
+
+Bloco: 0x86CE1 ate 0x86CE1
+Original:
+FF FF FF FF 7F FF FF FF FF FF FF FF EF FF BF FF FF FF FF FF FF FF FE FF FF FF FF FF FF FF FF FE FF
+Extraido:
+FF FF FF FF 7F FF FF FF DF FF FF FF EF FF BF FF FE FF FF FF FF FF FE FF FF FF FF FF FF FF FF FE FF
+
+Bloco: 0x86D79 ate 0x86D79
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x86D9E ate 0x86D9E
+Original:
+FF FF FF FF FF FF FF FF FE FF DF FF 7F FF FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FE FF DF FF 7F FF FF FF 7F FF FF FF FF FF F7 FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x86DD4 ate 0x86DD4
+Original:
+FF FF FE FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF FF FF FF FF FF FF FF FF DF FF FF FF FF FF FF
+Extraido:
+FF FF FE FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF DF FF FF FF FF FF FF
+
+Bloco: 0x86E1B ate 0x86E1B
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF BF FF FF FF F7 FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x86E76 ate 0x86E76
+Original:
+BF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF
+Extraido:
+BF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF
+
+Bloco: 0x86EA1 ate 0x86EA1
+Original:
+FF EF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FB FF FD FF FF FF FF FF FF FF FF FF
+Extraido:
+FF EF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FE FF FF FF FF FB FF FD FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x876E8 ate 0x876E8
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF FF FE FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF EF FE FF FF EF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x876EC ate 0x876EC
+Original:
+FF FF FF FF FF FF FF FF FF FF FD FF FF FE FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FD FF EF FE FF FF EF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x8773A ate 0x8773A
+Original:
+FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF DF FF FB FF FF FF 7F FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF FF FF FB FF FF FF 7F FF FF FF FF FF FE FF FF FF FF
+
+Bloco: 0x87746 ate 0x87746
+Original:
+FF FF FF FF DF FF FB FF FF FF 7F FF FF FF FF FF FF FF FF FF FF FF FF FB FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FB FF FF FF 7F FF FF FF FF FF FE FF FF FF FF FF FF FB FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x87886 ate 0x87886
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF BF FF FF FB FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FB FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x878D2 ate 0x878D2
+Original:
+FF FF FF FF FF FF FF FF FF FF FF 7F FF FF FF FF 7F FF FF FF FF FF FF EF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF 7F FF FF FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x8790E ate 0x8790E
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF DF FF FF FF FF FF F7 FB FF FF FF FF FF FF FF 7F FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF D7 FF FF FF FF FF F7 FB FF FF FF FF FF FF FF 7F FF
+
+Bloco: 0x87939 ate 0x87939
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FD FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x87957 ate 0x87957
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FB FF FF FD FF FF FF FF FF FF FF FF FF EF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FE FF FF FF FF FF FF FF FF EF FF FF FF
+
+Bloco: 0x8795B ate 0x8795B
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FB FF FF FD FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FE FF FF FF FF FF FF FF FF EF FF FF FF FF FF FF FF
+
+Bloco: 0x87988 ate 0x87988
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF EF FF FF DF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x879B0 ate 0x879B0
+Original:
+FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF FF 3F FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF FF FF FF F7 FF FF FF FF FF FF FF FF 7F FF FF FF FF FF FF FF FF FF FF FF FF FF 7F FF FF
+
+Bloco: 0x879BE ate 0x879BE
+Original:
+FF FF 3F FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF
+Extraido:
+FF FF 7F FF FF FF FF FF FF FF FF FF FF FF FF FF 7F FF FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF
+
+Bloco: 0x879D5 ate 0x879D5
+Original:
+FF FF FF FF EF FF FF FF FF FF FF FF FF FF FF FF CF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+Extraido:
+FF FF FF FF EF FF FF FF FF FF FF FF FF FF FF FF EF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+
+Bloco: 0x879E9 ate 0x879E9
+Original:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF FF FF FF FF FF FF FF FF FF FF FF FF FF EF FF
+Extraido:
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FD FF EF FF
+
+==========================================
+ 5. ESTRUTURA INTERNA DOS RECURSOS
+==========================================
+
+Original:
+Quantidade de blocos: 1
+Offset final: 982204
+Bytes restantes: 0
+
+Offset Type   HeaderSize   Size Status
+------ ----   ----------   ---- ------
+     0 0x0002         12 982204 OK
+
+
+
+Extraido:
+Quantidade de blocos: 1
+Offset final: 982204
+Bytes restantes: 0
+
+Offset Type   HeaderSize   Size Status
+------ ----   ----------   ---- ------
+     0 0x0002         12 982204 OK
+
+
+
+==========================================
+ 6. COMPARACAO DOS BLOCOS
+==========================================
+
+==========================================
+ 7. VERIFICACAO DE ASSINATURA
+==========================================
+APKSIGNER NAO ENCONTRADO.
+A verificacao criptografica sera feita em outra etapa.
+
+JARSIGNER nao encontrado.
+
+==========================================
+ 8. RESUMO
+==========================================
+Bytes diferentes: 640
+Blocos de diferenca: 610
+Blocos internos originais: 1
+Blocos internos extraidos: 1
+RESULTADO: resources.arsc DIFERENTE.
+
+FASE 24 FINALIZADA.
+NENHUM APK FOI MODIFICADO.
+**********************
+Fim da transcrição do Windows PowerShell
+Hora de término: 20261215175341
+**********************
