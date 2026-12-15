@@ -1,0 +1,994 @@
+﻿HG.PROJETOR - FASE 26.6
+MAPEAMENTO DAS DIFERENCAS INTERNAS DOS RECURSOS
+==============================================
+Tamanho: 982204
+Chunks TYPE original: 237
+Chunks TYPE extraido: 237
+
+----------------------------------------------
+CHUNK: P1-C25
+Offset: 550776 (0x86778)
+Tamanho: 3280
+TypeId: 6
+Flags: 0x00
+EntryCount: 775
+EntriesStart: 3184
+Largura indice: 4
+Indices esperados: 3100
+Bytes disponiveis nos indices: 3100
+Diferencas: 15
+No cabecalho: 0
+Na tabela de indices: 15
+Na area de dados: 0
+Primeiras diferencas:
+  0x86B65: DD -> FD
+  0x86B6E: FF -> FB
+  0x86B71: FF -> FE
+  0x86B9B: FB -> FF
+  0x86BBC: DF -> FF
+  0x86BEE: BF -> FF
+  0x86C50: FF -> FD
+  0x86CD9: FF -> DF
+  0x86CE1: FF -> FE
+  0x86D79: FD -> FF
+  0x86D9E: FF -> 7F
+  0x86DD4: FD -> FF
+  0x86E1B: BF -> FF
+  0x86E76: FF -> EF
+  0x86EA1: FF -> FE
+INDICES ALTERADOS:
+  Entrada 230 : FF DD FF FF -> FF FD FF FF
+  Entrada 232 : FF F7 FF FF -> FF F7 FB FF
+  Entrada 233 : FD FF FF FF -> FD FE FF FF
+  Entrada 243 : FF FF F7 FB -> FF FF F7 FF
+  Entrada 252 : DF FF FF FE -> FF FF FF FE
+  Entrada 264 : FF FF BF FF -> FF FF FF FF
+  Entrada 289 : FF FF FF FF -> FD FF FF FF
+  Entrada 323 : FF FF FF FF -> FF DF FF FF
+  Entrada 325 : FF FF FF FF -> FF FE FF FF
+  Entrada 363 : FF FD FF FF -> FF FF FF FF
+  Entrada 372 : FF FF FF FF -> FF FF 7F FF
+  Entrada 386 : FD FF FF FF -> FF FF FF FF
+  Entrada 403 : FF FF FF BF -> FF FF FF FF
+  Entrada 426 : FF FF FF FF -> FF FF EF FF
+  Entrada 437 : FF FF FF FF -> FF FE FF FF
+----------------------------------------------
+CHUNK: P1-C26
+Offset: 554056 (0x87448)
+Tamanho: 3200
+TypeId: 6
+Flags: 0x00
+EntryCount: 775
+EntriesStart: 3184
+Largura indice: 4
+Indices esperados: 3100
+Bytes disponiveis nos indices: 3100
+Diferencas: 61
+No cabecalho: 0
+Na tabela de indices: 61
+Na area de dados: 0
+Primeiras diferencas:
+  0x876E8: FF -> EF
+  0x876EC: FF -> EF
+  0x8773A: DF -> FF
+  0x87746: FF -> FE
+  0x87886: BF -> FF
+  0x878D2: 7F -> FF
+  0x8790E: DF -> D7
+  0x87939: FF -> FD
+  0x87957: FB -> FF
+  0x8795B: FF -> FE
+  0x87988: FF -> DF
+  0x879B0: 3F -> 7F
+  0x879BE: FF -> 7F
+  0x879D5: CF -> EF
+  0x879E9: FD -> FF
+  0x879F6: FF -> FD
+  0x87A18: FD -> FF
+  0x87A77: DF -> FF
+  0x87ABD: FF -> BF
+  0x87B35: FF -> BF
+INDICES ALTERADOS:
+  Entrada 147 : FF FE FF FF -> EF FE FF FF
+  Entrada 148 : FF FF FF FF -> EF FF FF FF
+  Entrada 167 : FF FF DF FF -> FF FF FF FF
+  Entrada 170 : FF FF FF FF -> FF FF FE FF
+  Entrada 250 : FF FF BF FF -> FF FF FF FF
+  Entrada 269 : FF FF 7F FF -> FF FF FF FF
+  Entrada 284 : FF FF DF FF -> FF FF D7 FF
+  Entrada 295 : FF FF FD FF -> FF FD FD FF
+  Entrada 302 : FF FF FF FB -> FF FF FF FF
+  Entrada 303 : FF FF FD FF -> FF FF FD FE
+  Entrada 315 : FF FF FF FF -> DF FF FF FF
+  Entrada 325 : 3F FF FF FF -> 7F FF FF FF
+  Entrada 328 : FF FF FF FF -> FF FF 7F FF
+  Entrada 334 : FF CF FF FF -> FF EF FF FF
+  Entrada 339 : FF FD FF FF -> FF FF FF FF
+  Entrada 342 : FF FF FF FF -> FF FF FD FF
+  Entrada 351 : FD FD FF FF -> FF FD FF FF
+  Entrada 374 : FF FF FF DF -> FF FF FF FF
+  Entrada 392 : FF FF FF FF -> FF BF FF FF
+  Entrada 422 : FF FF EF FF -> FF BF EF FF
+  Entrada 425 : FF FF FF FF -> FF F7 FF FF
+  Entrada 438 : FF FF FF FF -> FF F7 FF FF
+  Entrada 474 : FF FF FF DF -> FF FF FF 9F
+  Entrada 478 : F7 BD FF DF -> F7 BF FF DF
+  Entrada 484 : FE FF FF FF -> FF FF FF FF
+  Entrada 504 : FF FD FF FF -> FF FF FF FF
+  Entrada 514 : FF FF BF FF -> FF FE BF FF
+  Entrada 515 : FE FF FF FF -> FF FF FF FF
+  Entrada 533 : FF 7F FF FF -> FF FF FF FF
+  Entrada 534 : FF FF FF BF -> FF FF FF BE
+  Entrada 541 : FF FF FF BF -> FF FF FF FF
+  Entrada 550 : FF FF FF FD -> FF FF FF FF
+  Entrada 557 : FF FF FF FF -> FF FF DF FF
+  Entrada 558 : FF FF FF FF -> FF FF FF BF
+  Entrada 563 : FF BF FF FF -> FD BF FF FF
+  Entrada 564 : FF FF FF FF -> EF FF FF FF
+  Entrada 566 : FF FF FB FF -> FF FF FF FF
+  Entrada 567 : FF DF FB FF -> FD DF FB FF
+  Entrada 589 : FF FD FF FF -> FF FD FF FD
+  Entrada 599 : FF FF FF EF -> FF FF FF FF
+  Entrada 626 : 6F FF FF FF -> 7F FF FF FF
+  Entrada 627 : FF FF FD FF -> FF FF FD FE
+  Entrada 629 : FF FF F7 FF -> FF BF F7 FF
+  Entrada 639 : FF FF FF FF -> FB FF FF FF
+  Entrada 642 : FF FF FF FF -> FF FF FF FD
+  Entrada 649 : FF FF FE FF -> FF FF FF FF
+  Entrada 658 : FF FF BF FF -> FF FF FF FF
+  Entrada 665 : FF FF 7E FF -> FF FF FE FF
+  Entrada 671 : F7 FF 7F FF -> FF FF 7F FF
+  Entrada 673 : FF FF FF FF -> FF FF FE FF
+  Entrada 674 : FF FF FF FF -> FF FF FB FF
+  Entrada 686 : FF FB FF FF -> FF FF FF FF
+  Entrada 697 : FF EF FF DF -> FF FF FF DF
+  Entrada 705 : FF FF FF FF -> FF FF 7F FF
+  Entrada 712 : FF FF FF FF -> FF FF 7F FF
+  Entrada 720 : FF FF FF FF -> DF FF FF FF
+  Entrada 723 : FF FF BF FF -> FF FF FF FF
+  Entrada 725 : FF FF FF BB -> FF FF FF FB
+  Entrada 742 : FF FF FF FF -> FF FF EF FF
+  Entrada 767 : FF DF FF FF -> FE FF FF FF
+  Entrada 767 : FF DF FF FF -> FE FF FF FF
+----------------------------------------------
+CHUNK: P1-C27
+Offset: 557256 (0x880C8)
+Tamanho: 3200
+TypeId: 6
+Flags: 0x00
+EntryCount: 775
+EntriesStart: 3184
+Largura indice: 4
+Indices esperados: 3100
+Bytes disponiveis nos indices: 3100
+Diferencas: 92
+No cabecalho: 0
+Na tabela de indices: 92
+Na area de dados: 0
+Primeiras diferencas:
+  0x88121: FE -> FF
+  0x88147: FF -> F7
+  0x88149: FF -> FD
+  0x8815E: FF -> F7
+  0x8817D: FF -> F7
+  0x88194: 7F -> FF
+  0x88197: DF -> FF
+  0x88290: 9F -> BF
+  0x88333: FF -> 7F
+  0x88381: EF -> FF
+  0x883B8: FB -> EB
+  0x88402: FF -> FB
+  0x88469: DF -> FF
+  0x8850E: F7 -> FF
+  0x88529: FE -> FA
+  0x88578: FF -> FD
+  0x885A7: FD -> FF
+  0x885E1: DF -> FF
+  0x88640: FE -> FF
+  0x8866D: FD -> FF
+INDICES ALTERADOS:
+  Entrada 1 : FF FE FF FF -> FF FF FF FF
+  Entrada 10 : FF FF FF FF -> FF FF FF F7
+  Entrada 11 : FF FF FF FF -> FF FD FF FF
+  Entrada 16 : DF FF FF FF -> DF FF F7 FF
+  Entrada 24 : FF FF FF FF -> FF F7 FF FF
+  Entrada 30 : 7F FF FB DF -> FF FF FB FF
+  Entrada 30 : 7F FF FB DF -> FF FF FB FF
+  Entrada 93 : 9F DF FF FF -> BF DF FF FF
+  Entrada 133 : FF FF FF FF -> FF FF FF 7F
+  Entrada 153 : FF EF FF FF -> FF FF FF FF
+  Entrada 167 : FB FF FF FF -> EB FF FF FF
+  Entrada 185 : FF FF FF FF -> FF FF FB FF
+  Entrada 211 : FF DF FF FF -> FF FF FF FF
+  Entrada 252 : FF FF F7 FF -> FF FF FF FF
+  Entrada 259 : FF FE FF FF -> FF FA FF FF
+  Entrada 279 : FF FF FF FF -> FD FF FF FF
+  Entrada 290 : FF FF FF FD -> FF FF FF FF
+  Entrada 305 : FF DF FF FF -> FF FF FF FF
+  Entrada 329 : FE FF FF FF -> FF FF FF FF
+  Entrada 340 : FF FD FF FF -> FF FF FF FF
+  Entrada 373 : F7 FF FF EF -> FF FF FF FF
+  Entrada 373 : F7 FF FF EF -> FF FF FF FF
+  Entrada 377 : F7 FF FF FF -> FF FF FF FF
+  Entrada 379 : FF FD FF FF -> FF FF FF FF
+  Entrada 385 : FF FF FF DF -> FF FF FF FF
+  Entrada 392 : FF FF F7 FB -> FF FF FF FF
+  Entrada 393 : FF FB FF FF -> FF FF FF FF
+  Entrada 396 : FF FB FF FF -> FF FF FF FF
+  Entrada 400 : FF FF FF BF -> FF FF FF FF
+  Entrada 401 : FF FF FD FF -> FF FF FF FF
+  Entrada 402 : FF FB FF FF -> FF FF FF FF
+  Entrada 403 : FF FF FE FF -> FF FF FF FF
+  Entrada 404 : FF FF FD FF -> FF FF FF FF
+  Entrada 406 : FF FF BF FF -> FF FF FF FF
+  Entrada 410 : FF FF FB FF -> FF FF FF FF
+  Entrada 414 : FF FE FF FF -> FF FF FF FF
+  Entrada 424 : FF FF FF FE -> FF FF FF FF
+  Entrada 430 : FF FF FF FE -> FF FF FF FF
+  Entrada 436 : FF FF FF 7F -> FF FF FF FF
+  Entrada 437 : FF FF FF BF -> FF FF FF FF
+  Entrada 438 : FF F7 FF FF -> FF FF FF FF
+  Entrada 442 : FF FB FF FF -> FF FF FF FF
+  Entrada 444 : FF BF FB FF -> FF FF FF FF
+  Entrada 445 : F7 FF FF FF -> FF FF FF FF
+  Entrada 446 : FF FF FF F7 -> FF FF FF FF
+  Entrada 454 : FE FD FF FF -> FF FF FF FF
+  Entrada 454 : FE FD FF FF -> FF FF FF FF
+  Entrada 464 : FB FF FF FF -> FF FF FF FF
+  Entrada 477 : 7F FF FF FF -> FF FF FF FF
+  Entrada 478 : DF FF FF FF -> FF FF FF FF
+  Entrada 494 : FF FF FF DF -> FF FF FF FF
+  Entrada 498 : FF FF DF FF -> FF FF FF FF
+  Entrada 507 : FF FF FE FF -> FF FF FF FF
+  Entrada 511 : EF FF FF FF -> FF FF FF FF
+  Entrada 519 : FF F9 FF FF -> FF FF FF FF
+  Entrada 525 : EF FF FF FF -> FF FF FF FF
+  Entrada 529 : FF DF FF FF -> FF FF FF FF
+  Entrada 536 : FF FF FF FE -> FF FF FF FF
+  Entrada 539 : FF FF EF FF -> FF FF FF FF
+  Entrada 541 : FF FF F7 FF -> FF FF FF FF
+  Entrada 544 : FF FF EF FF -> FF FF FF FF
+  Entrada 548 : FF FF FF BF -> FF FF FF FF
+  Entrada 551 : FF FF 7F FF -> FF FF FF FF
+  Entrada 554 : FF FD FF FF -> FF FF FF FF
+  Entrada 559 : FF FF DF FF -> FF FF FF FF
+  Entrada 560 : FF FB FF FF -> FF FF FF FF
+  Entrada 562 : FE FF FF FF -> FF FF FF FF
+  Entrada 568 : FF FF FF FE -> FF FF FF FF
+  Entrada 570 : F7 FF FF FF -> FF FF FF FF
+  Entrada 572 : 7F FF FF FF -> FF FF FF FF
+  Entrada 577 : FF FF FF FD -> FF FF FF FF
+  Entrada 578 : FF FF F7 FF -> FF FF FF FF
+  Entrada 581 : FF EF EF FF -> FF FF FF FF
+  Entrada 584 : FF FF DF FF -> FF FF FF FF
+  Entrada 585 : FF FF FF FE -> FF FF FF FF
+  Entrada 589 : FF FF FF 7F -> FF FF FF FF
+  Entrada 590 : FF FF FF EF -> FF FF FF FF
+  Entrada 591 : FF FD FF FF -> FF FF FF FF
+  Entrada 593 : FB FF FF FF -> FF FF FF FF
+  Entrada 594 : FF FF FF EF -> FF FF FF FF
+  Entrada 596 : EF FF FF FF -> FF FF FF FF
+  Entrada 601 : FF DF FF FF -> FF FF FF FF
+  Entrada 604 : FF FF FF FB -> FF FF FF FF
+  Entrada 605 : FF FF EF FF -> FF FF FF FF
+  Entrada 609 : FF 7F FF F7 -> FF FF FF FF
+  Entrada 613 : FF FF FF FD -> FF FF FF FF
+  Entrada 620 : FF 3F FF FF -> FF FF FF FF
+  Entrada 621 : FF FF FF ED -> FF FF FF FF
+----------------------------------------------
+CHUNK: P1-C28
+Offset: 560456 (0x88D48)
+Tamanho: 3488
+TypeId: 6
+Flags: 0x00
+EntryCount: 775
+EntriesStart: 3184
+Largura indice: 4
+Indices esperados: 3100
+Bytes disponiveis nos indices: 3100
+Diferencas: 23
+No cabecalho: 0
+Na tabela de indices: 22
+Na area de dados: 1
+Primeiras diferencas:
+  0x88ED6: 00 -> 10
+  0x88EFD: FB -> FF
+  0x88F69: FF -> FD
+  0x88FD1: FF -> DF
+  0x89011: FF -> F7
+  0x8901C: FF -> FE
+  0x8903D: FF -> DF
+  0x8906E: FF -> FD
+  0x8907B: FF -> FE
+  0x89116: 7F -> FF
+  0x8913C: FF -> FE
+  0x89172: FF -> FB
+  0x8919B: FF -> F7
+  0x891AB: FF -> 7F
+  0x891C1: FD -> FF
+  0x891C8: FF -> BF
+  0x8920A: FD -> FF
+  0x89227: FE -> FF
+  0x89242: FF -> F7
+  0x892A1: FB -> FF
+INDICES ALTERADOS:
+  Entrada 78 : 90 00 00 00 -> 90 00 10 00
+  Entrada 88 : FF FB FF FF -> FF FF FF FF
+  Entrada 115 : FF FF FF FF -> FF FD FF FF
+  Entrada 141 : FF FF FF FF -> FF DF FF FF
+  Entrada 157 : FF FF FF FF -> FF F7 FF FF
+  Entrada 160 : FF FF FF 7F -> FE FF FF 7F
+  Entrada 168 : FF FF FF FF -> FF DF FF FF
+  Entrada 180 : FF FF FF FF -> FF FF FD FF
+  Entrada 183 : FF FB FF FF -> FF FB FF FE
+  Entrada 222 : FF FF 7F FF -> FF FF FF FF
+  Entrada 232 : FF FF FF FF -> FE FF FF FF
+  Entrada 245 : FF FF FF FF -> FF FF FB FF
+  Entrada 255 : FB FF FF FF -> FB FF FF F7
+  Entrada 259 : FF FF FF FF -> FF FF FF 7F
+  Entrada 265 : FF FD DF FF -> FF FF DF FF
+  Entrada 267 : FF FF FF FF -> BF FF FF FF
+  Entrada 283 : FF DF FD FF -> FF DF FF FF
+  Entrada 290 : FF FF FF FE -> FF FF FF FF
+  Entrada 297 : FF FF FF FF -> FF FF F7 FF
+  Entrada 321 : FF FB FF FF -> FF FF FF FF
+  Entrada 322 : FF FF FF FF -> FF FF FF F7
+  Entrada 324 : DF FF FF FF -> FF FF FF FF
+----------------------------------------------
+CHUNK: P1-C29
+Offset: 563944 (0x89AE8)
+Tamanho: 3216
+TypeId: 6
+Flags: 0x00
+EntryCount: 775
+EntriesStart: 3120
+Largura indice: 4
+Indices esperados: 3100
+Bytes disponiveis nos indices: 3036
+Diferencas: 39
+No cabecalho: 0
+Na tabela de indices: 39
+Na area de dados: 0
+Primeiras diferencas:
+  0x89B7F: FF -> FB
+  0x89BC0: FF -> F7
+  0x89BEB: FF -> EF
+  0x89BFF: FF -> BF
+  0x89C37: FF -> DF
+  0x89C41: FF -> EF
+  0x89CA5: FF -> FB
+  0x89CA6: FF -> EF
+  0x89CDA: EF -> FF
+  0x89CF9: BF -> FF
+  0x89D01: FF -> F7
+  0x89D68: F7 -> FF
+  0x89D77: DF -> FF
+  0x89D80: FF -> FD
+  0x89E00: DF -> FF
+  0x89E01: FF -> FD
+  0x89E79: FF -> 7F
+  0x89E97: DD -> FD
+  0x89F9F: FF -> FE
+  0x89FB6: FF -> F7
+INDICES ALTERADOS:
+  Entrada 16 : FF FF FF FF -> FF FF FF FB
+  Entrada 33 : FF FF FF FF -> F7 FF FF FF
+  Entrada 43 : FF FF FF FF -> FF FF FF EF
+  Entrada 48 : FF FF FF FF -> FF FF FF BF
+  Entrada 62 : FF FF FF FF -> FF FF FF DF
+  Entrada 65 : FF FF FF FF -> FF EF FF FF
+  Entrada 90 : FF FF FF FF -> FF FB EF FF
+  Entrada 103 : FF FF EF FF -> FF FF FF FF
+  Entrada 111 : FF BF FF FF -> FF FF FF FF
+  Entrada 113 : FF FF FF FF -> FF F7 FF FF
+  Entrada 139 : F7 F7 FF FF -> FF F7 FF FF
+  Entrada 142 : FF FF FF DF -> FF FF FF FF
+  Entrada 145 : FF FF 7F FF -> FD FF 7F FF
+  Entrada 177 : DF FF FF FF -> FF FD FF FF
+  Entrada 177 : DF FF FF FF -> FF FD FF FF
+  Entrada 207 : FF FF FF FF -> FF 7F FF FF
+  Entrada 214 : FF FF FE DD -> FF FF FE FD
+  Entrada 280 : FF FF FF FF -> FF FF FF FE
+  Entrada 286 : FF FF FF FF -> FF FF F7 FF
+  Entrada 293 : FF FF FF FF -> FF FF FF F7
+  Entrada 308 : FF FF FF FE -> FF FF FF FF
+  Entrada 348 : FF FF FB FF -> FF FF FF FF
+  Entrada 356 : FF FF FF FF -> FF FF FF FE
+  Entrada 364 : FF FF FF FF -> FF FF F7 FF
+  Entrada 368 : FF FF FF FF -> FF F7 FF FF
+  Entrada 372 : FF FF FF FF -> FF FF DF FF
+  Entrada 379 : FF FF FF FF -> FF FF FD FF
+  Entrada 389 : FF FF FF FF -> EF FF FF FF
+  Entrada 409 : FF FF FF FF -> FF FF F7 FF
+  Entrada 410 : FF FE FF FF -> FF FF FF FF
+  Entrada 439 : FF FF FF EE -> FF FF FF EF
+  Entrada 456 : EE FF FF FF -> EF FF FF FF
+  Entrada 457 : FF FF FF FF -> FF FB FF FF
+  Entrada 466 : FF FF DF FF -> FF FF FF FF
+  Entrada 472 : FF F7 FF FF -> FF FF FF FF
+  Entrada 475 : FF EF FF FF -> FF EF EF FE
+  Entrada 477 : FF FF FF FF -> FF FD FF FF
+----------------------------------------------
+CHUNK: P1-C248
+Offset: 949716 (0xE7DD4)
+Tamanho: 4560
+TypeId: 16
+Flags: 0x00
+EntryCount: 1103
+EntriesStart: 4496
+Largura indice: 4
+Indices esperados: 4412
+Bytes disponiveis nos indices: 4412
+Diferencas: 91
+No cabecalho: 0
+Na tabela de indices: 91
+Na area de dados: 0
+Primeiras diferencas:
+  0xE86D5: FB -> FF
+  0xE86E4: FE -> FF
+  0xE86FC: EF -> FF
+  0xE8765: FF -> FB
+  0xE87CF: FD -> FF
+  0xE881A: FB -> FF
+  0xE8834: F7 -> FF
+  0xE8859: FF -> FD
+  0xE8889: FF -> F7
+  0xE88A6: 7F -> FF
+  0xE88AF: FE -> FF
+  0xE88D9: BF -> FF
+  0xE88F3: EF -> FF
+  0xE8922: BF -> FF
+  0xE893A: FF -> FD
+  0xE896C: FF -> 7F
+  0xE89DB: FF -> FD
+  0xE8A34: BF -> FF
+  0xE8A8A: DD -> DF
+  0xE8AA2: FE -> FF
+INDICES ALTERADOS:
+  Entrada 555 : FF FB FF FF -> FF FF FF FF
+  Entrada 559 : FE FF FF FF -> FF FF FF FF
+  Entrada 565 : EF FF FF FF -> FF FF FF FF
+  Entrada 591 : FF FF FF FF -> FF FB FF FF
+  Entrada 617 : FF FF FF FD -> FF FF FF FF
+  Entrada 636 : BF FF FB FF -> BF FF FF FF
+  Entrada 643 : F7 FF FF FF -> FF FF FF FF
+  Entrada 652 : FF FF FF FF -> FF FD FF FF
+  Entrada 664 : FF FF FF FF -> FF F7 FF FF
+  Entrada 671 : FF FF 7F FF -> FF FF FF FF
+  Entrada 673 : FF FF FF FE -> FF FF FF FF
+  Entrada 684 : FF BF FF FF -> FF FF FF FF
+  Entrada 690 : FF FF FF EF -> FF FF FF FF
+  Entrada 702 : FF FF BF FF -> FF FF FF FF
+  Entrada 708 : FF 7F FF FF -> FF 7F FD FF
+  Entrada 721 : FF FF FF FF -> 7F FF FF FF
+  Entrada 748 : FF FF FF FF -> FF FF FF FD
+  Entrada 771 : BF FF FF FF -> FF FF FF FF
+  Entrada 792 : FF FF DD FF -> FF FF DF FF
+  Entrada 798 : FF FF FE FF -> FF FF FF FF
+  Entrada 800 : FD FF FF FF -> FF FF FF FF
+  Entrada 806 : FF FF FF FF -> FF FF FF FE
+  Entrada 812 : FF FF FF FF -> FF FF FE FF
+  Entrada 816 : FF FF FF FF -> FF FF DF FF
+  Entrada 828 : FF FF FF FF -> FF FF BF FF
+  Entrada 836 : FF FF FF FF -> FF FB FF FF
+  Entrada 841 : FF FF FF FF -> FF DF FF FF
+  Entrada 842 : FF FF FF FF -> FF FF FB FF
+  Entrada 848 : FF FF FF FF -> FE FF FF FF
+  Entrada 849 : FF FF FF FF -> FF FF FF DF
+  Entrada 859 : FF FF FF FF -> FF FF FE FF
+  Entrada 866 : FF FF FF FF -> FF FF FF FE
+  Entrada 870 : FF FF FF FF -> FF FF FF DF
+  Entrada 873 : FF FF FF FF -> FF FF F7 FF
+  Entrada 877 : FF FF FF FF -> FF FF F7 FF
+  Entrada 880 : FF FF FF FF -> FF FF FD FF
+  Entrada 883 : FF FF FF FF -> F7 FF FF FF
+  Entrada 885 : FF FF FF FF -> FF FF EF FF
+  Entrada 889 : FF FF FF FF -> FF FF DF FF
+  Entrada 899 : FF FF FF FF -> FF BF FF FF
+  Entrada 900 : FF FF FF FF -> FF FF FF F7
+  Entrada 904 : FF FF FF FF -> FF FF FF BF
+  Entrada 914 : FF FF FF FF -> 7F FF FF FF
+  Entrada 916 : FF FF FF FF -> FF FE FF FF
+  Entrada 918 : FF FF FF FF -> FF F7 FF FF
+  Entrada 919 : FF FF FF FF -> FF FF FE FF
+  Entrada 921 : FF FF FF FF -> FF FF FE FF
+  Entrada 922 : FF FF FF FF -> FF FF FF DF
+  Entrada 923 : FF FF FF FF -> FF FF FF DF
+  Entrada 928 : FF FF FF FF -> FE FF FF FF
+  Entrada 930 : FF FF FF FF -> FF FF 7E FF
+  Entrada 931 : FF FF FF FF -> FF FF 7F FF
+  Entrada 938 : FF FF FF FF -> FB FF FF FF
+  Entrada 939 : FF FF FF FF -> FF FF FF FE
+  Entrada 941 : FF FF FF FF -> FF FE FF FF
+  Entrada 950 : FF FF FF FF -> FF FD FF DF
+  Entrada 951 : FF FF FF FF -> FF FF FB FF
+  Entrada 952 : FF FF FF FF -> FF FF FF EF
+  Entrada 957 : FF FF FF FF -> F7 FF FF FF
+  Entrada 961 : FF FF FF FF -> FF FF FF EF
+  Entrada 962 : FF FF FF FF -> FE FF FF FF
+  Entrada 965 : FF FF FF FF -> FF FF FF FB
+  Entrada 968 : FF FF FF FF -> FF FF FF EF
+  Entrada 970 : FF FF FF FF -> FD FF FF FF
+  Entrada 986 : FF FF FF FF -> FF 7F FF FF
+  Entrada 988 : FF FF FF FF -> 7F FF FF FF
+  Entrada 991 : FF FF FF FF -> FF FB FF FF
+  Entrada 992 : FF FF FF FF -> FF 7F FF FF
+  Entrada 993 : FF FF FF FF -> FB FF FF FF
+  Entrada 995 : FF FF FF FF -> FF BF FF FF
+  Entrada 1005 : FF FF FF FF -> FF FF DF FF
+  Entrada 1007 : FF FF FF FF -> FF FF FD FF
+  Entrada 1014 : FF FF FF FF -> FF DF FF FF
+  Entrada 1015 : FF FF FF FF -> FF FF BF FF
+  Entrada 1025 : FF FF FF FF -> FF FD FF FF
+  Entrada 1027 : FF FF FF FF -> FF FF FF BF
+  Entrada 1031 : FF FF FF FF -> FF EF FF FF
+  Entrada 1038 : FF FF FF FF -> FF FF FF FD
+  Entrada 1043 : FF FF FF FF -> FF FF F7 BF
+  Entrada 1046 : FF FF FF FF -> FF FF FF BF
+  Entrada 1047 : FF FF FF FF -> FF EF FF FF
+  Entrada 1048 : FF FF FF FF -> FF FD FF FF
+  Entrada 1049 : FF FF FF FF -> EF FF FF FF
+  Entrada 1052 : FF FF FF FF -> FF DF FF EF
+  Entrada 1054 : FF FF FF FF -> FF FF FF BF
+  Entrada 1055 : FF FF FF FF -> FF FF DF FF
+  Entrada 1064 : FF FF FF FF -> FF BF FF FF
+  Entrada 1088 : FF FF FF DF -> FF FF FE DF
+----------------------------------------------
+CHUNK: P1-C249
+Offset: 954276 (0xE8FA4)
+Tamanho: 4704
+TypeId: 16
+Flags: 0x00
+EntryCount: 1103
+EntriesStart: 4496
+Largura indice: 4
+Indices esperados: 4412
+Bytes disponiveis nos indices: 4412
+Diferencas: 78
+No cabecalho: 0
+Na tabela de indices: 78
+Na area de dados: 0
+Primeiras diferencas:
+  0xE901A: FE -> BE
+  0xE904F: BF -> FF
+  0xE9061: FB -> FF
+  0xE90E9: FF -> 7F
+  0xE9120: F7 -> FF
+  0xE9182: FE -> FF
+  0xE91BB: DF -> FF
+  0xE92D8: FB -> FF
+  0xE92DB: FB -> FF
+  0xE92E2: BF -> FF
+  0xE92EE: DF -> FF
+  0xE92F2: DF -> FF
+  0xE92FA: EF -> FF
+  0xE92FE: BF -> FF
+  0xE9309: 7D -> FF
+  0xE930D: FB -> FF
+  0xE9325: F9 -> FF
+  0xE9332: EF -> FF
+  0xE933B: FE -> FF
+  0xE934F: BF -> FF
+INDICES ALTERADOS:
+  Entrada 8 : FF FF FE FF -> FF FF BE FF
+  Entrada 21 : FF FF FF BF -> FF FF FF FF
+  Entrada 26 : FF FB FF DF -> FF FF FF DF
+  Entrada 60 : FF FF FF FF -> FF 7F FF FF
+  Entrada 74 : F7 FF FF FF -> FF FF FF FF
+  Entrada 98 : FF FD FE FF -> FF FD FF FF
+  Entrada 112 : FF DF FF DF -> FF DF FF FF
+  Entrada 184 : FB FF FF FB -> FF FF FF FF
+  Entrada 184 : FB FF FF FB -> FF FF FF FF
+  Entrada 186 : FF FF BF FF -> FF FF FF FF
+  Entrada 189 : FF FF DF FF -> FF FF FF FF
+  Entrada 190 : FF FF DF FF -> FF FF FF FF
+  Entrada 192 : FF FF EF FF -> FF FF FF FF
+  Entrada 193 : FF FF BF FF -> FF FF FF FF
+  Entrada 196 : FF 7D FF FF -> FF FF FF FF
+  Entrada 197 : FF FB FF FF -> FF FF FF FF
+  Entrada 203 : FF F9 FF FF -> FF FF FF FF
+  Entrada 206 : FF FF EF FF -> FF FF FF FF
+  Entrada 208 : FF FF FF FE -> FF FF FF FF
+  Entrada 213 : FF FF FF BF -> FF FF FF FF
+  Entrada 216 : FF FF FF F7 -> FF FF FF FF
+  Entrada 218 : FF F7 FF FF -> FF FF FF FF
+  Entrada 223 : FD FF FF EF -> FF FF FF FF
+  Entrada 223 : FD FF FF EF -> FF FF FF FF
+  Entrada 226 : FF BF FE FF -> FF FF FF FF
+  Entrada 227 : FF FF FE FF -> FF FF FF FF
+  Entrada 243 : FF FF FF FB -> FF FF FF FF
+  Entrada 245 : FD FF FF FF -> FF FF FF FF
+  Entrada 247 : 7F FF FF FF -> FF FF FF FF
+  Entrada 251 : FF FF FF EF -> FF FF FF FF
+  Entrada 258 : FF FD FF FF -> FF FF FF FF
+  Entrada 262 : DF FF FF FF -> FF FF FF FF
+  Entrada 263 : FF FF FF FD -> FF FF FF FF
+  Entrada 265 : FF FB FF FF -> FF FF FF FF
+  Entrada 271 : FF BF FF FF -> FF FF FF FF
+  Entrada 273 : FF DF FF FF -> FF FF FF FF
+  Entrada 275 : FF 7F FF FF -> FF FF FF FF
+  Entrada 281 : FF FF FF 7F -> FF FF FF FF
+  Entrada 283 : FF FF FF FE -> FF FF FF FF
+  Entrada 288 : FF EF FF FF -> FF FF FF FF
+  Entrada 291 : FF FF FF 7F -> FF FF FF FF
+  Entrada 293 : FF FF FF FB -> FF FF FF FF
+  Entrada 294 : FF FB FF FF -> FF FF FF FF
+  Entrada 305 : F7 FF FF FF -> FF FF FF FF
+  Entrada 311 : FF FF FF EF -> FF FF FF FF
+  Entrada 312 : F7 FF FF FF -> FF FF FF FF
+  Entrada 320 : FF FF FB FF -> FF FF FF FF
+  Entrada 325 : 7F FF FF FF -> FF FF FF FF
+  Entrada 335 : FF FF DF FF -> FF FF FF FF
+  Entrada 336 : FF FE FF FF -> FF FF FF FF
+  Entrada 339 : FF DF FF FF -> FF FF FF FF
+  Entrada 341 : BF FF FF FF -> FF FF FF FF
+  Entrada 343 : FF FF FF BF -> FF FF FF FF
+  Entrada 346 : FF FF FF EF -> FF FF FF FF
+  Entrada 348 : FF FF FB FF -> FF FF FF FF
+  Entrada 353 : FF 7F FF FF -> FF FF FF FF
+  Entrada 356 : FF FF FF F7 -> FF FF FF FF
+  Entrada 358 : FF F7 FF FF -> FF FF FF FF
+  Entrada 361 : FF FF FF FB -> FF FF FF FF
+  Entrada 368 : FF F7 FF FF -> FF FF FF FF
+  Entrada 375 : FF BF FF FF -> FF FF FF FF
+  Entrada 381 : FD FF FF FF -> FF FF FF FF
+  Entrada 383 : FF FF FF FD -> FF FF FF FF
+  Entrada 395 : 7F FF FF FF -> FF FF FF FF
+  Entrada 399 : FF FB FF FF -> FF FF FF FF
+  Entrada 404 : FF FF FF AF -> FF FF FF FF
+  Entrada 406 : 7F FF FB FF -> FF FF FF FF
+  Entrada 406 : 7F FF FB FF -> FF FF FF FF
+  Entrada 411 : FF FF EF FF -> FF FF FF FF
+  Entrada 413 : FF FF FF BB -> FF FF FF FF
+  Entrada 419 : FF FF FF FB -> FF FF FF FF
+  Entrada 421 : FF FF FF FD -> FF FF FF FF
+  Entrada 423 : FF FF FF 7B -> FF FF FF FF
+  Entrada 430 : FD DF FF FF -> FF FF FF FF
+  Entrada 430 : FD DF FF FF -> FF FF FF FF
+  Entrada 433 : FF FF BF FF -> FF FF FF FF
+  Entrada 434 : FF 7F FF FF -> FF FF FF FF
+----------------------------------------------
+CHUNK: P1-C250
+Offset: 958980 (0xEA204)
+Tamanho: 6596
+TypeId: 16
+Flags: 0x00
+EntryCount: 1103
+EntriesStart: 4496
+Largura indice: 4
+Indices esperados: 4412
+Bytes disponiveis nos indices: 4412
+Diferencas: 12
+No cabecalho: 0
+Na tabela de indices: 12
+Na area de dados: 0
+Primeiras diferencas:
+  0xEAB0D: FF -> EF
+  0xEAB48: FF -> EF
+  0xEABDB: F7 -> FF
+  0xEAC14: DF -> FF
+  0xEAC47: FF -> FD
+  0xEAC4F: FF -> FE
+  0xEAD03: FF -> DF
+  0xEADEB: EF -> FF
+  0xEAE52: FF -> FB
+  0xEAE89: FF -> F7
+  0xEAE98: FF -> F7
+  0xEAEC2: BF -> FF
+INDICES ALTERADOS:
+  Entrada 557 : FF FF FF FF -> FF EF FF FF
+  Entrada 572 : FF FF FF FF -> EF FF FF FF
+  Entrada 608 : FF FF FF F7 -> FF FF FF FF
+  Entrada 623 : DF FF FF FF -> FF FF FF FF
+  Entrada 635 : FF FF FF FF -> FF FF FF FD
+  Entrada 637 : FF FF FF FF -> FF FF FF FE
+  Entrada 682 : FF FF FF FF -> FF FF FF DF
+  Entrada 740 : FF FF FF EF -> FF FF FF FF
+  Entrada 766 : FD FF FF FF -> FD FF FB FF
+  Entrada 780 : FF FF FF FF -> FF F7 FF FF
+  Entrada 784 : FF FF FF FF -> F7 FF FF FF
+  Entrada 794 : FF FF BF FF -> FF FF FF FF
+----------------------------------------------
+CHUNK: P1-C251
+Offset: 965576 (0xEBBC8)
+Tamanho: 7416
+TypeId: 16
+Flags: 0x00
+EntryCount: 1103
+EntriesStart: 4496
+Largura indice: 4
+Indices esperados: 4412
+Bytes disponiveis nos indices: 4412
+Diferencas: 92
+No cabecalho: 0
+Na tabela de indices: 92
+Na area de dados: 0
+Primeiras diferencas:
+  0xEBF72: F7 -> FF
+  0xEBF76: FF -> EF
+  0xEBF8C: 7F -> FF
+  0xEBF9A: DF -> FF
+  0xEBFA6: FF -> F7
+  0xEBFB4: FF -> FD
+  0xEBFB9: BF -> FF
+  0xEBFFA: FF -> F7
+  0xEBFFE: BF -> FF
+  0xEC001: BF -> FF
+  0xEC028: EF -> FF
+  0xEC02A: FE -> FF
+  0xEC08C: FD -> FF
+  0xEC09A: FF -> FD
+  0xEC09B: FF -> FB
+  0xEC0C6: 7F -> FF
+  0xEC0E7: 7F -> FF
+  0xEC1D8: FF -> FE
+  0xEC1EE: FF -> EF
+  0xEC2BF: FE -> FF
+INDICES ALTERADOS:
+  Entrada 213 : FF FF F7 FF -> FF FF FF FF
+  Entrada 214 : FF FF FF FF -> FF FF EF FF
+  Entrada 220 : 7F F7 FF FF -> FF F7 FF FF
+  Entrada 223 : FF FF DF FF -> FF FF FF FF
+  Entrada 226 : FF FF FF FF -> FF FF F7 FF
+  Entrada 230 : FF FF FF FF -> FD FF FF FF
+  Entrada 231 : FF BF FF FF -> FF FF FF FF
+  Entrada 247 : FF FF FF FF -> FF FF F7 FF
+  Entrada 248 : FF FF BF FF -> FF FF FF FF
+  Entrada 249 : FF BF FF FB -> FF FF FF FB
+  Entrada 259 : EF FF FE FF -> FF FF FF FF
+  Entrada 259 : EF FF FE FF -> FF FF FF FF
+  Entrada 284 : FD FD FF FF -> FF FD FF FF
+  Entrada 287 : FF FF FF FF -> FF FF FD FB
+  Entrada 298 : FF FF 7F FF -> FF FF FF FF
+  Entrada 306 : FF FF FF 7F -> FF FF FF FF
+  Entrada 367 : FF FF FF FF -> FE FF FF FF
+  Entrada 372 : FF 7F FF FF -> FF 7F EF FF
+  Entrada 424 : FF FF FF FE -> FF FF FF FF
+  Entrada 427 : DF FF FF FF -> DF FF FF EF
+  Entrada 689 : FF FF FF FF -> FF FF FF FD
+  Entrada 690 : FF FF FF FF -> FF BF FF FF
+  Entrada 692 : FF FF FF FF -> FD FF FF FF
+  Entrada 696 : FF FF FF FF -> FF BF FF FF
+  Entrada 706 : FF FF FF FF -> FF FF F7 FF
+  Entrada 707 : FF FF FF FF -> FF DF FF FF
+  Entrada 714 : FF FF FF FF -> BF FF FF FF
+  Entrada 719 : FF FF FF FF -> FF FE FF FF
+  Entrada 720 : FF FF FF FF -> BF FF FF FF
+  Entrada 724 : FF FF FF FF -> FF FF FE FF
+  Entrada 726 : FF FF FF FF -> FB FF FF BD
+  Entrada 726 : FF FF FF FF -> FB FF FF BD
+  Entrada 732 : FF FF FF FF -> DF FF FF FF
+  Entrada 738 : FF FF FF FF -> FF F7 FF FB
+  Entrada 745 : FF FF FF FF -> FD FF FF FF
+  Entrada 749 : FF FF FF FF -> FF FF FD FF
+  Entrada 750 : FF FF FF FF -> BF FF FB FF
+  Entrada 750 : FF FF FF FF -> BF FF FB FF
+  Entrada 754 : FF FF FF FF -> FF FF FF DF
+  Entrada 755 : FF FF FF FF -> FF FF FF FB
+  Entrada 759 : FF FF FF FF -> FF EF FF 7F
+  Entrada 765 : FF FF FF FF -> BF BF FF FF
+  Entrada 765 : FF FF FF FF -> BF BF FF FF
+  Entrada 770 : FF FF FF FF -> FF FF FF BF
+  Entrada 771 : FF FF FF FF -> FF EF EF FF
+  Entrada 775 : FF FF FF FF -> FF FF FF DF
+  Entrada 782 : FF FF FF FF -> FF FF FF FB
+  Entrada 783 : FF FF FF FF -> 7F FF FF FF
+  Entrada 785 : FF FF FF FF -> FF FE FF FF
+  Entrada 790 : FF FF FF FF -> FF FF EF FF
+  Entrada 797 : FF FF FF FF -> FF FF BF FF
+  Entrada 798 : FF FF FF FF -> FF EF FF FF
+  Entrada 799 : FF FF FF FF -> F7 FF FF FF
+  Entrada 800 : FF FF FF FF -> FF FD FF FF
+  Entrada 804 : FF FF FF FF -> FF FB FF FF
+  Entrada 809 : FF FF FF FF -> FB FF FF FF
+  Entrada 813 : FF FF FF FF -> FF FF FF EF
+  Entrada 821 : FF FF FF FF -> FF EF FF FF
+  Entrada 825 : FF FF FF FF -> FF DF FF FF
+  Entrada 829 : FF FF FF FF -> FD FF FF FF
+  Entrada 853 : FF FF FF FF -> BF FF BF FF
+  Entrada 853 : FF FF FF FF -> BF FF BF FF
+  Entrada 855 : FF FF FF FF -> FF F7 FF FF
+  Entrada 857 : FF FF FF FF -> FF FF FF FE
+  Entrada 858 : FF FF FF FF -> BF FF FF FF
+  Entrada 868 : FF FF FF FF -> FF FF BF FF
+  Entrada 880 : FF FF FF FF -> FF FF FF FD
+  Entrada 884 : FF FF FF FF -> DF FF FF FF
+  Entrada 885 : FF FF FF FF -> FF FD FF FF
+  Entrada 886 : FF FF FF FF -> F7 FF 7F FF
+  Entrada 886 : FF FF FF FF -> F7 FF 7F FF
+  Entrada 891 : FF FF FF FF -> 7F FF FF FF
+  Entrada 900 : FF FF FF FF -> DF FF FF FF
+  Entrada 903 : FF FF FF FF -> FF FF F7 FF
+  Entrada 905 : FF FF FF FF -> DF FF FF FF
+  Entrada 907 : FF FF FF FF -> FF DF FF FF
+  Entrada 908 : FF FF FF FF -> F7 FF DF FF
+  Entrada 908 : FF FF FF FF -> F7 FF DF FF
+  Entrada 910 : FF FF FF FF -> FF FF FF EF
+  Entrada 919 : FF FF FF FF -> FF FF BF FF
+  Entrada 921 : FF FF FF FF -> FF 7F FF FF
+  Entrada 923 : FF FF FF FF -> BF FF FF FF
+  Entrada 925 : FF FF FF FF -> FF EF FF FF
+  Entrada 926 : FF FF FF FF -> FF FE FD FF
+  Entrada 929 : FF FF FF FF -> FD FF FF FF
+  Entrada 930 : FF FF FF FF -> FD FF FF FF
+  Entrada 933 : FF FF FF FF -> FF FF FF 7F
+----------------------------------------------
+CHUNK: P1-C252
+Offset: 972992 (0xED8C0)
+Tamanho: 4664
+TypeId: 16
+Flags: 0x00
+EntryCount: 1103
+EntriesStart: 4496
+Largura indice: 4
+Indices esperados: 4412
+Bytes disponiveis nos indices: 4412
+Diferencas: 137
+No cabecalho: 0
+Na tabela de indices: 137
+Na area de dados: 0
+Primeiras diferencas:
+  0xEDAD4: FE -> FF
+  0xEDAD9: FB -> FF
+  0xEDAFE: DF -> FF
+  0xEDB16: FE -> FF
+  0xEDB34: BF -> FF
+  0xEDB3A: EF -> FF
+  0xEDB41: BF -> FF
+  0xEDB4E: FB -> FF
+  0xEDB58: EF -> FF
+  0xEDB59: F7 -> FF
+  0xEDB5C: 7F -> FF
+  0xEDB5D: F7 -> FF
+  0xEDB7B: BF -> FF
+  0xEDB81: F7 -> FF
+  0xEDB89: BF -> FF
+  0xEDB8F: BF -> FF
+  0xEDBFD: F7 -> FF
+  0xEDC00: FD -> FF
+  0xEDC04: EF -> FF
+  0xEDC38: FD -> FF
+INDICES ALTERADOS:
+  Entrada 112 : FE FF FF FF -> FF FF FF FF
+  Entrada 113 : FF FB FF FF -> FF FF FF FF
+  Entrada 122 : FF FF DF FF -> FF FF FF FF
+  Entrada 128 : FF FF FE FF -> FF FF FF FF
+  Entrada 136 : BF FF FF FF -> FF FF FF FF
+  Entrada 137 : FF FF EF FF -> FF FF FF FF
+  Entrada 139 : FF BF FF FF -> FF FF FF FF
+  Entrada 142 : FF FF FB FF -> FF FF FF FF
+  Entrada 145 : EF F7 FF FF -> FF FF FF FF
+  Entrada 145 : EF F7 FF FF -> FF FF FF FF
+  Entrada 146 : 7F F7 FF FF -> FF FF FF FF
+  Entrada 146 : 7F F7 FF FF -> FF FF FF FF
+  Entrada 153 : FF FF FF BF -> FF FF FF FF
+  Entrada 155 : FF F7 FF FF -> FF FF FF FF
+  Entrada 157 : FF BF FF FF -> FF FF FF FF
+  Entrada 158 : FF FF FF BF -> FF FF FF FF
+  Entrada 186 : FF F7 FF FF -> FF FF FF FF
+  Entrada 187 : FD FF FF FF -> FF FF FF FF
+  Entrada 188 : EF FF FF FF -> FF FF FF FF
+  Entrada 201 : FD FF FF F7 -> FF FF FF FF
+  Entrada 201 : FD FF FF F7 -> FF FF FF FF
+  Entrada 202 : FF FF EF FF -> FF FF FF FF
+  Entrada 206 : F7 FF FF FF -> FF FF FF FF
+  Entrada 231 : FF FF FF 7F -> FF FF FF FF
+  Entrada 233 : FF FF FF FD -> FF FF FF FF
+  Entrada 234 : FF BF FF FF -> FF FF FF FF
+  Entrada 241 : FF FF FF FD -> FF FF FF FF
+  Entrada 242 : FD FF FF FF -> FF FF FF FF
+  Entrada 244 : FF FF BF FE -> FF FF FF FF
+  Entrada 248 : FF FF FF F7 -> FF FF FF FF
+  Entrada 252 : DF FF FF FF -> FF FF FF FF
+  Entrada 253 : FF FF FB FF -> FF FF FF FF
+  Entrada 255 : FF FF DF FF -> FF FF FF FF
+  Entrada 256 : FF FF FF FD -> FF FF FF FF
+  Entrada 269 : FF FF BF FF -> FF FF FF FF
+  Entrada 272 : FF FF BF FF -> FF FF FF FF
+  Entrada 274 : FB FF FF FD -> FF FF FF FF
+  Entrada 274 : FB FF FF FD -> FF FF FF FF
+  Entrada 279 : FF FF BE FF -> FF FF FF FF
+  Entrada 281 : BF FF FF FF -> FF FF FF FF
+  Entrada 283 : FE FF FF FF -> FF FF FF FF
+  Entrada 284 : FF FF F7 FF -> FF FF FF FF
+  Entrada 289 : FD FF FF FF -> FF FF FF FF
+  Entrada 292 : FB FF FF FF -> FF FF FF FF
+  Entrada 295 : FF FF EF FF -> FF FF FF FF
+  Entrada 300 : FF FF FF FE -> FF FF FF FF
+  Entrada 301 : FF FF FD FF -> FF FF FF FF
+  Entrada 303 : FF FF F7 FF -> FF FF FF FF
+  Entrada 304 : FF FE FF FF -> FF FF FF FF
+  Entrada 312 : FF FF EF EF -> FF FF FF FF
+  Entrada 314 : FF FF F3 FF -> FF FF FF FF
+  Entrada 323 : DF FF FF FF -> FF FF FF FF
+  Entrada 326 : FF FD FF FF -> FF FF FF FF
+  Entrada 330 : FF FF FF EF -> FF FF FF FF
+  Entrada 333 : FF FF FF FD -> FF FF FF FF
+  Entrada 335 : FF FF 7F FF -> FF FF FF FF
+  Entrada 337 : FF FF FF 7F -> FF FF FF FF
+  Entrada 342 : FF FF BF FF -> FF FF FF FF
+  Entrada 353 : FF FF FE FF -> FF FF FF FF
+  Entrada 362 : FF FF FD FF -> FF FF FF FF
+  Entrada 367 : BF FF FF FF -> FF FF FF FF
+  Entrada 371 : FF FF DF FF -> FF FF FF FF
+  Entrada 374 : FF FF BF FF -> FF FF FF FF
+  Entrada 375 : FF FF FF 7F -> FF FF FF FF
+  Entrada 376 : FB FD FF FF -> FF FF FF FF
+  Entrada 376 : FB FD FF FF -> FF FF FF FF
+  Entrada 377 : FF FF FF FD -> FF FF FF FF
+  Entrada 380 : FF FF FF DF -> FF FF FF FF
+  Entrada 382 : FF FF FF EF -> FF FF FF FF
+  Entrada 389 : FF F7 FF FF -> FF FF FF FF
+  Entrada 393 : FF FF FF FD -> FF FF FF FF
+  Entrada 395 : FF FD FF FF -> FF FF FF FF
+  Entrada 396 : FF FF FD FF -> FF FF FF FF
+  Entrada 402 : FF FF BF FF -> FF FF FF FF
+  Entrada 408 : FF FF FB FF -> FF FF FF FF
+  Entrada 425 : FF FD FF FF -> FF FF FF FF
+  Entrada 429 : FF DB FF FF -> FF FF FF FF
+  Entrada 430 : F7 FF FF FF -> FF FF FF FF
+  Entrada 434 : FF FF FF F7 -> FF FF FF FF
+  Entrada 441 : FD FF FF FF -> FF FF FF FF
+  Entrada 443 : FF FF DF FF -> FF FF FF FF
+  Entrada 444 : FF FF FB 7F -> FF FF FF FF
+  Entrada 446 : F7 FF FF FF -> FF FF FF FF
+  Entrada 451 : FF FF FF EF -> FF FF FF FF
+  Entrada 453 : FF FD FF FF -> FF FF FF FF
+  Entrada 461 : FD FF FF FF -> FF FF FF FF
+  Entrada 464 : FF FF FE FF -> FF FF FF FF
+  Entrada 465 : DF FF FF FF -> FF FF FF FF
+  Entrada 474 : FF FF FF BF -> FF FF FF FF
+  Entrada 478 : FF FF FB FF -> FF FF FF FF
+  Entrada 480 : DF FF FF FF -> FF FF FF FF
+  Entrada 487 : FB FF FF FF -> FF FF FF FF
+  Entrada 490 : F7 FF FF FF -> FF FF FF FF
+  Entrada 491 : FF FF FF 7F -> FF FF FF FF
+  Entrada 493 : FF FF FF BF -> FF FF FF FF
+  Entrada 499 : FF FF FF FB -> FF FF FF FF
+  Entrada 500 : FF FF FF 7F -> FF FF FF FF
+  Entrada 503 : FD FF FF FF -> FF FF FF FF
+  Entrada 506 : BF FF FF FF -> FF FF FF FF
+  Entrada 507 : FB FF FF FF -> FF FF FF FF
+  Entrada 508 : FB FF FF FF -> FF FF FF FF
+  Entrada 514 : EF 7D FF FF -> FF FF FF FF
+  Entrada 514 : EF 7D FF FF -> FF FF FF FF
+  Entrada 515 : 7F FF FF FF -> FF FF FF FF
+  Entrada 516 : FF 7F FF FF -> FF FF FF FF
+  Entrada 521 : FF FF EF FF -> FF FF FF FF
+  Entrada 523 : F7 FF FF FF -> FF FF FF FF
+  Entrada 524 : FF 7F BF FF -> FF FF FF FF
+  Entrada 526 : FF FF FF F7 -> FF FF FF FF
+  Entrada 531 : FF FF DF FF -> FF FF FF FF
+  Entrada 532 : FF FF EF FF -> FF FF FF FF
+  Entrada 538 : FF FF FF 7F -> FF FF FF FF
+  Entrada 542 : 7F FF FF FF -> FF FF FF FF
+  Entrada 547 : FF FF FF EF -> FF FF FF FF
+  Entrada 548 : FF FF FF F7 -> FF FF FF FF
+  Entrada 550 : BF FF FF FF -> FF FF FF FF
+  Entrada 551 : F7 FF FF FF -> FF FF FF FF
+  Entrada 552 : FF FF FB FF -> FF FF FF FF
+  Entrada 556 : BF FF FF FF -> FF FF FF FF
+  Entrada 561 : FF FF FF EF -> FF FF FF FF
+  Entrada 563 : FF FB FF FF -> FF FF FF FF
+  Entrada 564 : FF FF FF FE -> FF FF FF FF
+  Entrada 568 : FE FF FF FF -> FF FF FF FF
+  Entrada 569 : FF FB FF FF -> FF FF FF FF
+  Entrada 570 : FB FF FF FF -> FF FF FF FF
+  Entrada 575 : FF 7F FF FF -> FF FF FF FF
+  Entrada 581 : FD FF FF FF -> FF FF FF FF
+  Entrada 599 : EF 7F FF FF -> FF FF FF FF
+  Entrada 599 : EF 7F FF FF -> FF FF FF FF
+  Entrada 607 : FF DF FF FF -> FF FF FF FF
+  Entrada 609 : FF FF FF EF -> FF FF FF FF
+  Entrada 612 : FF 7F FF FF -> FF FF FF FF
+  Entrada 618 : FF FF FF F7 -> FF FF FF FF
+
+==============================================
+RESUMO
+Chunks alterados: 10
+Total de bytes diferentes: 640
+Diferencas no cabecalho: 0
+Diferencas nos indices: 639
+Diferencas nos dados: 1
+
+FASE 26.6 CONCLUIDA - SOMENTE LEITURA.
