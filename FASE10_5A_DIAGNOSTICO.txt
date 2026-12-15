@@ -1,0 +1,28 @@
+========================================== 
+HG.PROJETOR - FASE 10.5A 
+DIAGNOSTICO DE ROOT 
+Data: 15/12/2026 16:06:21,14 
+========================================== 
+device
+uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs)
+/system/xbin/su
+su: invalid uid/gid '-c'
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs)
+su: invalid uid/gid '-c'
+userdebug
+1
+1
+Arquivo de 113 bytes ou tamanho atual: 
+ O volume na unidade C é Windows
+ O Número de Série do Volume é AC59-2F61
+
+ Pasta de C:\plataform-tools\BACKUP_PROJETOR_10_5
+
+15/12/2026  16:05               113 EMMC_COMPLETA.bin
+               1 arquivo(s)            113 bytes
+               0 pasta(s)   70.920.048.640 bytes disponíveis
+Conteudo textual, se houver: 
+dd: /dev/block/mmcblk0: Permission denied
+0+0 records in
+0+0 records out
+0 bytes (0 B) copied, 0.000120 s, 0 B/s
