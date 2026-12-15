@@ -1,0 +1,1106 @@
+HG PROJECTOR - FASE 3 
+Data: 15/12/2026 15:27:16,96 
+
+===== 1. PACOTES DE LAUNCHER E JIXIN =====
+package:de.szalkowski.activitylauncher
+package:com.jixin.music
+package:com.google.android.tvlauncher
+package:com.jixin.wifi
+package:com.jixin.guide
+package:com.jixin.settings5
+package:com.jixin.netflix
+package:com.jixin.factorytest
+package:com.jixin.screensaver2
+package:com.jixin.btspeaker
+package:com.jixin.service2
+package:com.jixin.filebrowser
+package:com.jixin.dispatcher
+package:com.jixin.screensaver
+package:com.google.android.tvrecommendations
+package:com.jixin.appstore2
+package:com.jixin.launcher2
+package:com.jixin.analytics
+package:com.jixin.ota
+
+===== 2. LAUNCHER PADRAO =====
+priority=2 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.google.android.tvlauncher/.MainActivity
+
+===== 3. MEMORIA =====
+Applications Memory Usage (in Kilobytes):
+Uptime: 3859968 Realtime: 3859968
+
+
+Total RSS by process:
+    120,972K: system (pid 484)
+    104,548K: com.google.android.gms (pid 1092)
+     70,472K: com.jixin.appstore2:ota (pid 10322)
+     67,268K: com.jixin.settings5 (pid 1256 / activities)
+     65,908K: com.jixin.ota:ota (pid 9188)
+     64,984K: com.google.android.tvlauncher (pid 1247)
+     62,412K: com.jixin.ota (pid 9142)
+     61,740K: com.android.systemui (pid 837)
+     61,708K: com.android.providers.tv (pid 10609)
+     60,828K: com.jixin.appstore2 (pid 10290)
+     56,264K: com.google.android.tvrecommendations (pid 1281)
+     50,800K: com.android.networkstack.process (pid 958)
+     49,644K: com.android.providers.media.module (pid 1201)
+     48,744K: org.liskovsoft.androidtv.rukeyboard (pid 1847)
+     48,256K: com.android.bluetooth (pid 1933)
+     44,940K: com.droidlogic (pid 850)
+     43,976K: com.jixin.dispatcher (pid 1319)
+     40,732K: android.ext.services (pid 1032)
+     40,524K: com.droidlogic.tvinput (pid 936)
+     39,312K: com.jixin.btspeaker (pid 2203)
+     30,608K: zygote (pid 277)
+     22,108K: webview_zygote (pid 927)
+      7,280K: netd (pid 276)
+      6,496K: surfaceflinger (pid 315)
+      4,564K: audioserver (pid 545)
+      4,552K: android.hardware.graphics.composer@2.4-service.droidlogic (pid 287)
+      4,456K: media.extractor (pid 381)
+      4,404K: mediaserver (pid 385)
+      4,300K: adbd (pid 6460)
+      4,140K: wpa_supplicant (pid 832)
+      4,076K: media.swcodec (pid 392)
+      4,020K: cameraserver (pid 364)
+      3,996K: android.hardware.camera.provider@2.5-service-droidlogic (pid 283)
+      3,988K: tvserver (pid 317)
+      3,980K: keystore2 (pid 232)
+      3,528K: storaged (pid 388)
+      3,452K: dumpsys (pid 10966)
+      3,288K: logd (pid 189)
+      3,268K: installd (pid 376)
+      3,252K: vold (pid 203)
+      3,224K: lmkd (pid 190)
+      3,204K: wificond (pid 391)
+      3,168K: media.metrics (pid 384)
+      3,144K: android.hardware.media.c2@1.2-service (pid 290)
+      3,004K: android.hardware.audio.service-droidlogic (pid 281)
+      2,980K: android.hardware.health-service.droidlogic (pid 288)
+      2,980K: statsd (pid 393)
+      2,960K: android.hardware.tv.cec@1.0-service (pid 297)
+      2,872K: android.hardware.graphics.allocator@4.0-service (pid 286)
+      2,868K: android.system.suspend@1.0-service (pid 231)
+      2,852K: update_engine (pid 399)
+      2,848K: gpuservice (pid 313)
+      2,836K: servicemanager (pid 191)
+      2,820K: gatekeeperd (pid 397)
+      2,812K: android.hardware.wifi@1.0-service.droidlogic (pid 303)
+      2,788K: credstore (pid 312)
+      2,772K: systemcontrol (pid 279)
+      2,760K: android.hardware.tv.input@1.0-service (pid 299)
+      2,728K: android.hardware.power.aidl-service.droidlogic (pid 292)
+      2,724K: prng_seeder (pid 145)
+      2,708K: android.hardware.security.keymint-service (pid 235)
+      2,708K: incidentd (pid 370)
+      2,640K: drmserver (pid 346)
+      2,636K: hwservicemanager (pid 192)
+      2,612K: android.hardware.thermal@2.0-service.droidlogic (pid 295)
+      2,608K: android.hardware.drm-service.widevine (pid 285)
+      2,572K: android.hardware.drm-service.clearkey (pid 284)
+      2,536K: android.hardware.ir-service.droidlogic (pid 289)
+      2,536K: gsensorwork_3rd (pid 1153)
+      2,528K: lights (pid 304)
+      2,488K: subtitleserver (pid 309)
+      2,400K: android.hidl.allocator@1.0-service (pid 280)
+      2,380K: ip6tables-restore (pid 509)
+      2,372K: iptables-restore (pid 508)
+      2,352K: android.hardware.bluetooth@1.0-service-droidlogic (pid 282)
+      2,320K: init (pid 1)
+      2,316K: android.hardware.atrace@1.0-service (pid 233)
+      2,304K: android.hardware.usb.gadget@1.2-service.droidlogic (pid 301)
+      2,288K: android.hardware.boot@1.2-service.droidlogic (pid 234)
+      2,276K: android.hardware.usb@1.0-service (pid 302)
+      2,172K: traced (pid 357)
+      2,112K: traced_probes (pid 352)
+      2,032K: tee-supplicant (pid 202)
+      2,028K: sh (pid 270)
+      1,972K: tombstoned (pid 252)
+      1,548K: init (pid 134)
+      1,536K: ueventd (pid 136)
+
+Total RSS by OOM adjustment:
+    251,080K: Native
+         30,608K: zygote (pid 277)
+         22,108K: webview_zygote (pid 927)
+          7,280K: netd (pid 276)
+          6,496K: surfaceflinger (pid 315)
+          4,564K: audioserver (pid 545)
+          4,552K: android.hardware.graphics.composer@2.4-service.droidlogic (pid 287)
+          4,456K: media.extractor (pid 381)
+          4,404K: mediaserver (pid 385)
+          4,300K: adbd (pid 6460)
+          4,140K: wpa_supplicant (pid 832)
+          4,076K: media.swcodec (pid 392)
+          4,020K: cameraserver (pid 364)
+          3,996K: android.hardware.camera.provider@2.5-service-droidlogic (pid 283)
+          3,988K: tvserver (pid 317)
+          3,980K: keystore2 (pid 232)
+          3,528K: storaged (pid 388)
+          3,452K: dumpsys (pid 10966)
+          3,288K: logd (pid 189)
+          3,268K: installd (pid 376)
+          3,252K: vold (pid 203)
+          3,224K: lmkd (pid 190)
+          3,204K: wificond (pid 391)
+          3,168K: media.metrics (pid 384)
+          3,144K: android.hardware.media.c2@1.2-service (pid 290)
+          3,004K: android.hardware.audio.service-droidlogic (pid 281)
+          2,980K: android.hardware.health-service.droidlogic (pid 288)
+          2,980K: statsd (pid 393)
+          2,960K: android.hardware.tv.cec@1.0-service (pid 297)
+          2,872K: android.hardware.graphics.allocator@4.0-service (pid 286)
+          2,868K: android.system.suspend@1.0-service (pid 231)
+          2,852K: update_engine (pid 399)
+          2,848K: gpuservice (pid 313)
+          2,836K: servicemanager (pid 191)
+          2,820K: gatekeeperd (pid 397)
+          2,812K: android.hardware.wifi@1.0-service.droidlogic (pid 303)
+          2,788K: credstore (pid 312)
+          2,772K: systemcontrol (pid 279)
+          2,760K: android.hardware.tv.input@1.0-service (pid 299)
+          2,728K: android.hardware.power.aidl-service.droidlogic (pid 292)
+          2,724K: prng_seeder (pid 145)
+          2,708K: android.hardware.security.keymint-service (pid 235)
+          2,708K: incidentd (pid 370)
+          2,640K: drmserver (pid 346)
+          2,636K: hwservicemanager (pid 192)
+          2,612K: android.hardware.thermal@2.0-service.droidlogic (pid 295)
+          2,608K: android.hardware.drm-service.widevine (pid 285)
+          2,572K: android.hardware.drm-service.clearkey (pid 284)
+          2,536K: android.hardware.ir-service.droidlogic (pid 289)
+          2,536K: gsensorwork_3rd (pid 1153)
+          2,528K: lights (pid 304)
+          2,488K: subtitleserver (pid 309)
+          2,400K: android.hidl.allocator@1.0-service (pid 280)
+          2,380K: ip6tables-restore (pid 509)
+          2,372K: iptables-restore (pid 508)
+          2,352K: android.hardware.bluetooth@1.0-service-droidlogic (pid 282)
+          2,320K: init (pid 1)
+          2,316K: android.hardware.atrace@1.0-service (pid 233)
+          2,304K: android.hardware.usb.gadget@1.2-service.droidlogic (pid 301)
+          2,288K: android.hardware.boot@1.2-service.droidlogic (pid 234)
+          2,276K: android.hardware.usb@1.0-service (pid 302)
+          2,172K: traced (pid 357)
+          2,112K: traced_probes (pid 352)
+          2,032K: tee-supplicant (pid 202)
+          2,028K: sh (pid 270)
+          1,972K: tombstoned (pid 252)
+          1,548K: init (pid 134)
+          1,536K: ueventd (pid 136)
+    120,972K: System
+        120,972K: system (pid 484)
+    157,480K: Persistent
+         61,740K: com.android.systemui (pid 837)
+         50,800K: com.android.networkstack.process (pid 958)
+         44,940K: com.droidlogic (pid 850)
+     97,900K: Persistent Service
+         49,644K: com.android.providers.media.module (pid 1201)
+         48,256K: com.android.bluetooth (pid 1933)
+    111,244K: Foreground
+         67,268K: com.jixin.settings5 (pid 1256 / activities)
+         43,976K: com.jixin.dispatcher (pid 1319)
+    185,804K: Visible
+        104,548K: com.google.android.gms (pid 1092)
+         40,732K: android.ext.services (pid 1032)
+         40,524K: com.droidlogic.tvinput (pid 936)
+     88,056K: Perceptible
+         48,744K: org.liskovsoft.androidtv.rukeyboard (pid 1847)
+         39,312K: com.jixin.btspeaker (pid 2203)
+     56,264K: Perceptible Medium
+         56,264K: com.google.android.tvrecommendations (pid 1281)
+    131,300K: A Services
+         70,472K: com.jixin.appstore2:ota (pid 10322)
+         60,828K: com.jixin.appstore2 (pid 10290)
+     64,984K: Home
+         64,984K: com.google.android.tvlauncher (pid 1247)
+     61,708K: Previous
+         61,708K: com.android.providers.tv (pid 10609)
+    128,320K: B Services
+         65,908K: com.jixin.ota:ota (pid 9188)
+         62,412K: com.jixin.ota (pid 9142)
+
+Total RSS by category:
+    384,140K: .so mmap
+    260,868K: .jar mmap
+    218,864K: .art mmap
+    166,720K: Dalvik
+    150,816K: .oat mmap
+     59,308K: Other mmap
+     49,380K: Dalvik Other
+     46,892K: .dex mmap
+     41,432K: Native
+     39,880K: .apk mmap
+     19,332K: Other dev
+      8,048K: Unknown
+      5,984K: Stack
+      2,812K: Ashmem
+        636K: .ttf mmap
+          0K: Cursor
+          0K: Gfx dev
+          0K: EGL mtrack
+          0K: GL mtrack
+          0K: Other mtrack
+
+Total PSS by process:
+     83,022K: system (pid 484)
+     71,475K: com.google.android.gms (pid 1092)
+     43,626K: com.google.android.tvlauncher (pid 1247)
+     39,060K: com.jixin.settings5 (pid 1256 / activities)
+     25,083K: com.android.systemui (pid 837)
+     22,832K: com.jixin.appstore2:ota (pid 10322)
+     22,693K: com.google.android.tvrecommendations (pid 1281)
+     20,134K: com.jixin.ota:ota (pid 9188)
+     19,913K: org.liskovsoft.androidtv.rukeyboard (pid 1847)
+     18,848K: com.jixin.appstore2 (pid 10290)
+     18,216K: com.android.providers.media.module (pid 1201)
+     17,989K: com.jixin.ota (pid 9142)
+     16,721K: com.android.bluetooth (pid 1933)
+     16,081K: com.android.networkstack.process (pid 958)
+     15,864K: com.android.providers.tv (pid 10609)
+     13,299K: com.droidlogic (pid 850)
+     12,806K: com.jixin.dispatcher (pid 1319)
+     12,227K: com.droidlogic.tvinput (pid 936)
+     11,929K: zygote (pid 277)
+     11,791K: android.ext.services (pid 1032)
+     11,567K: com.jixin.btspeaker (pid 2203)
+     10,871K: webview_zygote (pid 927)
+      5,531K: surfaceflinger (pid 315)
+      4,702K: mediaserver (pid 385)
+      4,423K: systemcontrol (pid 279)
+      4,347K: tvserver (pid 317)
+      4,284K: media.extractor (pid 381)
+      3,958K: netd (pid 276)
+      3,936K: android.hardware.graphics.composer@2.4-service.droidlogic (pid 287)
+      3,551K: audioserver (pid 545)
+      3,390K: android.hardware.camera.provider@2.5-service-droidlogic (pid 283)
+      3,285K: cameraserver (pid 364)
+      2,850K: android.hardware.audio.service-droidlogic (pid 281)
+      2,752K: media.swcodec (pid 392)
+      2,684K: android.hardware.media.c2@1.2-service (pid 290)
+      2,108K: wpa_supplicant (pid 832)
+      1,969K: keystore2 (pid 232)
+      1,822K: init (pid 1)
+      1,697K: media.metrics (pid 384)
+      1,565K: adbd (pid 6460)
+      1,529K: vold (pid 203)
+      1,401K: logd (pid 189)
+      1,233K: android.hardware.wifi@1.0-service.droidlogic (pid 303)
+      1,172K: storaged (pid 388)
+      1,170K: android.hardware.tv.input@1.0-service (pid 299)
+      1,149K: android.hardware.graphics.allocator@4.0-service (pid 286)
+      1,135K: android.hardware.drm-service.widevine (pid 285)
+      1,131K: update_engine (pid 399)
+      1,124K: gpuservice (pid 313)
+      1,111K: wificond (pid 391)
+      1,091K: installd (pid 376)
+      1,088K: statsd (pid 393)
+      1,084K: subtitleserver (pid 309)
+      1,040K: credstore (pid 312)
+      1,024K: android.hardware.tv.cec@1.0-service (pid 297)
+      1,014K: init (pid 134)
+        973K: drmserver (pid 346)
+        957K: android.hardware.security.keymint-service (pid 235)
+        932K: android.system.suspend@1.0-service (pid 231)
+        906K: ueventd (pid 136)
+        898K: android.hardware.power.aidl-service.droidlogic (pid 292)
+        879K: android.hardware.health-service.droidlogic (pid 288)
+        878K: dumpsys (pid 10966)
+        862K: prng_seeder (pid 145)
+        831K: incidentd (pid 370)
+        828K: gatekeeperd (pid 397)
+        823K: android.hardware.bluetooth@1.0-service-droidlogic (pid 282)
+        808K: servicemanager (pid 191)
+        797K: hwservicemanager (pid 192)
+        782K: android.hardware.thermal@2.0-service.droidlogic (pid 295)
+        773K: android.hardware.drm-service.clearkey (pid 284)
+        718K: android.hardware.boot@1.2-service.droidlogic (pid 234)
+        705K: lights (pid 304)
+        702K: android.hardware.usb.gadget@1.2-service.droidlogic (pid 301)
+        698K: android.hardware.ir-service.droidlogic (pid 289)
+        675K: lmkd (pid 190)
+        666K: android.hardware.usb@1.0-service (pid 302)
+        651K: android.hardware.atrace@1.0-service (pid 233)
+        642K: traced (pid 357)
+        606K: iptables-restore (pid 508)
+        602K: ip6tables-restore (pid 509)
+        600K: traced_probes (pid 352)
+        575K: android.hidl.allocator@1.0-service (pid 280)
+        570K: gsensorwork_3rd (pid 1153)
+        532K: tee-supplicant (pid 202)
+        525K: sh (pid 270)
+        443K: tombstoned (pid 252)
+
+Total PSS by OOM adjustment:
+    122,987K: Native
+         11,929K: zygote (pid 277)
+         10,871K: webview_zygote (pid 927)
+          5,531K: surfaceflinger (pid 315)
+          4,702K: mediaserver (pid 385)
+          4,423K: systemcontrol (pid 279)
+          4,347K: tvserver (pid 317)
+          4,284K: media.extractor (pid 381)
+          3,958K: netd (pid 276)
+          3,936K: android.hardware.graphics.composer@2.4-service.droidlogic (pid 287)
+          3,551K: audioserver (pid 545)
+          3,390K: android.hardware.camera.provider@2.5-service-droidlogic (pid 283)
+          3,285K: cameraserver (pid 364)
+          2,850K: android.hardware.audio.service-droidlogic (pid 281)
+          2,752K: media.swcodec (pid 392)
+          2,684K: android.hardware.media.c2@1.2-service (pid 290)
+          2,108K: wpa_supplicant (pid 832)
+          1,969K: keystore2 (pid 232)
+          1,822K: init (pid 1)
+          1,697K: media.metrics (pid 384)
+          1,565K: adbd (pid 6460)
+          1,529K: vold (pid 203)
+          1,401K: logd (pid 189)
+          1,233K: android.hardware.wifi@1.0-service.droidlogic (pid 303)
+          1,172K: storaged (pid 388)
+          1,170K: android.hardware.tv.input@1.0-service (pid 299)
+          1,149K: android.hardware.graphics.allocator@4.0-service (pid 286)
+          1,135K: android.hardware.drm-service.widevine (pid 285)
+          1,131K: update_engine (pid 399)
+          1,124K: gpuservice (pid 313)
+          1,111K: wificond (pid 391)
+          1,091K: installd (pid 376)
+          1,088K: statsd (pid 393)
+          1,084K: subtitleserver (pid 309)
+          1,040K: credstore (pid 312)
+          1,024K: android.hardware.tv.cec@1.0-service (pid 297)
+          1,014K: init (pid 134)
+            973K: drmserver (pid 346)
+            957K: android.hardware.security.keymint-service (pid 235)
+            932K: android.system.suspend@1.0-service (pid 231)
+            906K: ueventd (pid 136)
+            898K: android.hardware.power.aidl-service.droidlogic (pid 292)
+            879K: android.hardware.health-service.droidlogic (pid 288)
+            878K: dumpsys (pid 10966)
+            862K: prng_seeder (pid 145)
+            831K: incidentd (pid 370)
+            828K: gatekeeperd (pid 397)
+            823K: android.hardware.bluetooth@1.0-service-droidlogic (pid 282)
+            808K: servicemanager (pid 191)
+            797K: hwservicemanager (pid 192)
+            782K: android.hardware.thermal@2.0-service.droidlogic (pid 295)
+            773K: android.hardware.drm-service.clearkey (pid 284)
+            718K: android.hardware.boot@1.2-service.droidlogic (pid 234)
+            705K: lights (pid 304)
+            702K: android.hardware.usb.gadget@1.2-service.droidlogic (pid 301)
+            698K: android.hardware.ir-service.droidlogic (pid 289)
+            675K: lmkd (pid 190)
+            666K: android.hardware.usb@1.0-service (pid 302)
+            651K: android.hardware.atrace@1.0-service (pid 233)
+            642K: traced (pid 357)
+            606K: iptables-restore (pid 508)
+            602K: ip6tables-restore (pid 509)
+            600K: traced_probes (pid 352)
+            575K: android.hidl.allocator@1.0-service (pid 280)
+            570K: gsensorwork_3rd (pid 1153)
+            532K: tee-supplicant (pid 202)
+            525K: sh (pid 270)
+            443K: tombstoned (pid 252)
+     83,022K: System
+         83,022K: system (pid 484)
+     54,463K: Persistent
+         25,083K: com.android.systemui (pid 837)
+         16,081K: com.android.networkstack.process (pid 958)
+         13,299K: com.droidlogic (pid 850)
+     34,937K: Persistent Service
+         18,216K: com.android.providers.media.module (pid 1201)
+         16,721K: com.android.bluetooth (pid 1933)
+     51,866K: Foreground
+         39,060K: com.jixin.settings5 (pid 1256 / activities)
+         12,806K: com.jixin.dispatcher (pid 1319)
+     95,493K: Visible
+         71,475K: com.google.android.gms (pid 1092)
+         12,227K: com.droidlogic.tvinput (pid 936)
+         11,791K: android.ext.services (pid 1032)
+     31,480K: Perceptible
+         19,913K: org.liskovsoft.androidtv.rukeyboard (pid 1847)
+         11,567K: com.jixin.btspeaker (pid 2203)
+     22,693K: Perceptible Medium
+         22,693K: com.google.android.tvrecommendations (pid 1281)
+     41,680K: A Services
+         22,832K: com.jixin.appstore2:ota (pid 10322)
+         18,848K: com.jixin.appstore2 (pid 10290)
+     43,626K: Home
+         43,626K: com.google.android.tvlauncher (pid 1247)
+     15,864K: Previous
+         15,864K: com.android.providers.tv (pid 10609)
+     38,123K: B Services
+         20,134K: com.jixin.ota:ota (pid 9188)
+         17,989K: com.jixin.ota (pid 9142)
+
+Total PSS by category:
+    155,710K: Dalvik
+     43,348K: .jar mmap
+     41,475K: .art mmap
+     37,132K: .apk mmap
+     36,021K: .dex mmap
+     31,896K: Native
+     29,113K: Dalvik Other
+     24,771K: .so mmap
+     10,249K: .oat mmap
+      6,803K: Other mmap
+      5,984K: Stack
+      4,020K: Unknown
+        636K: .ttf mmap
+        398K: Ashmem
+        371K: Other dev
+          0K: Cursor
+          0K: Gfx dev
+          0K: EGL mtrack
+          0K: GL mtrack
+          0K: Other mtrack
+
+Total RAM:   981,536K (status normal)
+ Free RAM:   248,536K (        0K cached pss +   105,852K cached kernel +   142,684K free)
+DMA-BUF:    48,672K (        0K mapped +    48,672K unmapped)
+DMA-BUF Heaps:         0K
+DMA-BUF Heaps pool:         0K
+      GPU:         0K
+ Used RAM:   798,770K (  636,234K used pss +   162,536K kernel)
+ Lost RAM:    69,229K
+     ZRAM:    73,308K physical used for   215,144K in swap (  606,008K total swap)
+   Tuning: 160 (large 224), oom   184,320K, restore limit    61,440K (low-ram)
+
+===== 4. PROCESSOS MAIS RELEVANTES =====
+USER           PID  PPID     VSZ    RSS WCHAN            ADDR S NAME                       
+root             1     0   47844   2320 0                   0 S init
+root             2     0       0      0 0                   0 S [kthreadd]
+root             3     2       0      0 0                   0 I [rcu_gp]
+root             4     2       0      0 0                   0 I [rcu_par_gp]
+root             5     2       0      0 0                   0 I [slub_flushwq]
+root             6     2       0      0 0                   0 I [netns]
+root            10     2       0      0 0                   0 I [mm_percpu_wq]
+root            11     2       0      0 0                   0 S [rcu_tasks_kthre]
+root            12     2       0      0 0                   0 S [rcu_tasks_rude_]
+root            13     2       0      0 0                   0 S [rcu_tasks_trace]
+root            14     2       0      0 0                   0 S [ksoftirqd/0]
+root            15     2       0      0 0                   0 I [rcu_preempt]
+root            16     2       0      0 0                   0 S [migration/0]
+root            17     2       0      0 0                   0 I [kworker/0:1-mld]
+root            18     2       0      0 0                   0 S [cpuhp/0]
+root            19     2       0      0 0                   0 S [cpuhp/1]
+root            20     2       0      0 0                   0 S [migration/1]
+root            21     2       0      0 0                   0 S [ksoftirqd/1]
+root            24     2       0      0 0                   0 S [cpuhp/2]
+root            25     2       0      0 0                   0 S [migration/2]
+root            26     2       0      0 0                   0 S [ksoftirqd/2]
+root            29     2       0      0 0                   0 S [cpuhp/3]
+root            30     2       0      0 0                   0 S [migration/3]
+root            31     2       0      0 0                   0 S [ksoftirqd/3]
+root            34     2       0      0 0                   0 S [kdevtmpfs]
+root            35     2       0      0 0                   0 I [inet_frag_wq]
+root            36     2       0      0 0                   0 S [kauditd]
+root            37     2       0      0 0                   0 I [kworker/3:1-events]
+root            38     2       0      0 0                   0 S [vmap_thread]
+root            39     2       0      0 0                   0 S [oom_reaper]
+root            40     2       0      0 0                   0 I [writeback]
+root            41     2       0      0 0                   0 S [kcompactd0]
+root            42     2       0      0 0                   0 I [cryptd]
+root            43     2       0      0 0                   0 I [kintegrityd]
+root            44     2       0      0 0                   0 I [kblockd]
+root            45     2       0      0 0                   0 I [blkcg_punt_bio]
+root            49     2       0      0 0                   0 I [devfreq_wq]
+root            50     2       0      0 0                   0 S [watchdogd]
+root            52     2       0      0 0                   0 S [kswapd0]
+root            54     2       0      0 0                   0 I [kthrotld]
+root            55     2       0      0 0                   0 I [kworker/3:2-events]
+root            57     2       0      0 0                   0 S [dmabuf-deferred]
+root            58     2       0      0 0                   0 I [dm_bufio_cache]
+root            59     2       0      0 0                   0 S [cma_task0]
+root            60     2       0      0 0                   0 S [cma_task1]
+root            61     2       0      0 0                   0 S [cma_task2]
+root            62     2       0      0 0                   0 S [cma_task3]
+root            64     2       0      0 0                   0 I [mld]
+root            65     2       0      0 0                   0 I [ipv6_addrconf]
+root            66     2       0      0 0                   0 I [kworker/2:1-events]
+root            68     2       0      0 0                   0 S [aml_hld/0]
+root            69     2       0      0 0                   0 S [aml_hld/1]
+root            70     2       0      0 0                   0 S [aml_hld/2]
+root            71     2       0      0 0                   0 S [aml_hld/3]
+root            74     2       0      0 0                   0 S [irq/72-ffe07000]
+root            76     2       0      0 0                   0 S [hwrng]
+root            77     2       0      0 0                   0 I [tee-log-wq]
+root            78     2       0      0 0                   0 I [tee_timer]
+root            79     2       0      0 0                   0 I [mmc_complete]
+root            80     2       0      0 0                   0 I [lcd_work_queue]
+root            81     2       0      0 0                   0 S [ion_system_heap]
+root            82     2       0      0 0                   0 S [codec_mm_cma]
+root            83     2       0      0 0                   0 S [ge2d_monitor]
+root            84     2       0      0 0                   0 I [cabc workqueue]
+root            85     2       0      0 0                   0 S [aml-di-test-0]
+root            86     2       0      0 0                   0 S [aml-dimem-1]
+root            87     2       0      0 0                   0 I [cec_work]
+root            88     2       0      0 0                   0 I [hdmirx]
+root            89     2       0      0 0                   0 I [hdmirx]
+root            90     2       0      0 0                   0 I [hdmirx]
+root            91     2       0      0 0                   0 I [hdmirx]
+root            92     2       0      0 0                   0 I [hdmirx]
+root            93     2       0      0 0                   0 I [hdmirx]
+root            94     2       0      0 0                   0 I [hdmirx]
+root            95     2       0      0 0                   0 I [hdmirx]
+root            96     2       0      0 0                   0 I [hdmirx]
+root            97     2       0      0 0                   0 I [hdmirx]
+root            98     2       0      0 0                   0 I [kworker/1:2-events]
+root            99     2       0      0 0                   0 S [aml_crypto]
+root           101     2       0      0 0                   0 I [stmmac_wq]
+root           104     2       0      0 0                   0 S [f2fs_ckpt-179:2]
+root           105     2       0      0 0                   0 S [f2fs_flush-179:]
+root           106     2       0      0 0                   0 S [f2fs_discard-17]
+root           108     2       0      0 0                   0 S [f2fs_gc-179:24]
+root           109     2       0      0 0                   0 I [kdmflush]
+root           110     2       0      0 0                   0 I [kdmflush]
+root           111     2       0      0 0                   0 I [kdmflush]
+root           112     2       0      0 0                   0 I [kdmflush]
+root           113     2       0      0 0                   0 I [kdmflush]
+root           114     2       0      0 0                   0 I [kdmflush]
+root           115     2       0      0 0                   0 I [kdmflush]
+root           116     2       0      0 0                   0 I [kdmflush]
+root           117     2       0      0 0                   0 I [ext4-rsv-conver]
+root           119     2       0      0 0                   0 I [ext4-rsv-conver]
+root           120     2       0      0 0                   0 I [ext4-rsv-conver]
+root           121     2       0      0 0                   0 I [ext4-rsv-conver]
+root           122     2       0      0 0                   0 I [ext4-rsv-conver]
+root           123     2       0      0 0                   0 I [ext4-rsv-conver]
+root           124     2       0      0 0                   0 I [ext4-rsv-conver]
+root           125     2       0      0 0                   0 I [ext4-rsv-conver]
+root           126     2       0      0 0                   0 S [jbd2/mmcblk0p18]
+root           127     2       0      0 0                   0 I [ext4-rsv-conver]
+root           132     2       0      0 0                   0 I [ext4-rsv-conver]
+root           134     1   12768   1548 0                   0 S init
+root           136     1   12636   1468 0                   0 S ueventd
+prng_seeder    145     1   10676   2724 0                   0 S prng_seeder
+root           155     2       0      0 0                   0 I [cfg80211]
+root           165     2       0      0 0                   0 S [card_process_th]
+root           168     2       0      0 0                   0 I [sensor_work]
+root           169     2       0      0 0                   0 I [read_wq]
+root           171     2       0      0 0                   0 I [motor_goforward]
+root           172     2       0      0 0                   0 I [motor_goback]
+root           178     2       0      0 0                   0 S [WIFIDATA]
+root           179     2       0      0 0                   0 S [LOOP]
+root           186     2       0      0 0                   0 I [skw_evt_wq.1]
+root           187     2       0      0 0                   0 I [skw_rx.1]
+logd           189     1   14708   3236 0                   0 S logd
+lmkd           190     1   12020   3216 0                   0 S lmkd
+system         191     1   11640   2836 0                   0 S servicemanager
+system         192     1   11788   2636 0                   0 S hwservicemanager
+root           194     2       0      0 0                   0 S [crtc0_commit]
+root           195     2       0      0 0                   0 S [crtc1_commit]
+root           196     2       0      0 0                   0 S [card0-crtc0]
+root           197     2       0      0 0                   0 S [card0-crtc1]
+root           198     2       0      0 0                   0 S [psimon]
+root           202     1    8780   2032 0                   0 S tee-supplicant
+root           203     1   20864   3124 0                   0 S vold
+root           207     2       0      0 0                   0 I [optee_bus_scan]
+root           212     2       0      0 0                   0 S [irq/48-vdec-0]
+root           213     2       0      0 0                   0 S [irq/49-vdec-1]
+root           214     2       0      0 0                   0 S [vdec-core]
+root           215     2       0      0 0                   0 I [vdec-work]
+root           216     2       0      0 0                   0 S [task-post-daemo]
+root           221     2       0      0 0                   0 S [jbd2/mmcblk0p15]
+root           222     2       0      0 0                   0 I [ext4-rsv-conver]
+root           226     2       0      0 0                   0 S [jbd2/mmcblk0p9-]
+root           227     2       0      0 0                   0 I [ext4-rsv-conver]
+system         231     1   19832   2864 0                   0 S android.system.suspend@1.0-service
+keystore       232     1   31408   3860 0                   0 S keystore2
+system         233     1   10196   2316 0                   0 S android.hardware.atrace@1.0-service
+root           234     1   12284   2288 0                   0 S android.hardware.boot@1.2-service.droidlogic
+nobody         235     1   13572   2584 0                   0 S android.hardware.security.keymint-service
+root           246     2       0      0 0                   0 S [f2fs_ckpt-179:3]
+root           247     2       0      0 0                   0 S [f2fs_flush-179:]
+root           248     2       0      0 0                   0 S [f2fs_discard-17]
+root           249     2       0      0 0                   0 S [f2fs_gc-179:31]
+tombstoned     252     1    7784   1972 0                   0 S tombstoned
+shell          270     1    7668   2028 n_tty_read          0 S sh
+root           276     1   36584   7040 0                   0 S netd
+root           277     1 1118972  30608 0                   0 S zygote
+root           278     2       0      0 0                   0 I [dec-worker]
+root           279     1   31452   2588 0                   0 S systemcontrol
+system         280     1    9916   2400 0                   0 S android.hidl.allocator@1.0-service
+audioserver    281     1   48228   2316 0                   0 S android.hardware.audio.service-droidlogic
+bluetooth      282     1   18572   2284 0                   0 S android.hardware.bluetooth@1.0-service-droidlogic
+cameraserver   283     1   41888   3832 0                   0 S android.hardware.camera.provider@2.5-service-droidlogic
+media          284     1   11856   2416 0                   0 S android.hardware.drm-service.clearkey
+media          285     1   14412   2608 0                   0 S android.hardware.drm-service.widevine
+system         286     1   17000   2872 0                   0 S android.hardware.graphics.allocator@4.0-service
+system         287     1   53224   4424 0                   0 S android.hardware.graphics.composer@2.4-service.droidlogic
+system         288     1   11508   2980 0                   0 S android.hardware.health-service.droidlogic
+nobody         289     1   10424   2516 0                   0 S android.hardware.ir-service.droidlogic
+mediacodec     290     1   46216   2656 0                   0 S android.hardware.media.c2@1.2-service
+root           292     1   16320   2656 0                   0 S android.hardware.power.aidl-service.droidlogic
+system         295     1   11732   2612 0                   0 S android.hardware.thermal@2.0-service.droidlogic
+system         297     1   14644   2860 0                   0 S android.hardware.tv.cec@1.0-service
+system         299     1   14200   2760 0                   0 S android.hardware.tv.input@1.0-service
+root           301     1   11892   2304 0                   0 S android.hardware.usb.gadget@1.2-service.droidlogic
+system         302     1   11300   2236 0                   0 S android.hardware.usb@1.0-service
+wifi           303     1   16852   2812 0                   0 S android.hardware.wifi@1.0-service.droidlogic
+system         304     1   10428   2508 0                   0 S lights
+root           309     1   19596   2428 0                   0 S subtitleserver
+credstore      312     1   14488   2788 0                   0 S credstore
+gpu_service    313     1   15184   2848 0                   0 S gpuservice
+system         315     1   57512   6300 0                   0 S surfaceflinger
+root           317     1   58172   3896 0                   0 S tvserver
+root           327     2       0      0 0                   0 S [video_composer.]
+drm            346     1   14796   2636 0                   0 S drmserver
+nobody         352     1   10480   1936 0                   0 S traced_probes
+nobody         357     1   10112   2064 0                   0 S traced
+cameraserver   364     1   50048   3844 0                   0 S cameraserver
+incidentd      370     1   13580   2708 0                   0 S incidentd
+root           376     1   18672   3252 0                   0 S installd
+mediaex        381     1   65100   4456 0                   0 S media.extractor
+media          384     1   19792   3048 0                   0 S media.metrics
+media          385     1   83880   4004 0                   0 S mediaserver
+root           388     1   15340   3468 0                   0 S storaged
+wifi           391     1   15080   3200 0                   0 S wificond
+mediacodec     392     1   54016   3684 0                   0 S media.swcodec
+statsd         393     1   20204   2904 0                   0 S statsd
+system         397     1   13448   2788 0                   0 S gatekeeperd
+root           399     1   19020   2664 0                   0 S update_engine
+system         484   277 1663824 113012 0                   0 S system_server
+root           508   276    7788   2372 0                   0 S iptables-restore
+root           509   276    7788   2380 0                   0 S ip6tables-restore
+audioserver    545     1   51156   3608 0                   0 S audioserver
+root           755     2       0      0 0                   0 I [codec_mm_sc]
+root           820     2       0      0 0                   0 S [irq/92-0.1:08]
+wifi           832     1   14824   4140 0                   0 S wpa_supplicant
+u0_a46         837   277 1170940  60420 0                   0 S com.android.systemui
+system         850   277 1082032  44188 0                   0 S com.droidlogic
+webview_zygote 927   277 1060692  22100 0                   0 S webview_zygote
+u0_a37         936   277 1089288  39604 0                   0 S com.droidlogic.tvinput
+network_stack  958   277 1087008  49588 0                   0 S com.android.networkstack.process
+u0_a59        1032   277 1074576  39556 0                   0 S android.ext.services
+u0_a41        1092   277 1392892 100720 0                   0 S com.google.android.gms
+root          1153     1    9564   2508 0                   0 S gsensorwork_3rd
+u0_a58        1201   277 1102400  46776 0                   0 S com.android.providers.media.module
+u0_a39        1247   277 1174960  62160 0                   0 S com.google.android.tvlauncher
+system        1256   277 1137132  65728 0                   0 S com.jixin.settings5
+u0_a38        1281   277 1153476  53284 0                   0 S com.google.android.tvrecommendations
+system        1319   277 1078948  42936 0                   0 S com.jixin.dispatcher
+root          1707     2       0      0 0                   0 S [irq/81-ff600000]
+u0_a32        1847   277 1097892  47508 0                   0 S org.liskovsoft.androidtv.rukeyboard
+bluetooth     1933   277 1124772  46500 0                   0 S com.android.bluetooth
+system        2203   277 1079264  38132 0                   0 S com.jixin.btspeaker
+root          5525     2       0      0 0                   0 I [kworker/2:0H-kblockd]
+root          6246     2       0      0 0                   0 I [kworker/u9:2-skw_txwq.1]
+root          6301     2       0      0 0                   0 I [kworker/1:0H-kblockd]
+root          6446     2       0      0 0                   0 I [kworker/2:0-cec_work]
+shell         6460     1   27700   4176 0                   0 S adbd
+root          6585     2       0      0 0                   0 I [kworker/0:0-cabc workqueue]
+root          6586     2       0      0 0                   0 I [kworker/1:0-events]
+root          7128     2       0      0 0                   0 I [kworker/u8:0-mali]
+root          8385     2       0      0 0                   0 I [kworker/0:0H-mmc_complete]
+root          8449     2       0      0 0                   0 I [kworker/u8:3-mali]
+root          8627     2       0      0 0                   0 I [kworker/u9:0-skw_txwq.1]
+root          8884     2       0      0 0                   0 I [kworker/2:1H-kblockd]
+system        9142   277 1086668  60896 0                   0 S com.jixin.ota
+system        9188   277 1091820  63828 0                   0 S com.jixin.ota:ota
+root          9534     2       0      0 0                   0 I [kworker/3:2H-kblockd]
+root          9643     2       0      0 0                   0 I [kworker/2:2H-kblockd]
+root          9777     2       0      0 0                   0 I [kworker/0:1H-kblockd]
+root          9780     2       0      0 0                   0 I [kworker/u8:1-sensor_work]
+root          9858     2       0      0 0                   0 I [kworker/3:1H-kblockd]
+root          9897     2       0      0 0                   0 I [kworker/1:2H-kblockd]
+system       10290   277 1079476  60556 0                   0 S com.jixin.appstore2
+system       10322   277 1087488  68424 0                   0 S com.jixin.appstore2:ota
+u0_a19       10609   277 1073048  59972 0                   0 S com.android.providers.tv
+root         10716     2       0      0 0                   0 I [kworker/0:2H-kblockd]
+root         10875     2       0      0 0                   0 I [kworker/3:0H]
+root         10884     2       0      0 0                   0 I [kworker/u8:2-mali]
+root         10907     2       0      0 0                   0 I [kworker/1:1H]
+shell        10972  6460    9600   3940 0                   0 R ps
+
+===== 5. SERVICOS JIXIN =====
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{85102ce u0 com.jixin.ota/.OtaService}
+    intent={cmp=com.jixin.ota/.OtaService}
+    packageName=com.jixin.ota
+    processName=com.jixin.ota
+    baseDir=/system/app/ota2/ota2.apk
+    dataDir=/data/user/0/com.jixin.ota
+    app=ProcessRecord{e6e2e81 9142:com.jixin.ota/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.ota
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.ota; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.ota/.OtaService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.BOOT_COMPLETED,reason:,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    createTime=-1h3m3s938ms startingBgTimeout=-1h2m48s935ms
+    lastActivity=-14m55s336ms restartTime=-14m55s584ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=14
+    restartCount=2 restartDelay=-1h4m21s641ms nextRestartTime=-14m55s714ms crashCount=0
+
+  * ServiceRecord{20b8644 u0 com.jixin.appstore2/.InstallerService}
+    intent={cmp=com.jixin.appstore2/.InstallerService}
+    packageName=com.jixin.appstore2
+    processName=com.jixin.appstore2
+    baseDir=/system/app/jappstore2/jappstore2.apk
+    dataDir=/data/user/0/com.jixin.appstore2
+    app=ProcessRecord{b56e708 10290:com.jixin.appstore2/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.appstore2
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.appstore2; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.appstore2/.InstallerService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.BOOT_COMPLETED,reason:,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null]
+    createTime=-1h3m45s474ms startingBgTimeout=-1h3m30s470ms
+    lastActivity=-5m2s828ms restartTime=-5m3s572ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=29
+    restartCount=2 restartDelay=-1h4m14s730ms nextRestartTime=-5m3s663ms crashCount=0
+
+  * ServiceRecord{6293dae u0 com.jixin.ota/com.baidu.stakelib.services.OtaPluginService}
+    intent={act=com.baidu.otaplugin.ota.service pkg=com.jixin.ota}
+    packageName=com.jixin.ota
+    processName=com.jixin.ota:ota
+    baseDir=/system/app/ota2/ota2.apk
+    dataDir=/data/user/0/com.jixin.ota
+    app=ProcessRecord{cd35457 9188:com.jixin.ota:ota/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.ota
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.ota; callingUid: 1000; uidState: PER ; intent: Intent { act=com.baidu.otaplugin.ota.service pkg=com.jixin.ota (has extras) }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    createTime=-14m55s89ms startingBgTimeout=--
+    lastActivity=-14m54s979ms restartTime=-14m54s979ms createdFromFg=false
+    Bindings:
+    * IntentBindRecord{5e39c06 CREATE}:
+      intent={act=com.baidu.otaplugin.ota.service pkg=com.jixin.ota}
+      binder=android.os.BinderProxy@e1772c7
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{1deb0f4 ProcessRecord{e6e2e81 9142:com.jixin.ota/1000}}
+        Per-process Connections:
+          ConnectionRecord{f22c9d6 u0 CR com.jixin.ota/com.baidu.stakelib.services.OtaPluginService:@41eb9f1}
+    All Connections:
+      ConnectionRecord{f22c9d6 u0 CR com.jixin.ota/com.baidu.stakelib.services.OtaPluginService:@41eb9f1}
+
+  * ServiceRecord{c817c15 u0 com.jixin.settings5/com.jixin.accessibility.JAccessibilityService}
+    intent={cmp=com.jixin.settings5/com.jixin.accessibility.JAccessibilityService}
+    packageName=com.jixin.settings5
+    processName=com.jixin.settings5
+    permission=android.permission.BIND_ACCESSIBILITY_SERVICE
+    baseDir=/system/app/jsettings5/jsettings5.apk
+    dataDir=/data/user/0/com.jixin.settings5
+    app=ProcessRecord{75e7f74 1256:com.jixin.settings5/1000}
+    mIsAllowedBgActivityStartsByBinding=true
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.settings5
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: android; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.settings5/com.jixin.accessibility.JAccessibilityService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.LOCKED_BOOT_COMPLETED,reason:,reasonCode:LOCKED_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
+    createTime=-1h3m49s981ms startingBgTimeout=--
+    lastActivity=-1h3m48s159ms restartTime=-1h3m49s670ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+    Bindings:
+    * IntentBindRecord{d698c74 CREATE}:
+      intent={cmp=com.jixin.settings5/com.jixin.accessibility.JAccessibilityService}
+      binder=android.os.BinderProxy@474559d
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{c0c7a12 ProcessRecord{87ae03e 484:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{6936b47 u0 CR FGSA CAPS com.jixin.settings5/com.jixin.accessibility.JAccessibilityService:@6a2686}
+    All Connections:
+      ConnectionRecord{6936b47 u0 CR FGSA CAPS com.jixin.settings5/com.jixin.accessibility.JAccessibilityService:@6a2686}
+
+  * ServiceRecord{fb9dce0 u0 com.jixin.ota/com.baidu.eventbus.lib.EventBusService}
+    intent={cmp=com.jixin.ota/com.baidu.eventbus.lib.EventBusService}
+    packageName=com.jixin.ota
+    processName=com.jixin.ota
+    baseDir=/system/app/ota2/ota2.apk
+    dataDir=/data/user/0/com.jixin.ota
+    app=ProcessRecord{e6e2e81 9142:com.jixin.ota/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.ota
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.ota; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.ota/com.baidu.eventbus.lib.EventBusService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    createTime=-14m54s727ms startingBgTimeout=--
+    lastActivity=-13m0s980ms restartTime=-14m54s726ms createdFromFg=false
+    Bindings:
+    * IntentBindRecord{a8e7463 CREATE}:
+      intent={cmp=com.jixin.ota/com.baidu.eventbus.lib.EventBusService}
+      binder=android.os.BinderProxy@dafe860
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{6f36119 ProcessRecord{cd35457 9188:com.jixin.ota:ota/1000}}
+        Per-process Connections:
+          ConnectionRecord{c6d6ae3 u0 CR com.jixin.ota/com.baidu.eventbus.lib.EventBusService:@ccc3312}
+    All Connections:
+      ConnectionRecord{c6d6ae3 u0 CR com.jixin.ota/com.baidu.eventbus.lib.EventBusService:@ccc3312}
+
+  * ServiceRecord{59ace45 u0 com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService}
+    intent={act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher}
+    packageName=com.jixin.dispatcher
+    processName=com.jixin.dispatcher
+    baseDir=/system/app/dispatcher/dispatcher.apk
+    dataDir=/data/user/0/com.jixin.dispatcher
+    app=ProcessRecord{899e63a 1319:com.jixin.dispatcher/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: android; callingUid: 1000; uidState: PER ; intent: Intent { act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.LOCKED_BOOT_COMPLETED,reason:,reasonCode:LOCKED_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
+    createTime=-1h3m48s878ms startingBgTimeout=--
+    lastActivity=-1h3m48s5ms restartTime=-1h3m48s876ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{b871d10 CREATE}:
+      intent={act=jixin.intent.action.SYSTEM_EVENT pkg=com.jixin.dispatcher}
+      binder=android.os.BinderProxy@dc27009
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{9e2a20e ProcessRecord{87ae03e 484:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{ffcf72 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@7949aaf}
+          ConnectionRecord{3c15ebc u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@7949aaf}
+    All Connections:
+      ConnectionRecord{3c15ebc u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@7949aaf}
+      ConnectionRecord{ffcf72 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@7949aaf}
+
+  * ServiceRecord{16630b1 u0 com.jixin.settings5/com.jixin.settings.focusortrapezoid.FocusOrTrapezoidService}
+    intent={cmp=com.jixin.settings5/com.jixin.settings.focusortrapezoid.FocusOrTrapezoidService}
+    packageName=com.jixin.settings5
+    processName=com.jixin.settings5
+    baseDir=/system/app/jsettings5/jsettings5.apk
+    dataDir=/data/user/0/com.jixin.settings5
+    app=ProcessRecord{75e7f74 1256:com.jixin.settings5/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.settings5
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: com.jixin.settings5; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.settings5/com.jixin.settings.focusortrapezoid.FocusOrTrapezoidService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.LOCKED_BOOT_COMPLETED,reason:,reasonCode:LOCKED_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=channelId shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x60 color=0x00000000 vis=PRIVATE)
+    createTime=-1h3m47s925ms startingBgTimeout=--
+    lastActivity=-1h3m47s918ms restartTime=-1h3m47s918ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{4ddcad4 u0 com.jixin.settings5/com.jixin.settings.BootService}
+    intent={act=jixin.intent.action.BOOT_SERVICE pkg=com.jixin.settings5}
+    packageName=com.jixin.settings5
+    processName=com.jixin.settings5
+    baseDir=/system/app/jsettings5/jsettings5.apk
+    dataDir=/data/user/0/com.jixin.settings5
+    app=ProcessRecord{75e7f74 1256:com.jixin.settings5/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.dispatcher
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.dispatcher; callingUid: 1000; uidState: PER ; intent: Intent { act=jixin.intent.action.BOOT_SERVICE pkg=com.jixin.settings5 }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.LOCKED_BOOT_COMPLETED,reason:,reasonCode:LOCKED_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    createTime=-1h3m48s16ms startingBgTimeout=--
+    lastActivity=-1h3m48s15ms restartTime=-1h3m48s15ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{91491ac u0 com.jixin.appstore2/com.baidu.stakelib.services.OtaPluginService}
+    intent={act=com.baidu.otaplugin.ota.service pkg=com.jixin.appstore2}
+    packageName=com.jixin.appstore2
+    processName=com.jixin.appstore2:ota
+    baseDir=/system/app/jappstore2/jappstore2.apk
+    dataDir=/data/user/0/com.jixin.appstore2
+    app=ProcessRecord{d4f0226 10322:com.jixin.appstore2:ota/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.appstore2
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.appstore2; callingUid: 1000; uidState: PER ; intent: Intent { act=com.baidu.otaplugin.ota.service pkg=com.jixin.appstore2 (has extras) }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null]
+    createTime=-5m3s276ms startingBgTimeout=--
+    lastActivity=-5m3s165ms restartTime=-5m3s165ms createdFromFg=false
+    Bindings:
+    * IntentBindRecord{7166378 CREATE}:
+      intent={act=com.baidu.otaplugin.ota.service pkg=com.jixin.appstore2}
+      binder=android.os.BinderProxy@da71a51
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{5d112b6 ProcessRecord{b56e708 10290:com.jixin.appstore2/1000}}
+        Per-process Connections:
+          ConnectionRecord{5126181 u0 CR com.jixin.appstore2/com.baidu.stakelib.services.OtaPluginService:@728968}
+    All Connections:
+      ConnectionRecord{5126181 u0 CR com.jixin.appstore2/com.baidu.stakelib.services.OtaPluginService:@728968}
+
+  * ServiceRecord{2dd6ae2 u0 com.jixin.btspeaker/.A2dpAutoConnectService}
+    intent={cmp=com.jixin.btspeaker/.A2dpAutoConnectService}
+    packageName=com.jixin.btspeaker
+    processName=com.jixin.btspeaker
+    baseDir=/system/app/btspeaker/btspeaker.apk
+    dataDir=/data/user/0/com.jixin.btspeaker
+    app=ProcessRecord{bf867b0 2203:com.jixin.btspeaker/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.btspeaker
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: com.jixin.btspeaker; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.btspeaker/.A2dpAutoConnectService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.BOOT_COMPLETED,reason:,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
+    isForeground=true foregroundId=1 foregroundNoti=Notification(channel=A2dpAutoConnectServiceChannel shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x62 color=0x00000000 category=service vis=PRIVATE)
+    createTime=-1h3m29s515ms startingBgTimeout=-1h3m14s509ms
+    lastActivity=-1h3m29s513ms restartTime=-1h3m29s513ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=1
+
+  * ServiceRecord{bd1d95 u0 com.jixin.appstore2/.OtaService}
+    intent={cmp=com.jixin.appstore2/.OtaService}
+    packageName=com.jixin.appstore2
+    processName=com.jixin.appstore2
+    baseDir=/system/app/jappstore2/jappstore2.apk
+    dataDir=/data/user/0/com.jixin.appstore2
+    app=ProcessRecord{b56e708 10290:com.jixin.appstore2/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.appstore2
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.appstore2; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.appstore2/.OtaService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<broadcast:1000:android.intent.action.BOOT_COMPLETED,reason:,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null]
+    createTime=-1h3m45s980ms startingBgTimeout=-1h3m30s852ms
+    lastActivity=-5m2s837ms restartTime=-5m3s570ms createdFromFg=false
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=29
+    restartCount=2 restartDelay=-1h4m14s731ms nextRestartTime=-5m3s664ms crashCount=0
+
+  * ServiceRecord{e04e54b u0 com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService}
+    intent={act=android.service.dreams.DreamService cmp=com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService}
+    packageName=com.jixin.settings5
+    processName=com.jixin.settings5
+    permission=android.permission.BIND_DREAM_SERVICE
+    baseDir=/system/app/jsettings5/jsettings5.apk
+    dataDir=/data/user/0/com.jixin.settings5
+    app=ProcessRecord{75e7f74 1256:com.jixin.settings5/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=android
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: android; callingUid: 1000; uidState: PER ; intent: Intent { act=android.service.dreams.DreamService flg=0x800000 cmp=com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService (has extras) }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
+    createTime=-41m14s709ms startingBgTimeout=--
+    lastActivity=-41m14s708ms restartTime=-41m14s708ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{a68ce46 CREATE}:
+      intent={act=android.service.dreams.DreamService flg=0x800000 cmp=com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService}
+      binder=android.os.BinderProxy@d9d5807
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{93acd34 ProcessRecord{87ae03e 484:system/1000}}
+        Per-process Connections:
+          ConnectionRecord{14f61a u0 CR FGS com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService:@7709cc5}
+    All Connections:
+      ConnectionRecord{14f61a u0 CR FGS com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService:@7709cc5}
+
+  * ServiceRecord{23c0929 u0 com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService}
+    intent={cmp=com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService}
+    packageName=com.jixin.appstore2
+    processName=com.jixin.appstore2
+    baseDir=/system/app/jappstore2/jappstore2.apk
+    dataDir=/data/user/0/com.jixin.appstore2
+    app=ProcessRecord{b56e708 10290:com.jixin.appstore2/1000}
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.appstore2
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.appstore2; callingUid: 1000; uidState: PER ; intent: Intent { cmp=com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null]
+    createTime=-5m2s985ms startingBgTimeout=--
+    lastActivity=-5m2s984ms restartTime=-5m2s984ms createdFromFg=false
+    Bindings:
+    * IntentBindRecord{c7c9bb7 CREATE}:
+      intent={cmp=com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService}
+      binder=android.os.BinderProxy@f0a3f24
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{720a8d ProcessRecord{d4f0226 10322:com.jixin.appstore2:ota/1000}}
+        Per-process Connections:
+          ConnectionRecord{730e6b0 u0 CR com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService:@bb639f3}
+    All Connections:
+      ConnectionRecord{730e6b0 u0 CR com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService:@bb639f3}
+
+  * ServiceRecord{3cf97e u0 com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService}
+    intent={act=com.baidu.action.installer.service pkg=com.jixin.ota}
+    packageName=com.jixin.ota
+    processName=com.jixin.ota:installer
+    baseDir=/system/app/ota2/ota2.apk
+    dataDir=/data/user/0/com.jixin.ota
+    app=null
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.ota
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.ota; callingUid: 1000; uidState: PER ; intent: Intent { act=com.baidu.action.installer.service pkg=com.jixin.ota }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    createTime=-13m2s397ms startingBgTimeout=--
+    lastActivity=-13m1s69ms restartTime=-13m1s69ms createdFromFg=false
+    restartCount=1 restartDelay=-34m23s918ms nextRestartTime=+16m59s64ms crashCount=2
+    Bindings:
+    * IntentBindRecord{8d2af5e CREATE}:
+      intent={act=com.baidu.action.installer.service pkg=com.jixin.ota}
+      binder=null
+      requested=false received=false hasBound=false doRebind=false
+      * Client AppBindRecord{3d77f3f ProcessRecord{cd35457 9188:com.jixin.ota:ota/1000}}
+        Per-process Connections:
+          ConnectionRecord{60d4994 u0 CR com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService:@63489e7}
+    All Connections:
+      ConnectionRecord{60d4994 u0 CR com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService:@63489e7}
+
+  Restarting services:
+  * Restarting ServiceRecord{3cf97e u0 com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService}
+    intent={act=com.baidu.action.installer.service pkg=com.jixin.ota}
+    packageName=com.jixin.ota
+    processName=com.jixin.ota:installer
+    baseDir=/system/app/ota2/ota2.apk
+    dataDir=/data/user/0/com.jixin.ota
+    app=null
+    allowWhileInUsePermissionInFgs=true
+    recentCallingPackage=com.jixin.ota
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.jixin.ota; callingUid: 1000; uidState: PER ; intent: Intent { act=com.baidu.action.installer.service pkg=com.jixin.ota }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null]
+    createTime=-13m2s397ms startingBgTimeout=--
+    lastActivity=-13m1s69ms restartTime=-13m1s69ms createdFromFg=false
+    restartCount=1 restartDelay=-34m23s918ms nextRestartTime=+16m59s64ms crashCount=2
+    Bindings:
+    * IntentBindRecord{8d2af5e CREATE}:
+      intent={act=com.baidu.action.installer.service pkg=com.jixin.ota}
+      binder=null
+      requested=false received=false hasBound=false doRebind=false
+      * Client AppBindRecord{3d77f3f ProcessRecord{cd35457 9188:com.jixin.ota:ota/1000}}
+        Per-process Connections:
+          ConnectionRecord{60d4994 u0 CR com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService:@63489e7}
+    All Connections:
+      ConnectionRecord{60d4994 u0 CR com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService:@63489e7}
+
+  Connection bindings to services:
+  * ConnectionRecord{6936b47 u0 CR FGSA CAPS com.jixin.settings5/com.jixin.accessibility.JAccessibilityService:@6a2686}
+    binding=AppBindRecord{c0c7a12 com.jixin.settings5/com.jixin.accessibility.JAccessibilityService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@6a2686 flags=0x2101001
+  * ConnectionRecord{5126181 u0 CR com.jixin.appstore2/com.baidu.stakelib.services.OtaPluginService:@728968}
+    binding=AppBindRecord{5d112b6 com.jixin.appstore2/com.baidu.stakelib.services.OtaPluginService:com.jixin.appstore2}
+    conn=android.os.BinderProxy@728968 flags=0x1
+  * ConnectionRecord{f22c9d6 u0 CR com.jixin.ota/com.baidu.stakelib.services.OtaPluginService:@41eb9f1}
+    binding=AppBindRecord{1deb0f4 com.jixin.ota/com.baidu.stakelib.services.OtaPluginService:com.jixin.ota}
+    conn=android.os.BinderProxy@41eb9f1 flags=0x1
+  * ConnectionRecord{60d4994 u0 CR com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService:@63489e7}
+    binding=AppBindRecord{3d77f3f com.jixin.ota/com.baidu.installerplugin.services.PkgManagerService:com.jixin.ota:ota}
+    conn=android.os.BinderProxy@63489e7 flags=0x1
+  * ConnectionRecord{14f61a u0 CR FGS com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService:@7709cc5}
+    binding=AppBindRecord{93acd34 com.jixin.settings5/com.jixin.screensaver.DeskClockDreamService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@7709cc5 flags=0x4000001
+  * ConnectionRecord{3c15ebc u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@7949aaf}
+    binding=AppBindRecord{9e2a20e com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@7949aaf flags=0x1
+  * ConnectionRecord{ffcf72 u0 CR com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:@7949aaf}
+    binding=AppBindRecord{9e2a20e com.jixin.dispatcher/com.jixin.frameworks.JXSystemEventService:system}
+    conn=android.app.LoadedApk$ServiceDispatcher$InnerConnection@7949aaf flags=0x1
+  * ConnectionRecord{730e6b0 u0 CR com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService:@bb639f3}
+    binding=AppBindRecord{720a8d com.jixin.appstore2/com.baidu.eventbus.lib.EventBusService:com.jixin.appstore2:ota}
+    conn=android.os.BinderProxy@bb639f3 flags=0x1
+  * ConnectionRecord{c6d6ae3 u0 CR com.jixin.ota/com.baidu.eventbus.lib.EventBusService:@ccc3312}
+    binding=AppBindRecord{6f36119 com.jixin.ota/com.baidu.eventbus.lib.EventBusService:com.jixin.ota:ota}
+    conn=android.os.BinderProxy@ccc3312 flags=0x1
+
+===== 6. ESTADO DOS PACOTES =====
+
+===== 7. PROPRIEDADES DE INICIALIZACAO =====
+com.google.android.tvlauncher
+com.google.android.tvlauncher
+com.jixin.launcher2
+com.jixin.settings5
+
+===== FIM DA FASE 3 =====
