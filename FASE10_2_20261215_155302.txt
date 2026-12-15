@@ -1,0 +1,464 @@
+HG.PROD - FASE 10.2
+Data: 15/12/2026 15:53:02,52
+Serial: adb-PSAP120255EN07fd-ru060x._adb-tls-connect._tcp
+SOMENTE LEITURA
+
+==========================================
+SU HELP
+==========================================
+usage: su [WHO [COMMAND...]]
+
+Switch to WHO (default 'root') and run the given COMMAND (default sh).
+
+WHO is a comma-separated list of user, group, and supplementary groups
+in that order.
+
+
+==========================================
+SU UID 0
+==========================================
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs)
+
+==========================================
+IDENTIDADE ATUAL
+==========================================
+uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs)
+
+==========================================
+PERMISSAO MMC
+==========================================
+brw------- 1 root root 179,   0 1969-12-31 21:00 /dev/block/mmcblk0
+
+==========================================
+PERMISSAO SUPER
+==========================================
+lrwxrwxrwx 1 root root 21 1969-12-31 21:00 /dev/block/by-name/super -> /dev/block/mmcblk0p29
+
+==========================================
+PERMISSAO BOOT A
+==========================================
+lrwxrwxrwx 1 root root 21 1969-12-31 21:00 /dev/block/by-name/boot_a -> /dev/block/mmcblk0p20
+
+==========================================
+PERMISSAO VENDOR BOOT A
+==========================================
+lrwxrwxrwx 1 root root 20 1969-12-31 21:00 /dev/block/by-name/vendor_boot_a -> /dev/block/mmcblk0p5
+
+==========================================
+STORAGE
+==========================================
+total 7
+drwx--x---  4 shell    everybody   80 1969-12-31 21:00 .
+drwxr-xr-x 27 root     root      4096 2008-12-31 22:00 ..
+drwxrwx---  4 media_rw media_rw  3452 2026-12-06 17:48 emulated
+drwxr-xr-x  2 root     root        60 2025-05-13 04:31 self
+
+==========================================
+VOLUMES
+==========================================
+private mounted null
+emulated;0 mounted null
+
+==========================================
+MOUNT SERVICE
+==========================================
+Disks:
+
+Volumes:
+  VolumeInfo{emulated;0}:
+    type=EMULATED diskId=null partGuid= mountFlags=PRIMARY|VISIBLE_FOR_WRITE mountUserId=0 state=MOUNTED 
+    fsType=null fsUuid=null fsLabel=null 
+    path=/storage/emulated internalPath=/data/media 
+
+Records:
+
+Primary storage UUID: null
+
+Internal storage (null) total size: 8000000000 (8388608000000000 MiB)
+
+Local unlocked users: [0]
+System unlocked users: [0]
+
+mObbMounts:
+
+mObbPathToStateMap:
+
+Media cloud providers: {}
+
+Last maintenance: 2026-12-14 21:19:46
+
+==========================================
+SYS BLOCK
+==========================================
+total 0
+drwxr-xr-x  2 root root 0 2026-12-15 14:40 .
+dr-xr-xr-x 13 root root 0 1969-12-31 21:00 ..
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-0 -> ../devices/virtual/block/dm-0
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-1 -> ../devices/virtual/block/dm-1
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-2 -> ../devices/virtual/block/dm-2
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-3 -> ../devices/virtual/block/dm-3
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-4 -> ../devices/virtual/block/dm-4
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-5 -> ../devices/virtual/block/dm-5
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-6 -> ../devices/virtual/block/dm-6
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 dm-7 -> ../devices/virtual/block/dm-7
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop0 -> ../devices/virtual/block/loop0
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop1 -> ../devices/virtual/block/loop1
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop10 -> ../devices/virtual/block/loop10
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop11 -> ../devices/virtual/block/loop11
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop12 -> ../devices/virtual/block/loop12
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop13 -> ../devices/virtual/block/loop13
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop14 -> ../devices/virtual/block/loop14
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop15 -> ../devices/virtual/block/loop15
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop2 -> ../devices/virtual/block/loop2
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop3 -> ../devices/virtual/block/loop3
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop4 -> ../devices/virtual/block/loop4
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop5 -> ../devices/virtual/block/loop5
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop6 -> ../devices/virtual/block/loop6
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop7 -> ../devices/virtual/block/loop7
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop8 -> ../devices/virtual/block/loop8
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 loop9 -> ../devices/virtual/block/loop9
+lrwxrwxrwx  1 root root 0 2026-12-15 15:51 mmcblk0 -> ../devices/platform/soc/ffe07000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 mmcblk0boot0 -> ../devices/platform/soc/ffe07000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot0
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 mmcblk0boot1 -> ../devices/platform/soc/ffe07000.mmc/mmc_host/mmc0/mmc0:0001/block/mmcblk0/mmcblk0boot1
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram0 -> ../devices/virtual/block/ram0
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram1 -> ../devices/virtual/block/ram1
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram10 -> ../devices/virtual/block/ram10
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram11 -> ../devices/virtual/block/ram11
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram12 -> ../devices/virtual/block/ram12
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram13 -> ../devices/virtual/block/ram13
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram14 -> ../devices/virtual/block/ram14
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram15 -> ../devices/virtual/block/ram15
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram2 -> ../devices/virtual/block/ram2
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram3 -> ../devices/virtual/block/ram3
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram4 -> ../devices/virtual/block/ram4
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram5 -> ../devices/virtual/block/ram5
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram6 -> ../devices/virtual/block/ram6
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram7 -> ../devices/virtual/block/ram7
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram8 -> ../devices/virtual/block/ram8
+lrwxrwxrwx  1 root root 0 2026-12-15 15:53 ram9 -> ../devices/virtual/block/ram9
+lrwxrwxrwx  1 root root 0 2026-12-15 14:40 zram0 -> ../devices/virtual/block/zram0
+
+==========================================
+USB STORAGE
+==========================================
+ls: /mnt/media_rw: Permission denied
+
+==========================================
+ESPACO DATA
+==========================================
+Filesystem            Size Used Avail Use% Mounted on
+/dev/block/mmcblk0p31 4.5G 1.1G  3.2G  28% /storage/emulated/0/Android/obb
+
+==========================================
+MMC SIZE
+==========================================
+15269888
+
+==========================================
+USB DEVICE
+==========================================
+USB MANAGER STATE (dumpsys usb):
+{
+  device_manager={
+    handler={
+      current_functions_applied=false
+      screen_locked=false
+      connected=false
+      configured=false
+      host_connected=false
+      source_power=false
+      sink_power=false
+      usb_charging=false
+      hide_usb_notification=true
+      audio_accessory_connected=false
+      kernel_state=DISCONNECTED
+    }
+    USB Event Log=UsbDeviceManager activity
+    USB Event=[
+      05-13 04:31:37.388 USB intent: Intent { act=android.hardware.usb.action.USB_STATE flg=0x31000000 (has extras) }
+      05-13 04:31:40.071 USB intent: Intent { act=android.hardware.usb.action.USB_STATE flg=0x31000000 (has extras) }
+    ]
+  }
+  host_manager={
+    devices={
+      name=/dev/bus/usb/001/003
+      vendor_id=13831
+      product_id=24928
+      class=0
+      subclass=0
+      protocol=0
+      manufacturer_name=SEEK-Wave Co.Ltd
+      product_name=SV6160.11
+      version=2.00
+      serial_number=6160
+      configurations={
+        id=1
+        name=UCOM Config
+        attributes=192
+        max_power=100
+        interfaces=[
+          {
+            id=0
+            alternate_settings=0
+            name=WIFITCMD
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=1
+                direction=128
+                address=129
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=1
+                direction=0
+                address=1
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=1
+            alternate_settings=0
+            name=WIFIDATA
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=2
+                direction=128
+                address=130
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=2
+                direction=0
+                address=2
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=2
+            alternate_settings=0
+            name=DATA
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=3
+                direction=128
+                address=131
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=3
+                direction=0
+                address=3
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=3
+            alternate_settings=0
+            name=BTCMD
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=4
+                direction=128
+                address=132
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=4
+                direction=0
+                address=4
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=4
+            alternate_settings=0
+            name=AUDIO
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=5
+                direction=128
+                address=133
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=5
+                direction=0
+                address=5
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=5
+            alternate_settings=0
+            name=ATC
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=6
+                direction=128
+                address=134
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=6
+                direction=0
+                address=6
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=6
+            alternate_settings=0
+            name=LOG
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=7
+                direction=128
+                address=135
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=7
+                direction=0
+                address=7
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+          {
+            id=7
+            alternate_settings=0
+            name=LOOP
+            class=2
+            subclass=2
+            protocol=0
+            endpoints=[
+              {
+                endpoint_number=8
+                direction=128
+                address=136
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+              {
+                endpoint_number=8
+                direction=0
+                address=8
+                type=2
+                attributes=2
+                max_packet_size=512
+                interval=0
+              }
+            ]
+          }
+        ]
+      }
+    }
+    num_connects=1
+    connections={
+      device_address=/dev/bus/usb/001/003
+      mode=0
+      timestamp=1747121493933
+      manufacturer=13831
+      product=24928
+      is_headset={
+        in=false
+        out=false
+      }
+    }
+  }
+  port_manager={
+    is_simulation_active=false
+    usb_hal_version=10
+  }
+  alsa_manager={
+    cards_parser=0
+  }
+  settings_manager={
+    user_settings={
+      user_id=0
+    }
+    profile_group_settings={
+      parent_user_id=0
+      USB Event Log=UsbProfileGroupSettingsManager activity
+    }
+  }
+  permissions_manager={
+    user_permissions={
+      user_id=0
+    }
+  }
+}
+
+FIM DA FASE 10.2
+NENHUMA PARTICAO FOI MODIFICADA.
