@@ -1,0 +1,1118 @@
+﻿**********************
+Início da transcrição do Windows PowerShell
+Hora de início: 20261215183555
+Nome de Usuário: HG-PROD\HG
+Executar como Usuário: HG-PROD\HG
+Nome da Configuração: 
+Computador: HG-PROD (Microsoft Windows NT 10.0.19045.0)
+Aplicativo Host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File FASE26_5_COMPARACAO_ESTRUTURAL_CORRIGIDA.ps1
+ID do Processo: 6668
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+HG.PROJETOR - FASE 26.5
+COMPARACAO ESTRUTURAL CORRIGIDA
+==============================================
+Tamanho original: 982204
+Tamanho extraido: 982204
+SHA256 original: FA823A46468D5422D35638C6C841EC19BC3F28A7E231B9791ED177AD09C5E836
+SHA256 extraido: 05EB05BED66351A1FEC2A3EA4E4B3E9DA55488DFC26EAF5E2E86C3940FEFD4F1
+
+Lendo estrutura original...
+Lendo estrutura extraida...
+
+CHUNKS IDENTIFICADOS
+Original: 257
+Extraido: 257
+
+COMPARACAO INDIVIDUAL
+
+CHUNK: PACKAGE_0001/CHILD_0025
+Tipo: 0x0201
+Offset: 550776 (0x86778)
+Tamanho: 3280
+Bytes diferentes: 15
+Sequencias: 15
+  0x86B65: DD -> FD
+  0x86B6E: FF -> FB
+  0x86B71: FF -> FE
+  0x86B9B: FB -> FF
+  0x86BBC: DF -> FF
+  0x86BEE: BF -> FF
+  0x86C50: FF -> FD
+  0x86CD9: FF -> DF
+  0x86CE1: FF -> FE
+  0x86D79: FD -> FF
+  0x86D9E: FF -> 7F
+  0x86DD4: FD -> FF
+  RUN 0x86B65-0x86B65 (1 bytes)
+  RUN 0x86B6E-0x86B6E (1 bytes)
+  RUN 0x86B71-0x86B71 (1 bytes)
+  RUN 0x86B9B-0x86B9B (1 bytes)
+  RUN 0x86BBC-0x86BBC (1 bytes)
+  RUN 0x86BEE-0x86BEE (1 bytes)
+  RUN 0x86C50-0x86C50 (1 bytes)
+  RUN 0x86CD9-0x86CD9 (1 bytes)
+  RUN 0x86CE1-0x86CE1 (1 bytes)
+  RUN 0x86D79-0x86D79 (1 bytes)
+  RUN 0x86D9E-0x86D9E (1 bytes)
+  RUN 0x86DD4-0x86DD4 (1 bytes)
+  RUN 0x86E1B-0x86E1B (1 bytes)
+  RUN 0x86E76-0x86E76 (1 bytes)
+  RUN 0x86EA1-0x86EA1 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0026
+Tipo: 0x0201
+Offset: 554056 (0x87448)
+Tamanho: 3200
+Bytes diferentes: 61
+Sequencias: 60
+  0x876E8: FF -> EF
+  0x876EC: FF -> EF
+  0x8773A: DF -> FF
+  0x87746: FF -> FE
+  0x87886: BF -> FF
+  0x878D2: 7F -> FF
+  0x8790E: DF -> D7
+  0x87939: FF -> FD
+  0x87957: FB -> FF
+  0x8795B: FF -> FE
+  0x87988: FF -> DF
+  0x879B0: 3F -> 7F
+  RUN 0x876E8-0x876E8 (1 bytes)
+  RUN 0x876EC-0x876EC (1 bytes)
+  RUN 0x8773A-0x8773A (1 bytes)
+  RUN 0x87746-0x87746 (1 bytes)
+  RUN 0x87886-0x87886 (1 bytes)
+  RUN 0x878D2-0x878D2 (1 bytes)
+  RUN 0x8790E-0x8790E (1 bytes)
+  RUN 0x87939-0x87939 (1 bytes)
+  RUN 0x87957-0x87957 (1 bytes)
+  RUN 0x8795B-0x8795B (1 bytes)
+  RUN 0x87988-0x87988 (1 bytes)
+  RUN 0x879B0-0x879B0 (1 bytes)
+  RUN 0x879BE-0x879BE (1 bytes)
+  RUN 0x879D5-0x879D5 (1 bytes)
+  RUN 0x879E9-0x879E9 (1 bytes)
+  RUN 0x879F6-0x879F6 (1 bytes)
+  RUN 0x87A18-0x87A18 (1 bytes)
+  RUN 0x87A77-0x87A77 (1 bytes)
+  RUN 0x87ABD-0x87ABD (1 bytes)
+  RUN 0x87B35-0x87B35 (1 bytes)
+  RUN 0x87B41-0x87B41 (1 bytes)
+  RUN 0x87B75-0x87B75 (1 bytes)
+  RUN 0x87C07-0x87C07 (1 bytes)
+  RUN 0x87C15-0x87C15 (1 bytes)
+  RUN 0x87C2C-0x87C2C (1 bytes)
+  RUN 0x87C7D-0x87C7D (1 bytes)
+  RUN 0x87CA5-0x87CA5 (1 bytes)
+  RUN 0x87CA8-0x87CA8 (1 bytes)
+  RUN 0x87CF1-0x87CF1 (1 bytes)
+  RUN 0x87CF7-0x87CF7 (1 bytes)
+  RUN 0x87D13-0x87D13 (1 bytes)
+  RUN 0x87D37-0x87D37 (1 bytes)
+  RUN 0x87D52-0x87D52 (1 bytes)
+  RUN 0x87D57-0x87D57 (1 bytes)
+  RUN 0x87D68-0x87D68 (1 bytes)
+  RUN 0x87D6C-0x87D6C (1 bytes)
+  RUN 0x87D76-0x87D76 (1 bytes)
+  RUN 0x87D78-0x87D78 (1 bytes)
+  RUN 0x87DD3-0x87DD3 (1 bytes)
+  RUN 0x87DFB-0x87DFB (1 bytes)
+  RUN 0x87E64-0x87E64 (1 bytes)
+  RUN 0x87E6B-0x87E6B (1 bytes)
+  RUN 0x87E71-0x87E71 (1 bytes)
+  RUN 0x87E98-0x87E98 (1 bytes)
+  RUN 0x87EA7-0x87EA7 (1 bytes)
+  RUN 0x87EC2-0x87EC2 (1 bytes)
+  RUN 0x87EE6-0x87EE6 (1 bytes)
+  RUN 0x87F02-0x87F02 (1 bytes)
+  RUN 0x87F18-0x87F18 (1 bytes)
+  RUN 0x87F22-0x87F22 (1 bytes)
+  RUN 0x87F26-0x87F26 (1 bytes)
+  RUN 0x87F55-0x87F55 (1 bytes)
+  RUN 0x87F81-0x87F81 (1 bytes)
+  RUN 0x87FA2-0x87FA2 (1 bytes)
+  RUN 0x87FBE-0x87FBE (1 bytes)
+  RUN 0x87FDC-0x87FDC (1 bytes)
+  RUN 0x87FEA-0x87FEA (1 bytes)
+  RUN 0x87FF3-0x87FF3 (1 bytes)
+  RUN 0x88036-0x88036 (1 bytes)
+  RUN 0x88098-0x88099 (2 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0027
+Tipo: 0x0201
+Offset: 557256 (0x880C8)
+Tamanho: 3200
+Bytes diferentes: 92
+Sequencias: 88
+  0x88121: FE -> FF
+  0x88147: FF -> F7
+  0x88149: FF -> FD
+  0x8815E: FF -> F7
+  0x8817D: FF -> F7
+  0x88194: 7F -> FF
+  0x88197: DF -> FF
+  0x88290: 9F -> BF
+  0x88333: FF -> 7F
+  0x88381: EF -> FF
+  0x883B8: FB -> EB
+  0x88402: FF -> FB
+  RUN 0x88121-0x88121 (1 bytes)
+  RUN 0x88147-0x88147 (1 bytes)
+  RUN 0x88149-0x88149 (1 bytes)
+  RUN 0x8815E-0x8815E (1 bytes)
+  RUN 0x8817D-0x8817D (1 bytes)
+  RUN 0x88194-0x88194 (1 bytes)
+  RUN 0x88197-0x88197 (1 bytes)
+  RUN 0x88290-0x88290 (1 bytes)
+  RUN 0x88333-0x88333 (1 bytes)
+  RUN 0x88381-0x88381 (1 bytes)
+  RUN 0x883B8-0x883B8 (1 bytes)
+  RUN 0x88402-0x88402 (1 bytes)
+  RUN 0x88469-0x88469 (1 bytes)
+  RUN 0x8850E-0x8850E (1 bytes)
+  RUN 0x88529-0x88529 (1 bytes)
+  RUN 0x88578-0x88578 (1 bytes)
+  RUN 0x885A7-0x885A7 (1 bytes)
+  RUN 0x885E1-0x885E1 (1 bytes)
+  RUN 0x88640-0x88640 (1 bytes)
+  RUN 0x8866D-0x8866D (1 bytes)
+  RUN 0x886F0-0x886F0 (1 bytes)
+  RUN 0x886F3-0x886F3 (1 bytes)
+  RUN 0x88700-0x88700 (1 bytes)
+  RUN 0x88709-0x88709 (1 bytes)
+  RUN 0x88723-0x88723 (1 bytes)
+  RUN 0x8873E-0x8873F (2 bytes)
+  RUN 0x88741-0x88741 (1 bytes)
+  RUN 0x8874D-0x8874D (1 bytes)
+  RUN 0x8875F-0x8875F (1 bytes)
+  RUN 0x88762-0x88762 (1 bytes)
+  RUN 0x88765-0x88765 (1 bytes)
+  RUN 0x8876A-0x8876A (1 bytes)
+  RUN 0x8876E-0x8876E (1 bytes)
+  RUN 0x88776-0x88776 (1 bytes)
+  RUN 0x88786-0x88786 (1 bytes)
+  RUN 0x88795-0x88795 (1 bytes)
+  RUN 0x887BF-0x887BF (1 bytes)
+  RUN 0x887D7-0x887D7 (1 bytes)
+  RUN 0x887EF-0x887EF (1 bytes)
+  RUN 0x887F3-0x887F3 (1 bytes)
+  RUN 0x887F5-0x887F5 (1 bytes)
+  RUN 0x88805-0x88805 (1 bytes)
+  RUN 0x8880D-0x8880E (2 bytes)
+  RUN 0x88810-0x88810 (1 bytes)
+  RUN 0x88817-0x88817 (1 bytes)
+  RUN 0x88834-0x88835 (2 bytes)
+  RUN 0x8885C-0x8885C (1 bytes)
+  RUN 0x88890-0x88890 (1 bytes)
+  RUN 0x88894-0x88894 (1 bytes)
+  RUN 0x888D7-0x888D7 (1 bytes)
+  RUN 0x888E6-0x888E6 (1 bytes)
+  RUN 0x8890A-0x8890A (1 bytes)
+  RUN 0x88918-0x88918 (1 bytes)
+  RUN 0x88939-0x88939 (1 bytes)
+  RUN 0x88950-0x88950 (1 bytes)
+  RUN 0x88961-0x88961 (1 bytes)
+  RUN 0x8897F-0x8897F (1 bytes)
+  RUN 0x8898A-0x8898A (1 bytes)
+  RUN 0x88992-0x88992 (1 bytes)
+  RUN 0x8899E-0x8899E (1 bytes)
+  RUN 0x889AF-0x889AF (1 bytes)
+  RUN 0x889BA-0x889BA (1 bytes)
+  RUN 0x889C5-0x889C5 (1 bytes)
+  RUN 0x889DA-0x889DA (1 bytes)
+  RUN 0x889DD-0x889DD (1 bytes)
+  RUN 0x889E4-0x889E4 (1 bytes)
+  RUN 0x889FF-0x889FF (1 bytes)
+  RUN 0x88A04-0x88A04 (1 bytes)
+  RUN 0x88A0C-0x88A0C (1 bytes)
+  RUN 0x88A23-0x88A23 (1 bytes)
+  RUN 0x88A26-0x88A26 (1 bytes)
+  RUN 0x88A31-0x88A32 (2 bytes)
+  RUN 0x88A3E-0x88A3E (1 bytes)
+  RUN 0x88A43-0x88A43 (1 bytes)
+  RUN 0x88A53-0x88A53 (1 bytes)
+  RUN 0x88A57-0x88A57 (1 bytes)
+  RUN 0x88A59-0x88A59 (1 bytes)
+  RUN 0x88A60-0x88A60 (1 bytes)
+  RUN 0x88A67-0x88A67 (1 bytes)
+  RUN 0x88A6C-0x88A6C (1 bytes)
+  RUN 0x88A81-0x88A81 (1 bytes)
+  RUN 0x88A8F-0x88A8F (1 bytes)
+  RUN 0x88A92-0x88A92 (1 bytes)
+  RUN 0x88AA1-0x88AA1 (1 bytes)
+  RUN 0x88AA3-0x88AA3 (1 bytes)
+  RUN 0x88AB3-0x88AB3 (1 bytes)
+  RUN 0x88ACD-0x88ACD (1 bytes)
+  RUN 0x88AD3-0x88AD3 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0028
+Tipo: 0x0201
+Offset: 560456 (0x88D48)
+Tamanho: 3488
+Bytes diferentes: 23
+Sequencias: 23
+  0x88ED6: 00 -> 10
+  0x88EFD: FB -> FF
+  0x88F69: FF -> FD
+  0x88FD1: FF -> DF
+  0x89011: FF -> F7
+  0x8901C: FF -> FE
+  0x8903D: FF -> DF
+  0x8906E: FF -> FD
+  0x8907B: FF -> FE
+  0x89116: 7F -> FF
+  0x8913C: FF -> FE
+  0x89172: FF -> FB
+  RUN 0x88ED6-0x88ED6 (1 bytes)
+  RUN 0x88EFD-0x88EFD (1 bytes)
+  RUN 0x88F69-0x88F69 (1 bytes)
+  RUN 0x88FD1-0x88FD1 (1 bytes)
+  RUN 0x89011-0x89011 (1 bytes)
+  RUN 0x8901C-0x8901C (1 bytes)
+  RUN 0x8903D-0x8903D (1 bytes)
+  RUN 0x8906E-0x8906E (1 bytes)
+  RUN 0x8907B-0x8907B (1 bytes)
+  RUN 0x89116-0x89116 (1 bytes)
+  RUN 0x8913C-0x8913C (1 bytes)
+  RUN 0x89172-0x89172 (1 bytes)
+  RUN 0x8919B-0x8919B (1 bytes)
+  RUN 0x891AB-0x891AB (1 bytes)
+  RUN 0x891C1-0x891C1 (1 bytes)
+  RUN 0x891C8-0x891C8 (1 bytes)
+  RUN 0x8920A-0x8920A (1 bytes)
+  RUN 0x89227-0x89227 (1 bytes)
+  RUN 0x89242-0x89242 (1 bytes)
+  RUN 0x892A1-0x892A1 (1 bytes)
+  RUN 0x892A7-0x892A7 (1 bytes)
+  RUN 0x892AC-0x892AC (1 bytes)
+  RUN 0x89AE2-0x89AE2 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0029
+Tipo: 0x0201
+Offset: 563944 (0x89AE8)
+Tamanho: 3216
+Bytes diferentes: 39
+Sequencias: 36
+  0x89B7F: FF -> FB
+  0x89BC0: FF -> F7
+  0x89BEB: FF -> EF
+  0x89BFF: FF -> BF
+  0x89C37: FF -> DF
+  0x89C41: FF -> EF
+  0x89CA5: FF -> FB
+  0x89CA6: FF -> EF
+  0x89CDA: EF -> FF
+  0x89CF9: BF -> FF
+  0x89D01: FF -> F7
+  0x89D68: F7 -> FF
+  RUN 0x89B7F-0x89B7F (1 bytes)
+  RUN 0x89BC0-0x89BC0 (1 bytes)
+  RUN 0x89BEB-0x89BEB (1 bytes)
+  RUN 0x89BFF-0x89BFF (1 bytes)
+  RUN 0x89C37-0x89C37 (1 bytes)
+  RUN 0x89C41-0x89C41 (1 bytes)
+  RUN 0x89CA5-0x89CA6 (2 bytes)
+  RUN 0x89CDA-0x89CDA (1 bytes)
+  RUN 0x89CF9-0x89CF9 (1 bytes)
+  RUN 0x89D01-0x89D01 (1 bytes)
+  RUN 0x89D68-0x89D68 (1 bytes)
+  RUN 0x89D77-0x89D77 (1 bytes)
+  RUN 0x89D80-0x89D80 (1 bytes)
+  RUN 0x89E00-0x89E01 (2 bytes)
+  RUN 0x89E79-0x89E79 (1 bytes)
+  RUN 0x89E97-0x89E97 (1 bytes)
+  RUN 0x89F9F-0x89F9F (1 bytes)
+  RUN 0x89FB6-0x89FB6 (1 bytes)
+  RUN 0x89FD3-0x89FD3 (1 bytes)
+  RUN 0x8A00F-0x8A00F (1 bytes)
+  RUN 0x8A0AE-0x8A0AE (1 bytes)
+  RUN 0x8A0CF-0x8A0CF (1 bytes)
+  RUN 0x8A0EE-0x8A0EE (1 bytes)
+  RUN 0x8A0FD-0x8A0FD (1 bytes)
+  RUN 0x8A10E-0x8A10E (1 bytes)
+  RUN 0x8A12A-0x8A12A (1 bytes)
+  RUN 0x8A150-0x8A150 (1 bytes)
+  RUN 0x8A1A2-0x8A1A2 (1 bytes)
+  RUN 0x8A1A5-0x8A1A5 (1 bytes)
+  RUN 0x8A21B-0x8A21B (1 bytes)
+  RUN 0x8A25C-0x8A25C (1 bytes)
+  RUN 0x8A261-0x8A261 (1 bytes)
+  RUN 0x8A286-0x8A286 (1 bytes)
+  RUN 0x8A29D-0x8A29D (1 bytes)
+  RUN 0x8A2AA-0x8A2AB (2 bytes)
+  RUN 0x8A2B1-0x8A2B1 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0248
+Tipo: 0x0201
+Offset: 949716 (0xE7DD4)
+Tamanho: 4560
+Bytes diferentes: 91
+Sequencias: 89
+  0xE86D5: FB -> FF
+  0xE86E4: FE -> FF
+  0xE86FC: EF -> FF
+  0xE8765: FF -> FB
+  0xE87CF: FD -> FF
+  0xE881A: FB -> FF
+  0xE8834: F7 -> FF
+  0xE8859: FF -> FD
+  0xE8889: FF -> F7
+  0xE88A6: 7F -> FF
+  0xE88AF: FE -> FF
+  0xE88D9: BF -> FF
+  RUN 0xE86D5-0xE86D5 (1 bytes)
+  RUN 0xE86E4-0xE86E4 (1 bytes)
+  RUN 0xE86FC-0xE86FC (1 bytes)
+  RUN 0xE8765-0xE8765 (1 bytes)
+  RUN 0xE87CF-0xE87CF (1 bytes)
+  RUN 0xE881A-0xE881A (1 bytes)
+  RUN 0xE8834-0xE8834 (1 bytes)
+  RUN 0xE8859-0xE8859 (1 bytes)
+  RUN 0xE8889-0xE8889 (1 bytes)
+  RUN 0xE88A6-0xE88A6 (1 bytes)
+  RUN 0xE88AF-0xE88AF (1 bytes)
+  RUN 0xE88D9-0xE88D9 (1 bytes)
+  RUN 0xE88F3-0xE88F3 (1 bytes)
+  RUN 0xE8922-0xE8922 (1 bytes)
+  RUN 0xE893A-0xE893A (1 bytes)
+  RUN 0xE896C-0xE896C (1 bytes)
+  RUN 0xE89DB-0xE89DB (1 bytes)
+  RUN 0xE8A34-0xE8A34 (1 bytes)
+  RUN 0xE8A8A-0xE8A8A (1 bytes)
+  RUN 0xE8AA2-0xE8AA2 (1 bytes)
+  RUN 0xE8AA8-0xE8AA8 (1 bytes)
+  RUN 0xE8AC3-0xE8AC3 (1 bytes)
+  RUN 0xE8ADA-0xE8ADA (1 bytes)
+  RUN 0xE8AEA-0xE8AEA (1 bytes)
+  RUN 0xE8B1A-0xE8B1A (1 bytes)
+  RUN 0xE8B39-0xE8B39 (1 bytes)
+  RUN 0xE8B4D-0xE8B4D (1 bytes)
+  RUN 0xE8B52-0xE8B52 (1 bytes)
+  RUN 0xE8B68-0xE8B68 (1 bytes)
+  RUN 0xE8B6F-0xE8B6F (1 bytes)
+  RUN 0xE8B96-0xE8B96 (1 bytes)
+  RUN 0xE8BB3-0xE8BB3 (1 bytes)
+  RUN 0xE8BC3-0xE8BC3 (1 bytes)
+  RUN 0xE8BCE-0xE8BCE (1 bytes)
+  RUN 0xE8BDE-0xE8BDE (1 bytes)
+  RUN 0xE8BEA-0xE8BEA (1 bytes)
+  RUN 0xE8BF4-0xE8BF4 (1 bytes)
+  RUN 0xE8BFE-0xE8BFE (1 bytes)
+  RUN 0xE8C0E-0xE8C0E (1 bytes)
+  RUN 0xE8C35-0xE8C35 (1 bytes)
+  RUN 0xE8C3B-0xE8C3B (1 bytes)
+  RUN 0xE8C4B-0xE8C4B (1 bytes)
+  RUN 0xE8C70-0xE8C70 (1 bytes)
+  RUN 0xE8C79-0xE8C79 (1 bytes)
+  RUN 0xE8C81-0xE8C81 (1 bytes)
+  RUN 0xE8C86-0xE8C86 (1 bytes)
+  RUN 0xE8C8E-0xE8C8E (1 bytes)
+  RUN 0xE8C93-0xE8C93 (1 bytes)
+  RUN 0xE8C97-0xE8C97 (1 bytes)
+  RUN 0xE8CA8-0xE8CA8 (1 bytes)
+  RUN 0xE8CB2-0xE8CB2 (1 bytes)
+  RUN 0xE8CB6-0xE8CB6 (1 bytes)
+  RUN 0xE8CD0-0xE8CD0 (1 bytes)
+  RUN 0xE8CD7-0xE8CD7 (1 bytes)
+  RUN 0xE8CDD-0xE8CDD (1 bytes)
+  RUN 0xE8D01-0xE8D01 (1 bytes)
+  RUN 0xE8D03-0xE8D03 (1 bytes)
+  RUN 0xE8D06-0xE8D06 (1 bytes)
+  RUN 0xE8D0B-0xE8D0B (1 bytes)
+  RUN 0xE8D1C-0xE8D1C (1 bytes)
+  RUN 0xE8D2F-0xE8D30 (2 bytes)
+  RUN 0xE8D3F-0xE8D3F (1 bytes)
+  RUN 0xE8D4B-0xE8D4B (1 bytes)
+  RUN 0xE8D50-0xE8D50 (1 bytes)
+  RUN 0xE8D91-0xE8D91 (1 bytes)
+  RUN 0xE8D98-0xE8D98 (1 bytes)
+  RUN 0xE8DA5-0xE8DA5 (1 bytes)
+  RUN 0xE8DA9-0xE8DA9 (1 bytes)
+  RUN 0xE8DAC-0xE8DAC (1 bytes)
+  RUN 0xE8DB5-0xE8DB5 (1 bytes)
+  RUN 0xE8DDE-0xE8DDE (1 bytes)
+  RUN 0xE8DE6-0xE8DE6 (1 bytes)
+  RUN 0xE8E01-0xE8E01 (1 bytes)
+  RUN 0xE8E06-0xE8E06 (1 bytes)
+  RUN 0xE8E2D-0xE8E2D (1 bytes)
+  RUN 0xE8E37-0xE8E37 (1 bytes)
+  RUN 0xE8E45-0xE8E45 (1 bytes)
+  RUN 0xE8E63-0xE8E63 (1 bytes)
+  RUN 0xE8E76-0xE8E77 (2 bytes)
+  RUN 0xE8E83-0xE8E83 (1 bytes)
+  RUN 0xE8E85-0xE8E85 (1 bytes)
+  RUN 0xE8E89-0xE8E89 (1 bytes)
+  RUN 0xE8E8C-0xE8E8C (1 bytes)
+  RUN 0xE8E99-0xE8E99 (1 bytes)
+  RUN 0xE8E9B-0xE8E9B (1 bytes)
+  RUN 0xE8EA3-0xE8EA3 (1 bytes)
+  RUN 0xE8EA6-0xE8EA6 (1 bytes)
+  RUN 0xE8EC9-0xE8EC9 (1 bytes)
+  RUN 0xE8F2A-0xE8F2A (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0249
+Tipo: 0x0201
+Offset: 954276 (0xE8FA4)
+Tamanho: 4704
+Bytes diferentes: 78
+Sequencias: 75
+  0xE901A: FE -> BE
+  0xE904F: BF -> FF
+  0xE9061: FB -> FF
+  0xE90E9: FF -> 7F
+  0xE9120: F7 -> FF
+  0xE9182: FE -> FF
+  0xE91BB: DF -> FF
+  0xE92D8: FB -> FF
+  0xE92DB: FB -> FF
+  0xE92E2: BF -> FF
+  0xE92EE: DF -> FF
+  0xE92F2: DF -> FF
+  RUN 0xE901A-0xE901A (1 bytes)
+  RUN 0xE904F-0xE904F (1 bytes)
+  RUN 0xE9061-0xE9061 (1 bytes)
+  RUN 0xE90E9-0xE90E9 (1 bytes)
+  RUN 0xE9120-0xE9120 (1 bytes)
+  RUN 0xE9182-0xE9182 (1 bytes)
+  RUN 0xE91BB-0xE91BB (1 bytes)
+  RUN 0xE92D8-0xE92D8 (1 bytes)
+  RUN 0xE92DB-0xE92DB (1 bytes)
+  RUN 0xE92E2-0xE92E2 (1 bytes)
+  RUN 0xE92EE-0xE92EE (1 bytes)
+  RUN 0xE92F2-0xE92F2 (1 bytes)
+  RUN 0xE92FA-0xE92FA (1 bytes)
+  RUN 0xE92FE-0xE92FE (1 bytes)
+  RUN 0xE9309-0xE9309 (1 bytes)
+  RUN 0xE930D-0xE930D (1 bytes)
+  RUN 0xE9325-0xE9325 (1 bytes)
+  RUN 0xE9332-0xE9332 (1 bytes)
+  RUN 0xE933B-0xE933B (1 bytes)
+  RUN 0xE934F-0xE934F (1 bytes)
+  RUN 0xE935B-0xE935B (1 bytes)
+  RUN 0xE9361-0xE9361 (1 bytes)
+  RUN 0xE9374-0xE9374 (1 bytes)
+  RUN 0xE9377-0xE9377 (1 bytes)
+  RUN 0xE9381-0xE9382 (2 bytes)
+  RUN 0xE9386-0xE9386 (1 bytes)
+  RUN 0xE93C7-0xE93C7 (1 bytes)
+  RUN 0xE93CC-0xE93CC (1 bytes)
+  RUN 0xE93D4-0xE93D4 (1 bytes)
+  RUN 0xE93E7-0xE93E7 (1 bytes)
+  RUN 0xE9401-0xE9401 (1 bytes)
+  RUN 0xE9410-0xE9410 (1 bytes)
+  RUN 0xE9417-0xE9417 (1 bytes)
+  RUN 0xE941D-0xE941D (1 bytes)
+  RUN 0xE9435-0xE9435 (1 bytes)
+  RUN 0xE943D-0xE943D (1 bytes)
+  RUN 0xE9445-0xE9445 (1 bytes)
+  RUN 0xE945F-0xE945F (1 bytes)
+  RUN 0xE9467-0xE9467 (1 bytes)
+  RUN 0xE9479-0xE9479 (1 bytes)
+  RUN 0xE9487-0xE9487 (1 bytes)
+  RUN 0xE948F-0xE948F (1 bytes)
+  RUN 0xE9491-0xE9491 (1 bytes)
+  RUN 0xE94BC-0xE94BC (1 bytes)
+  RUN 0xE94D7-0xE94D8 (2 bytes)
+  RUN 0xE94FA-0xE94FA (1 bytes)
+  RUN 0xE950C-0xE950C (1 bytes)
+  RUN 0xE9536-0xE9536 (1 bytes)
+  RUN 0xE9539-0xE9539 (1 bytes)
+  RUN 0xE9545-0xE9545 (1 bytes)
+  RUN 0xE954C-0xE954C (1 bytes)
+  RUN 0xE9557-0xE9557 (1 bytes)
+  RUN 0xE9563-0xE9563 (1 bytes)
+  RUN 0xE956A-0xE956A (1 bytes)
+  RUN 0xE957D-0xE957D (1 bytes)
+  RUN 0xE958B-0xE958B (1 bytes)
+  RUN 0xE9591-0xE9591 (1 bytes)
+  RUN 0xE959F-0xE959F (1 bytes)
+  RUN 0xE95B9-0xE95B9 (1 bytes)
+  RUN 0xE95D5-0xE95D5 (1 bytes)
+  RUN 0xE95EC-0xE95EC (1 bytes)
+  RUN 0xE95F7-0xE95F7 (1 bytes)
+  RUN 0xE9624-0xE9624 (1 bytes)
+  RUN 0xE9635-0xE9635 (1 bytes)
+  RUN 0xE964B-0xE964B (1 bytes)
+  RUN 0xE9650-0xE9650 (1 bytes)
+  RUN 0xE9652-0xE9652 (1 bytes)
+  RUN 0xE9666-0xE9666 (1 bytes)
+  RUN 0xE966F-0xE966F (1 bytes)
+  RUN 0xE9687-0xE9687 (1 bytes)
+  RUN 0xE968F-0xE968F (1 bytes)
+  RUN 0xE9697-0xE9697 (1 bytes)
+  RUN 0xE96B0-0xE96B1 (2 bytes)
+  RUN 0xE96BE-0xE96BE (1 bytes)
+  RUN 0xE96C1-0xE96C1 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0250
+Tipo: 0x0201
+Offset: 958980 (0xEA204)
+Tamanho: 6596
+Bytes diferentes: 12
+Sequencias: 12
+  0xEAB0D: FF -> EF
+  0xEAB48: FF -> EF
+  0xEABDB: F7 -> FF
+  0xEAC14: DF -> FF
+  0xEAC47: FF -> FD
+  0xEAC4F: FF -> FE
+  0xEAD03: FF -> DF
+  0xEADEB: EF -> FF
+  0xEAE52: FF -> FB
+  0xEAE89: FF -> F7
+  0xEAE98: FF -> F7
+  0xEAEC2: BF -> FF
+  RUN 0xEAB0D-0xEAB0D (1 bytes)
+  RUN 0xEAB48-0xEAB48 (1 bytes)
+  RUN 0xEABDB-0xEABDB (1 bytes)
+  RUN 0xEAC14-0xEAC14 (1 bytes)
+  RUN 0xEAC47-0xEAC47 (1 bytes)
+  RUN 0xEAC4F-0xEAC4F (1 bytes)
+  RUN 0xEAD03-0xEAD03 (1 bytes)
+  RUN 0xEADEB-0xEADEB (1 bytes)
+  RUN 0xEAE52-0xEAE52 (1 bytes)
+  RUN 0xEAE89-0xEAE89 (1 bytes)
+  RUN 0xEAE98-0xEAE98 (1 bytes)
+  RUN 0xEAEC2-0xEAEC2 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0251
+Tipo: 0x0201
+Offset: 965576 (0xEBBC8)
+Tamanho: 7416
+Bytes diferentes: 92
+Sequencias: 86
+  0xEBF72: F7 -> FF
+  0xEBF76: FF -> EF
+  0xEBF8C: 7F -> FF
+  0xEBF9A: DF -> FF
+  0xEBFA6: FF -> F7
+  0xEBFB4: FF -> FD
+  0xEBFB9: BF -> FF
+  0xEBFFA: FF -> F7
+  0xEBFFE: BF -> FF
+  0xEC001: BF -> FF
+  0xEC028: EF -> FF
+  0xEC02A: FE -> FF
+  RUN 0xEBF72-0xEBF72 (1 bytes)
+  RUN 0xEBF76-0xEBF76 (1 bytes)
+  RUN 0xEBF8C-0xEBF8C (1 bytes)
+  RUN 0xEBF9A-0xEBF9A (1 bytes)
+  RUN 0xEBFA6-0xEBFA6 (1 bytes)
+  RUN 0xEBFB4-0xEBFB4 (1 bytes)
+  RUN 0xEBFB9-0xEBFB9 (1 bytes)
+  RUN 0xEBFFA-0xEBFFA (1 bytes)
+  RUN 0xEBFFE-0xEBFFE (1 bytes)
+  RUN 0xEC001-0xEC001 (1 bytes)
+  RUN 0xEC028-0xEC028 (1 bytes)
+  RUN 0xEC02A-0xEC02A (1 bytes)
+  RUN 0xEC08C-0xEC08C (1 bytes)
+  RUN 0xEC09A-0xEC09B (2 bytes)
+  RUN 0xEC0C6-0xEC0C6 (1 bytes)
+  RUN 0xEC0E7-0xEC0E7 (1 bytes)
+  RUN 0xEC1D8-0xEC1D8 (1 bytes)
+  RUN 0xEC1EE-0xEC1EE (1 bytes)
+  RUN 0xEC2BF-0xEC2BF (1 bytes)
+  RUN 0xEC2CB-0xEC2CB (1 bytes)
+  RUN 0xEC6E3-0xEC6E3 (1 bytes)
+  RUN 0xEC6E5-0xEC6E5 (1 bytes)
+  RUN 0xEC6EC-0xEC6EC (1 bytes)
+  RUN 0xEC6FD-0xEC6FD (1 bytes)
+  RUN 0xEC726-0xEC726 (1 bytes)
+  RUN 0xEC729-0xEC729 (1 bytes)
+  RUN 0xEC744-0xEC744 (1 bytes)
+  RUN 0xEC759-0xEC759 (1 bytes)
+  RUN 0xEC75C-0xEC75C (1 bytes)
+  RUN 0xEC76E-0xEC76E (1 bytes)
+  RUN 0xEC774-0xEC774 (1 bytes)
+  RUN 0xEC777-0xEC777 (1 bytes)
+  RUN 0xEC78C-0xEC78C (1 bytes)
+  RUN 0xEC7A5-0xEC7A5 (1 bytes)
+  RUN 0xEC7A7-0xEC7A7 (1 bytes)
+  RUN 0xEC7C0-0xEC7C0 (1 bytes)
+  RUN 0xEC7D2-0xEC7D2 (1 bytes)
+  RUN 0xEC7D4-0xEC7D4 (1 bytes)
+  RUN 0xEC7D6-0xEC7D6 (1 bytes)
+  RUN 0xEC7E7-0xEC7E7 (1 bytes)
+  RUN 0xEC7EB-0xEC7EB (1 bytes)
+  RUN 0xEC7F9-0xEC7F9 (1 bytes)
+  RUN 0xEC7FB-0xEC7FB (1 bytes)
+  RUN 0xEC810-0xEC811 (2 bytes)
+  RUN 0xEC827-0xEC827 (1 bytes)
+  RUN 0xEC829-0xEC82A (2 bytes)
+  RUN 0xEC83B-0xEC83B (1 bytes)
+  RUN 0xEC857-0xEC858 (2 bytes)
+  RUN 0xEC861-0xEC861 (1 bytes)
+  RUN 0xEC876-0xEC876 (1 bytes)
+  RUN 0xEC892-0xEC892 (1 bytes)
+  RUN 0xEC895-0xEC895 (1 bytes)
+  RUN 0xEC898-0xEC898 (1 bytes)
+  RUN 0xEC89D-0xEC89D (1 bytes)
+  RUN 0xEC8AD-0xEC8AD (1 bytes)
+  RUN 0xEC8C0-0xEC8C0 (1 bytes)
+  RUN 0xEC8D3-0xEC8D3 (1 bytes)
+  RUN 0xEC8F1-0xEC8F1 (1 bytes)
+  RUN 0xEC901-0xEC901 (1 bytes)
+  RUN 0xEC910-0xEC910 (1 bytes)
+  RUN 0xEC970-0xEC970 (1 bytes)
+  RUN 0xEC972-0xEC972 (1 bytes)
+  RUN 0xEC979-0xEC979 (1 bytes)
+  RUN 0xEC983-0xEC984 (2 bytes)
+  RUN 0xEC9AE-0xEC9AE (1 bytes)
+  RUN 0xEC9DF-0xEC9DF (1 bytes)
+  RUN 0xEC9EC-0xEC9EC (1 bytes)
+  RUN 0xEC9F1-0xEC9F1 (1 bytes)
+  RUN 0xEC9F4-0xEC9F4 (1 bytes)
+  RUN 0xEC9F6-0xEC9F6 (1 bytes)
+  RUN 0xECA08-0xECA08 (1 bytes)
+  RUN 0xECA2C-0xECA2C (1 bytes)
+  RUN 0xECA3A-0xECA3A (1 bytes)
+  RUN 0xECA40-0xECA40 (1 bytes)
+  RUN 0xECA49-0xECA49 (1 bytes)
+  RUN 0xECA4C-0xECA4C (1 bytes)
+  RUN 0xECA4E-0xECA4E (1 bytes)
+  RUN 0xECA57-0xECA57 (1 bytes)
+  RUN 0xECA7A-0xECA7A (1 bytes)
+  RUN 0xECA81-0xECA81 (1 bytes)
+  RUN 0xECA88-0xECA88 (1 bytes)
+  RUN 0xECA91-0xECA91 (1 bytes)
+  RUN 0xECA95-0xECA96 (2 bytes)
+  RUN 0xECAA0-0xECAA0 (1 bytes)
+  RUN 0xECAA4-0xECAA4 (1 bytes)
+  RUN 0xECAB3-0xECAB3 (1 bytes)
+
+CHUNK: PACKAGE_0001/CHILD_0252
+Tipo: 0x0201
+Offset: 972992 (0xED8C0)
+Tamanho: 4664
+Bytes diferentes: 137
+Sequencias: 126
+  0xEDAD4: FE -> FF
+  0xEDAD9: FB -> FF
+  0xEDAFE: DF -> FF
+  0xEDB16: FE -> FF
+  0xEDB34: BF -> FF
+  0xEDB3A: EF -> FF
+  0xEDB41: BF -> FF
+  0xEDB4E: FB -> FF
+  0xEDB58: EF -> FF
+  0xEDB59: F7 -> FF
+  0xEDB5C: 7F -> FF
+  0xEDB5D: F7 -> FF
+  RUN 0xEDAD4-0xEDAD4 (1 bytes)
+  RUN 0xEDAD9-0xEDAD9 (1 bytes)
+  RUN 0xEDAFE-0xEDAFE (1 bytes)
+  RUN 0xEDB16-0xEDB16 (1 bytes)
+  RUN 0xEDB34-0xEDB34 (1 bytes)
+  RUN 0xEDB3A-0xEDB3A (1 bytes)
+  RUN 0xEDB41-0xEDB41 (1 bytes)
+  RUN 0xEDB4E-0xEDB4E (1 bytes)
+  RUN 0xEDB58-0xEDB59 (2 bytes)
+  RUN 0xEDB5C-0xEDB5D (2 bytes)
+  RUN 0xEDB7B-0xEDB7B (1 bytes)
+  RUN 0xEDB81-0xEDB81 (1 bytes)
+  RUN 0xEDB89-0xEDB89 (1 bytes)
+  RUN 0xEDB8F-0xEDB8F (1 bytes)
+  RUN 0xEDBFD-0xEDBFD (1 bytes)
+  RUN 0xEDC00-0xEDC00 (1 bytes)
+  RUN 0xEDC04-0xEDC04 (1 bytes)
+  RUN 0xEDC38-0xEDC38 (1 bytes)
+  RUN 0xEDC3B-0xEDC3B (1 bytes)
+  RUN 0xEDC3E-0xEDC3E (1 bytes)
+  RUN 0xEDC4C-0xEDC4C (1 bytes)
+  RUN 0xEDCB3-0xEDCB3 (1 bytes)
+  RUN 0xEDCBB-0xEDCBB (1 bytes)
+  RUN 0xEDCBD-0xEDCBD (1 bytes)
+  RUN 0xEDCDB-0xEDCDC (2 bytes)
+  RUN 0xEDCE6-0xEDCE7 (2 bytes)
+  RUN 0xEDCF7-0xEDCF7 (1 bytes)
+  RUN 0xEDD04-0xEDD04 (1 bytes)
+  RUN 0xEDD0A-0xEDD0A (1 bytes)
+  RUN 0xEDD12-0xEDD12 (1 bytes)
+  RUN 0xEDD17-0xEDD17 (1 bytes)
+  RUN 0xEDD4A-0xEDD4A (1 bytes)
+  RUN 0xEDD56-0xEDD56 (1 bytes)
+  RUN 0xEDD5C-0xEDD5C (1 bytes)
+  RUN 0xEDD5F-0xEDD5F (1 bytes)
+  RUN 0xEDD72-0xEDD72 (1 bytes)
+  RUN 0xEDD78-0xEDD78 (1 bytes)
+  RUN 0xEDD80-0xEDD80 (1 bytes)
+  RUN 0xEDD86-0xEDD86 (1 bytes)
+  RUN 0xEDD98-0xEDD98 (1 bytes)
+  RUN 0xEDDA4-0xEDDA4 (1 bytes)
+  RUN 0xEDDB2-0xEDDB2 (1 bytes)
+  RUN 0xEDDC7-0xEDDC7 (1 bytes)
+  RUN 0xEDDCA-0xEDDCA (1 bytes)
+  RUN 0xEDDD2-0xEDDD2 (1 bytes)
+  RUN 0xEDDD5-0xEDDD5 (1 bytes)
+  RUN 0xEDDF6-0xEDDF7 (2 bytes)
+  RUN 0xEDDFE-0xEDDFE (1 bytes)
+  RUN 0xEDE20-0xEDE20 (1 bytes)
+  RUN 0xEDE2D-0xEDE2D (1 bytes)
+  RUN 0xEDE3F-0xEDE3F (1 bytes)
+  RUN 0xEDE4B-0xEDE4B (1 bytes)
+  RUN 0xEDE52-0xEDE52 (1 bytes)
+  RUN 0xEDE5B-0xEDE5B (1 bytes)
+  RUN 0xEDE6E-0xEDE6E (1 bytes)
+  RUN 0xEDE9A-0xEDE9A (1 bytes)
+  RUN 0xEDEBE-0xEDEBE (1 bytes)
+  RUN 0xEDED0-0xEDED0 (1 bytes)
+  RUN 0xEDEE2-0xEDEE2 (1 bytes)
+  RUN 0xEDEEE-0xEDEEE (1 bytes)
+  RUN 0xEDEF3-0xEDEF5 (3 bytes)
+  RUN 0xEDEFB-0xEDEFB (1 bytes)
+  RUN 0xEDF07-0xEDF07 (1 bytes)
+  RUN 0xEDF0F-0xEDF0F (1 bytes)
+  RUN 0xEDF29-0xEDF29 (1 bytes)
+  RUN 0xEDF3B-0xEDF3B (1 bytes)
+  RUN 0xEDF41-0xEDF41 (1 bytes)
+  RUN 0xEDF46-0xEDF46 (1 bytes)
+  RUN 0xEDF5E-0xEDF5E (1 bytes)
+  RUN 0xEDF76-0xEDF76 (1 bytes)
+  RUN 0xEDFB9-0xEDFB9 (1 bytes)
+  RUN 0xEDFC9-0xEDFC9 (1 bytes)
+  RUN 0xEDFCC-0xEDFCC (1 bytes)
+  RUN 0xEDFDF-0xEDFDF (1 bytes)
+  RUN 0xEDFF8-0xEDFF8 (1 bytes)
+  RUN 0xEE002-0xEE002 (1 bytes)
+  RUN 0xEE006-0xEE007 (2 bytes)
+  RUN 0xEE00C-0xEE00C (1 bytes)
+  RUN 0xEE023-0xEE023 (1 bytes)
+  RUN 0xEE029-0xEE029 (1 bytes)
+  RUN 0xEE048-0xEE048 (1 bytes)
+  RUN 0xEE056-0xEE056 (1 bytes)
+  RUN 0xEE058-0xEE058 (1 bytes)
+  RUN 0xEE07F-0xEE07F (1 bytes)
+  RUN 0xEE08E-0xEE08E (1 bytes)
+  RUN 0xEE094-0xEE094 (1 bytes)
+  RUN 0xEE0B0-0xEE0B0 (1 bytes)
+  RUN 0xEE0BC-0xEE0BC (1 bytes)
+  RUN 0xEE0C3-0xEE0C3 (1 bytes)
+  RUN 0xEE0CB-0xEE0CB (1 bytes)
+  RUN 0xEE0E3-0xEE0E3 (1 bytes)
+  RUN 0xEE0E7-0xEE0E7 (1 bytes)
+  RUN 0xEE0F0-0xEE0F0 (1 bytes)
+  RUN 0xEE0FC-0xEE0FC (1 bytes)
+  RUN 0xEE100-0xEE100 (1 bytes)
+  RUN 0xEE104-0xEE104 (1 bytes)
+  RUN 0xEE11C-0xEE11D (2 bytes)
+  RUN 0xEE120-0xEE120 (1 bytes)
+  RUN 0xEE125-0xEE125 (1 bytes)
+  RUN 0xEE13A-0xEE13A (1 bytes)
+  RUN 0xEE140-0xEE140 (1 bytes)
+  RUN 0xEE145-0xEE146 (2 bytes)
+  RUN 0xEE14F-0xEE14F (1 bytes)
+  RUN 0xEE162-0xEE162 (1 bytes)
+  RUN 0xEE166-0xEE166 (1 bytes)
+  RUN 0xEE17F-0xEE17F (1 bytes)
+  RUN 0xEE18C-0xEE18C (1 bytes)
+  RUN 0xEE1A3-0xEE1A3 (1 bytes)
+  RUN 0xEE1A7-0xEE1A7 (1 bytes)
+  RUN 0xEE1AC-0xEE1AC (1 bytes)
+  RUN 0xEE1B0-0xEE1B0 (1 bytes)
+  RUN 0xEE1B6-0xEE1B6 (1 bytes)
+  RUN 0xEE1C4-0xEE1C4 (1 bytes)
+  RUN 0xEE1DB-0xEE1DB (1 bytes)
+  RUN 0xEE1E1-0xEE1E1 (1 bytes)
+  RUN 0xEE1E7-0xEE1E7 (1 bytes)
+  RUN 0xEE1F4-0xEE1F4 (1 bytes)
+  RUN 0xEE1F9-0xEE1F9 (1 bytes)
+  RUN 0xEE1FC-0xEE1FC (1 bytes)
+  RUN 0xEE211-0xEE211 (1 bytes)
+  RUN 0xEE228-0xEE228 (1 bytes)
+  RUN 0xEE270-0xEE271 (2 bytes)
+  RUN 0xEE291-0xEE291 (1 bytes)
+  RUN 0xEE29B-0xEE29B (1 bytes)
+  RUN 0xEE2A5-0xEE2A5 (1 bytes)
+  RUN 0xEE2BF-0xEE2BF (1 bytes)
+
+AUDITORIA DE INDICES TYPE
+ORIGINAL OFFSET=563944 ENTRIES=775 HEADER=84 ENTRIESSTART=3120 INDEXBYTES=3036 REQUIRED=3100 STATUS=DIVERGENTE
+EXTRAIDO OFFSET=563944 ENTRIES=775 HEADER=84 ENTRIESSTART=3120 INDEXBYTES=3036 REQUIRED=3100 STATUS=DIVERGENTE
+
+RESUMO
+Chunks original: 257
+Chunks extraido: 257
+Chunks comparados: 257
+Ausentes no extraido: 0
+Ausentes no original: 0
+Bytes diferentes nos chunks comparados: 640
+Sequencias diferentes: 610
+
+TABELA RESUMIDA
+
+Offset Tipo   Nome                    Tamanho BytesDiferentes Sequencias Status    Indices
+------ ----   ----                    ------- --------------- ---------- ------    -------
+     0 0x0002 ROOT_HEADER                  12               0          0 IDENTICO  -
+    12 0x0001 ROOT_0000_0001           245200               0          0 IDENTICO  -
+245212 0x0200 PACKAGE_0001_HEADER         288               0          0 IDENTICO  -
+245500 0x0001 PACKAGE_0001/CHILD_0000     340               0          0 IDENTICO  -
+245840 0x0001 PACKAGE_0001/CHILD_0001  182600               0          0 IDENTICO  -
+428440 0x0202 PACKAGE_0001/CHILD_0002     184               0          0 IDENTICO  -
+428624 0x0201 PACKAGE_0001/CHILD_0003     924               0          0 IDENTICO  OK
+429548 0x0202 PACKAGE_0001/CHILD_0004     152               0          0 IDENTICO  -
+429700 0x0201 PACKAGE_0001/CHILD_0005     764               0          0 IDENTICO  OK
+430464 0x0202 PACKAGE_0001/CHILD_0006    4916               0          0 IDENTICO  -
+435380 0x0201 PACKAGE_0001/CHILD_0007   46016               0          0 IDENTICO  OK
+481396 0x0202 PACKAGE_0001/CHILD_0008      28               0          0 IDENTICO  -
+481424 0x0201 PACKAGE_0001/CHILD_0009     144               0          0 IDENTICO  OK
+481568 0x0201 PACKAGE_0001/CHILD_0010     112               0          0 IDENTICO  OK
+481680 0x0202 PACKAGE_0001/CHILD_0011    2988               0          0 IDENTICO  -
+484668 0x0201 PACKAGE_0001/CHILD_0012   11360               0          0 IDENTICO  OK
+496028 0x0201 PACKAGE_0001/CHILD_0013    3104               0          0 IDENTICO  OK
+499132 0x0201 PACKAGE_0001/CHILD_0014    3200               0          0 IDENTICO  OK
+502332 0x0201 PACKAGE_0001/CHILD_0015    6624               0          0 IDENTICO  OK
+508956 0x0202 PACKAGE_0001/CHILD_0016    3116               0          0 IDENTICO  -
+512072 0x0201 PACKAGE_0001/CHILD_0017   15584               0          0 IDENTICO  OK
+527656 0x0201 PACKAGE_0001/CHILD_0018    3200               0          0 IDENTICO  OK
+530856 0x0201 PACKAGE_0001/CHILD_0019    3472               0          0 IDENTICO  OK
+534328 0x0201 PACKAGE_0001/CHILD_0020    3216               0          0 IDENTICO  OK
+537544 0x0201 PACKAGE_0001/CHILD_0021    3296               0          0 IDENTICO  OK
+540840 0x0201 PACKAGE_0001/CHILD_0022    3248               0          0 IDENTICO  OK
+544088 0x0201 PACKAGE_0001/CHILD_0023    3376               0          0 IDENTICO  OK
+547464 0x0201 PACKAGE_0001/CHILD_0024    3312               0          0 IDENTICO  OK
+550776 0x0201 PACKAGE_0001/CHILD_0025    3280              15         15 DIFERENTE OK
+554056 0x0201 PACKAGE_0001/CHILD_0026    3200              61         60 DIFERENTE OK
+557256 0x0201 PACKAGE_0001/CHILD_0027    3200              92         88 DIFERENTE OK
+560456 0x0201 PACKAGE_0001/CHILD_0028    3488              23         23 DIFERENTE OK
+563944 0x0201 PACKAGE_0001/CHILD_0029    3216              39         36 DIFERENTE DIVERGENTE
+567160 0x0201 PACKAGE_0001/CHILD_0030    3200               0          0 IDENTICO  OK
+570360 0x0201 PACKAGE_0001/CHILD_0031    3328               0          0 IDENTICO  OK
+573688 0x0201 PACKAGE_0001/CHILD_0032    3280               0          0 IDENTICO  OK
+576968 0x0202 PACKAGE_0001/CHILD_0033     924               0          0 IDENTICO  -
+577892 0x0201 PACKAGE_0001/CHILD_0034    3824               0          0 IDENTICO  OK
+581716 0x0201 PACKAGE_0001/CHILD_0035    1008               0          0 IDENTICO  OK
+582724 0x0201 PACKAGE_0001/CHILD_0036    1024               0          0 IDENTICO  OK
+583748 0x0201 PACKAGE_0001/CHILD_0037    1120               0          0 IDENTICO  OK
+584868 0x0201 PACKAGE_0001/CHILD_0038    1088               0          0 IDENTICO  OK
+585956 0x0201 PACKAGE_0001/CHILD_0039    1696               0          0 IDENTICO  OK
+587652 0x0201 PACKAGE_0001/CHILD_0040    1008               0          0 IDENTICO  OK
+588660 0x0201 PACKAGE_0001/CHILD_0041    1712               0          0 IDENTICO  OK
+590372 0x0201 PACKAGE_0001/CHILD_0042    1008               0          0 IDENTICO  OK
+591380 0x0201 PACKAGE_0001/CHILD_0043    1696               0          0 IDENTICO  OK
+593076 0x0201 PACKAGE_0001/CHILD_0044    1008               0          0 IDENTICO  OK
+594084 0x0201 PACKAGE_0001/CHILD_0045    1616               0          0 IDENTICO  OK
+595700 0x0201 PACKAGE_0001/CHILD_0046    1008               0          0 IDENTICO  OK
+596708 0x0201 PACKAGE_0001/CHILD_0047    1296               0          0 IDENTICO  OK
+598004 0x0201 PACKAGE_0001/CHILD_0048    1008               0          0 IDENTICO  OK
+599012 0x0201 PACKAGE_0001/CHILD_0049    1088               0          0 IDENTICO  OK
+600100 0x0202 PACKAGE_0001/CHILD_0050    1996               0          0 IDENTICO  -
+602096 0x0201 PACKAGE_0001/CHILD_0051    9984               0          0 IDENTICO  OK
+612080 0x0202 PACKAGE_0001/CHILD_0052     284               0          0 IDENTICO  -
+612364 0x0201 PACKAGE_0001/CHILD_0053    1424               0          0 IDENTICO  OK
+613788 0x0201 PACKAGE_0001/CHILD_0054     368               0          0 IDENTICO  OK
+614156 0x0201 PACKAGE_0001/CHILD_0055     384               0          0 IDENTICO  OK
+614540 0x0202 PACKAGE_0001/CHILD_0056      88               0          0 IDENTICO  -
+614628 0x0201 PACKAGE_0001/CHILD_0057     444               0          0 IDENTICO  OK
+615072 0x0202 PACKAGE_0001/CHILD_0058     452               0          0 IDENTICO  -
+615524 0x0201 PACKAGE_0001/CHILD_0059    2248               0          0 IDENTICO  OK
+617772 0x0201 PACKAGE_0001/CHILD_0060     552               0          0 IDENTICO  OK
+618324 0x0201 PACKAGE_0001/CHILD_0061     552               0          0 IDENTICO  OK
+618876 0x0201 PACKAGE_0001/CHILD_0062     616               0          0 IDENTICO  OK
+619492 0x0201 PACKAGE_0001/CHILD_0063     552               0          0 IDENTICO  OK
+620044 0x0201 PACKAGE_0001/CHILD_0064     568               0          0 IDENTICO  OK
+620612 0x0202 PACKAGE_0001/CHILD_0065      24               0          0 IDENTICO  -
+620636 0x0201 PACKAGE_0001/CHILD_0066     124               0          0 IDENTICO  OK
+620760 0x0202 PACKAGE_0001/CHILD_0067      20               0          0 IDENTICO  -
+620780 0x0201 PACKAGE_0001/CHILD_0068     128               0          0 IDENTICO  OK
+620908 0x0201 PACKAGE_0001/CHILD_0069     128               0          0 IDENTICO  OK
+621036 0x0201 PACKAGE_0001/CHILD_0070     128               0          0 IDENTICO  OK
+621164 0x0201 PACKAGE_0001/CHILD_0071     128               0          0 IDENTICO  OK
+621292 0x0201 PACKAGE_0001/CHILD_0072     128               0          0 IDENTICO  OK
+621420 0x0201 PACKAGE_0001/CHILD_0073     128               0          0 IDENTICO  OK
+621548 0x0201 PACKAGE_0001/CHILD_0074     128               0          0 IDENTICO  OK
+621676 0x0201 PACKAGE_0001/CHILD_0075     128               0          0 IDENTICO  OK
+621804 0x0201 PACKAGE_0001/CHILD_0076     128               0          0 IDENTICO  OK
+621932 0x0201 PACKAGE_0001/CHILD_0077     152               0          0 IDENTICO  OK
+622084 0x0201 PACKAGE_0001/CHILD_0078     128               0          0 IDENTICO  OK
+622212 0x0201 PACKAGE_0001/CHILD_0079     128               0          0 IDENTICO  OK
+622340 0x0201 PACKAGE_0001/CHILD_0080     128               0          0 IDENTICO  OK
+622468 0x0201 PACKAGE_0001/CHILD_0081     128               0          0 IDENTICO  OK
+622596 0x0201 PACKAGE_0001/CHILD_0082     128               0          0 IDENTICO  OK
+622724 0x0201 PACKAGE_0001/CHILD_0083     128               0          0 IDENTICO  OK
+622852 0x0201 PACKAGE_0001/CHILD_0084     128               0          0 IDENTICO  OK
+622980 0x0201 PACKAGE_0001/CHILD_0085     128               0          0 IDENTICO  OK
+623108 0x0201 PACKAGE_0001/CHILD_0086     128               0          0 IDENTICO  OK
+623236 0x0201 PACKAGE_0001/CHILD_0087     128               0          0 IDENTICO  OK
+623364 0x0201 PACKAGE_0001/CHILD_0088     128               0          0 IDENTICO  OK
+623492 0x0201 PACKAGE_0001/CHILD_0089     128               0          0 IDENTICO  OK
+623620 0x0201 PACKAGE_0001/CHILD_0090     152               0          0 IDENTICO  OK
+623772 0x0201 PACKAGE_0001/CHILD_0091     152               0          0 IDENTICO  OK
+623924 0x0201 PACKAGE_0001/CHILD_0092     128               0          0 IDENTICO  OK
+624052 0x0201 PACKAGE_0001/CHILD_0093     128               0          0 IDENTICO  OK
+624180 0x0201 PACKAGE_0001/CHILD_0094     128               0          0 IDENTICO  OK
+624308 0x0201 PACKAGE_0001/CHILD_0095     128               0          0 IDENTICO  OK
+624436 0x0201 PACKAGE_0001/CHILD_0096     152               0          0 IDENTICO  OK
+624588 0x0201 PACKAGE_0001/CHILD_0097     152               0          0 IDENTICO  OK
+624740 0x0201 PACKAGE_0001/CHILD_0098     128               0          0 IDENTICO  OK
+624868 0x0201 PACKAGE_0001/CHILD_0099     128               0          0 IDENTICO  OK
+624996 0x0201 PACKAGE_0001/CHILD_0100     128               0          0 IDENTICO  OK
+625124 0x0201 PACKAGE_0001/CHILD_0101     128               0          0 IDENTICO  OK
+625252 0x0201 PACKAGE_0001/CHILD_0102     128               0          0 IDENTICO  OK
+625380 0x0201 PACKAGE_0001/CHILD_0103     128               0          0 IDENTICO  OK
+625508 0x0201 PACKAGE_0001/CHILD_0104     128               0          0 IDENTICO  OK
+625636 0x0201 PACKAGE_0001/CHILD_0105     128               0          0 IDENTICO  OK
+625764 0x0201 PACKAGE_0001/CHILD_0106     128               0          0 IDENTICO  OK
+625892 0x0201 PACKAGE_0001/CHILD_0107     140               0          0 IDENTICO  OK
+626032 0x0201 PACKAGE_0001/CHILD_0108     128               0          0 IDENTICO  OK
+626160 0x0201 PACKAGE_0001/CHILD_0109     176               0          0 IDENTICO  OK
+626336 0x0201 PACKAGE_0001/CHILD_0110     128               0          0 IDENTICO  OK
+626464 0x0201 PACKAGE_0001/CHILD_0111     140               0          0 IDENTICO  OK
+626604 0x0201 PACKAGE_0001/CHILD_0112     128               0          0 IDENTICO  OK
+626732 0x0201 PACKAGE_0001/CHILD_0113     128               0          0 IDENTICO  OK
+626860 0x0201 PACKAGE_0001/CHILD_0114     140               0          0 IDENTICO  OK
+627000 0x0201 PACKAGE_0001/CHILD_0115     140               0          0 IDENTICO  OK
+627140 0x0201 PACKAGE_0001/CHILD_0116     128               0          0 IDENTICO  OK
+627268 0x0201 PACKAGE_0001/CHILD_0117     128               0          0 IDENTICO  OK
+627396 0x0201 PACKAGE_0001/CHILD_0118     128               0          0 IDENTICO  OK
+627524 0x0201 PACKAGE_0001/CHILD_0119     140               0          0 IDENTICO  OK
+627664 0x0201 PACKAGE_0001/CHILD_0120     152               0          0 IDENTICO  OK
+627816 0x0201 PACKAGE_0001/CHILD_0121     128               0          0 IDENTICO  OK
+627944 0x0201 PACKAGE_0001/CHILD_0122     128               0          0 IDENTICO  OK
+628072 0x0201 PACKAGE_0001/CHILD_0123     128               0          0 IDENTICO  OK
+628200 0x0201 PACKAGE_0001/CHILD_0124     128               0          0 IDENTICO  OK
+628328 0x0201 PACKAGE_0001/CHILD_0125     128               0          0 IDENTICO  OK
+628456 0x0201 PACKAGE_0001/CHILD_0126     152               0          0 IDENTICO  OK
+628608 0x0201 PACKAGE_0001/CHILD_0127     128               0          0 IDENTICO  OK
+628736 0x0201 PACKAGE_0001/CHILD_0128     128               0          0 IDENTICO  OK
+628864 0x0201 PACKAGE_0001/CHILD_0129     128               0          0 IDENTICO  OK
+628992 0x0201 PACKAGE_0001/CHILD_0130     152               0          0 IDENTICO  OK
+629144 0x0201 PACKAGE_0001/CHILD_0131     128               0          0 IDENTICO  OK
+629272 0x0201 PACKAGE_0001/CHILD_0132     140               0          0 IDENTICO  OK
+629412 0x0201 PACKAGE_0001/CHILD_0133     128               0          0 IDENTICO  OK
+629540 0x0201 PACKAGE_0001/CHILD_0134     152               0          0 IDENTICO  OK
+629692 0x0201 PACKAGE_0001/CHILD_0135     128               0          0 IDENTICO  OK
+629820 0x0201 PACKAGE_0001/CHILD_0136     128               0          0 IDENTICO  OK
+629948 0x0201 PACKAGE_0001/CHILD_0137     128               0          0 IDENTICO  OK
+630076 0x0201 PACKAGE_0001/CHILD_0138     128               0          0 IDENTICO  OK
+630204 0x0201 PACKAGE_0001/CHILD_0139     128               0          0 IDENTICO  OK
+630332 0x0201 PACKAGE_0001/CHILD_0140     128               0          0 IDENTICO  OK
+630460 0x0201 PACKAGE_0001/CHILD_0141     128               0          0 IDENTICO  OK
+630588 0x0201 PACKAGE_0001/CHILD_0142     128               0          0 IDENTICO  OK
+630716 0x0201 PACKAGE_0001/CHILD_0143     128               0          0 IDENTICO  OK
+630844 0x0201 PACKAGE_0001/CHILD_0144     128               0          0 IDENTICO  OK
+630972 0x0201 PACKAGE_0001/CHILD_0145     128               0          0 IDENTICO  OK
+631100 0x0201 PACKAGE_0001/CHILD_0146     128               0          0 IDENTICO  OK
+631228 0x0201 PACKAGE_0001/CHILD_0147     128               0          0 IDENTICO  OK
+631356 0x0201 PACKAGE_0001/CHILD_0148     128               0          0 IDENTICO  OK
+631484 0x0201 PACKAGE_0001/CHILD_0149     128               0          0 IDENTICO  OK
+631612 0x0202 PACKAGE_0001/CHILD_0150     696               0          0 IDENTICO  -
+632308 0x0201 PACKAGE_0001/CHILD_0151    3484               0          0 IDENTICO  OK
+635792 0x0201 PACKAGE_0001/CHILD_0152    2332               0          0 IDENTICO  OK
+638124 0x0201 PACKAGE_0001/CHILD_0153    2332               0          0 IDENTICO  OK
+640456 0x0201 PACKAGE_0001/CHILD_0154    2332               0          0 IDENTICO  OK
+642788 0x0201 PACKAGE_0001/CHILD_0155    2332               0          0 IDENTICO  OK
+645120 0x0201 PACKAGE_0001/CHILD_0156    2332               0          0 IDENTICO  OK
+647452 0x0201 PACKAGE_0001/CHILD_0157    2332               0          0 IDENTICO  OK
+649784 0x0201 PACKAGE_0001/CHILD_0158    2332               0          0 IDENTICO  OK
+652116 0x0201 PACKAGE_0001/CHILD_0159    2332               0          0 IDENTICO  OK
+654448 0x0201 PACKAGE_0001/CHILD_0160    2332               0          0 IDENTICO  OK
+656780 0x0201 PACKAGE_0001/CHILD_0161    2332               0          0 IDENTICO  OK
+659112 0x0201 PACKAGE_0001/CHILD_0162    2332               0          0 IDENTICO  OK
+661444 0x0201 PACKAGE_0001/CHILD_0163    2332               0          0 IDENTICO  OK
+663776 0x0201 PACKAGE_0001/CHILD_0164    2332               0          0 IDENTICO  OK
+666108 0x0201 PACKAGE_0001/CHILD_0165    2332               0          0 IDENTICO  OK
+668440 0x0201 PACKAGE_0001/CHILD_0166    2332               0          0 IDENTICO  OK
+670772 0x0201 PACKAGE_0001/CHILD_0167    2332               0          0 IDENTICO  OK
+673104 0x0201 PACKAGE_0001/CHILD_0168    2332               0          0 IDENTICO  OK
+675436 0x0201 PACKAGE_0001/CHILD_0169    2332               0          0 IDENTICO  OK
+677768 0x0201 PACKAGE_0001/CHILD_0170    2332               0          0 IDENTICO  OK
+680100 0x0201 PACKAGE_0001/CHILD_0171    2332               0          0 IDENTICO  OK
+682432 0x0201 PACKAGE_0001/CHILD_0172    2332               0          0 IDENTICO  OK
+684764 0x0201 PACKAGE_0001/CHILD_0173    2332               0          0 IDENTICO  OK
+687096 0x0201 PACKAGE_0001/CHILD_0174    2332               0          0 IDENTICO  OK
+689428 0x0201 PACKAGE_0001/CHILD_0175    2332               0          0 IDENTICO  OK
+691760 0x0201 PACKAGE_0001/CHILD_0176    2332               0          0 IDENTICO  OK
+694092 0x0201 PACKAGE_0001/CHILD_0177    2332               0          0 IDENTICO  OK
+696424 0x0201 PACKAGE_0001/CHILD_0178    2332               0          0 IDENTICO  OK
+698756 0x0201 PACKAGE_0001/CHILD_0179    2332               0          0 IDENTICO  OK
+701088 0x0201 PACKAGE_0001/CHILD_0180    2332               0          0 IDENTICO  OK
+703420 0x0201 PACKAGE_0001/CHILD_0181    2332               0          0 IDENTICO  OK
+705752 0x0201 PACKAGE_0001/CHILD_0182    2332               0          0 IDENTICO  OK
+708084 0x0201 PACKAGE_0001/CHILD_0183    2332               0          0 IDENTICO  OK
+710416 0x0201 PACKAGE_0001/CHILD_0184    2332               0          0 IDENTICO  OK
+712748 0x0201 PACKAGE_0001/CHILD_0185    2332               0          0 IDENTICO  OK
+715080 0x0201 PACKAGE_0001/CHILD_0186    2332               0          0 IDENTICO  OK
+717412 0x0201 PACKAGE_0001/CHILD_0187    2332               0          0 IDENTICO  OK
+719744 0x0201 PACKAGE_0001/CHILD_0188    2332               0          0 IDENTICO  OK
+722076 0x0201 PACKAGE_0001/CHILD_0189    2332               0          0 IDENTICO  OK
+724408 0x0201 PACKAGE_0001/CHILD_0190    2332               0          0 IDENTICO  OK
+726740 0x0201 PACKAGE_0001/CHILD_0191    2332               0          0 IDENTICO  OK
+729072 0x0201 PACKAGE_0001/CHILD_0192    2332               0          0 IDENTICO  OK
+731404 0x0201 PACKAGE_0001/CHILD_0193    2332               0          0 IDENTICO  OK
+733736 0x0201 PACKAGE_0001/CHILD_0194    2332               0          0 IDENTICO  OK
+736068 0x0201 PACKAGE_0001/CHILD_0195    2332               0          0 IDENTICO  OK
+738400 0x0201 PACKAGE_0001/CHILD_0196    2332               0          0 IDENTICO  OK
+740732 0x0201 PACKAGE_0001/CHILD_0197    2332               0          0 IDENTICO  OK
+743064 0x0201 PACKAGE_0001/CHILD_0198    2332               0          0 IDENTICO  OK
+745396 0x0201 PACKAGE_0001/CHILD_0199    2332               0          0 IDENTICO  OK
+747728 0x0201 PACKAGE_0001/CHILD_0200    2332               0          0 IDENTICO  OK
+750060 0x0201 PACKAGE_0001/CHILD_0201    2332               0          0 IDENTICO  OK
+752392 0x0201 PACKAGE_0001/CHILD_0202    2332               0          0 IDENTICO  OK
+754724 0x0201 PACKAGE_0001/CHILD_0203    2332               0          0 IDENTICO  OK
+757056 0x0201 PACKAGE_0001/CHILD_0204    2332               0          0 IDENTICO  OK
+759388 0x0201 PACKAGE_0001/CHILD_0205    2332               0          0 IDENTICO  OK
+761720 0x0201 PACKAGE_0001/CHILD_0206    2332               0          0 IDENTICO  OK
+764052 0x0201 PACKAGE_0001/CHILD_0207    2332               0          0 IDENTICO  OK
+766384 0x0201 PACKAGE_0001/CHILD_0208    2332               0          0 IDENTICO  OK
+768716 0x0201 PACKAGE_0001/CHILD_0209    2332               0          0 IDENTICO  OK
+771048 0x0201 PACKAGE_0001/CHILD_0210    1340               0          0 IDENTICO  OK
+772388 0x0201 PACKAGE_0001/CHILD_0211    2332               0          0 IDENTICO  OK
+774720 0x0201 PACKAGE_0001/CHILD_0212    2332               0          0 IDENTICO  OK
+777052 0x0201 PACKAGE_0001/CHILD_0213    2332               0          0 IDENTICO  OK
+779384 0x0201 PACKAGE_0001/CHILD_0214    2332               0          0 IDENTICO  OK
+781716 0x0201 PACKAGE_0001/CHILD_0215    2332               0          0 IDENTICO  OK
+784048 0x0201 PACKAGE_0001/CHILD_0216    2332               0          0 IDENTICO  OK
+786380 0x0201 PACKAGE_0001/CHILD_0217    2332               0          0 IDENTICO  OK
+788712 0x0201 PACKAGE_0001/CHILD_0218    2332               0          0 IDENTICO  OK
+791044 0x0201 PACKAGE_0001/CHILD_0219    2332               0          0 IDENTICO  OK
+793376 0x0201 PACKAGE_0001/CHILD_0220    2332               0          0 IDENTICO  OK
+795708 0x0201 PACKAGE_0001/CHILD_0221    2332               0          0 IDENTICO  OK
+798040 0x0201 PACKAGE_0001/CHILD_0222    2332               0          0 IDENTICO  OK
+800372 0x0201 PACKAGE_0001/CHILD_0223    2332               0          0 IDENTICO  OK
+802704 0x0201 PACKAGE_0001/CHILD_0224    2332               0          0 IDENTICO  OK
+805036 0x0201 PACKAGE_0001/CHILD_0225    1756               0          0 IDENTICO  OK
+806792 0x0201 PACKAGE_0001/CHILD_0226    1340               0          0 IDENTICO  OK
+808132 0x0201 PACKAGE_0001/CHILD_0227    2332               0          0 IDENTICO  OK
+810464 0x0201 PACKAGE_0001/CHILD_0228    2332               0          0 IDENTICO  OK
+812796 0x0201 PACKAGE_0001/CHILD_0229    1340               0          0 IDENTICO  OK
+814136 0x0201 PACKAGE_0001/CHILD_0230    2332               0          0 IDENTICO  OK
+816468 0x0201 PACKAGE_0001/CHILD_0231    2396               0          0 IDENTICO  OK
+818864 0x0201 PACKAGE_0001/CHILD_0232    1340               0          0 IDENTICO  OK
+820204 0x0201 PACKAGE_0001/CHILD_0233    2332               0          0 IDENTICO  OK
+822536 0x0201 PACKAGE_0001/CHILD_0234    2332               0          0 IDENTICO  OK
+824868 0x0201 PACKAGE_0001/CHILD_0235    2332               0          0 IDENTICO  OK
+827200 0x0201 PACKAGE_0001/CHILD_0236    1340               0          0 IDENTICO  OK
+828540 0x0201 PACKAGE_0001/CHILD_0237    2332               0          0 IDENTICO  OK
+830872 0x0202 PACKAGE_0001/CHILD_0238    4428               0          0 IDENTICO  -
+835300 0x0201 PACKAGE_0001/CHILD_0239   74056               0          0 IDENTICO  OK
+909356 0x0201 PACKAGE_0001/CHILD_0240    4536               0          0 IDENTICO  OK
+913892 0x0201 PACKAGE_0001/CHILD_0241    4616               0          0 IDENTICO  OK
+918508 0x0201 PACKAGE_0001/CHILD_0242    5152               0          0 IDENTICO  OK
+923660 0x0201 PACKAGE_0001/CHILD_0243    4688               0          0 IDENTICO  OK
+928348 0x0201 PACKAGE_0001/CHILD_0244    4512               0          0 IDENTICO  OK
+932860 0x0201 PACKAGE_0001/CHILD_0245    4608               0          0 IDENTICO  OK
+937468 0x0201 PACKAGE_0001/CHILD_0246    5368               0          0 IDENTICO  OK
+942836 0x0201 PACKAGE_0001/CHILD_0247    6880               0          0 IDENTICO  OK
+949716 0x0201 PACKAGE_0001/CHILD_0248    4560              91         89 DIFERENTE OK
+954276 0x0201 PACKAGE_0001/CHILD_0249    4704              78         75 DIFERENTE OK
+958980 0x0201 PACKAGE_0001/CHILD_0250    6596              12         12 DIFERENTE OK
+965576 0x0201 PACKAGE_0001/CHILD_0251    7416              92         86 DIFERENTE OK
+972992 0x0201 PACKAGE_0001/CHILD_0252    4664             137        126 DIFERENTE OK
+977656 0x0201 PACKAGE_0001/CHILD_0253    4548               0          0 IDENTICO  OK
+
+
+
+FASE 26.5 CONCLUIDA - SOMENTE LEITURA.
+**********************
+Fim da transcrição do Windows PowerShell
+Hora de término: 20261215183559
+**********************
