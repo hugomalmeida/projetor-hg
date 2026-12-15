@@ -1,0 +1,594 @@
+﻿**********************
+Início da transcrição do Windows PowerShell
+Hora de início: 20261215183210
+Nome de Usuário: HG-PROD\HG
+Executar como Usuário: HG-PROD\HG
+Nome da Configuração: 
+Computador: HG-PROD (Microsoft Windows NT 10.0.19045.0)
+Aplicativo Host: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File FASE26_3_COMPARACAO_ESTRUTURAL.ps1
+ID do Processo: 12236
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+==============================================
+HG.PROJETOR - FASE 26.3
+==============================================
+
+TAMANHOS
+Original: 982204
+Extraido: 982204
+
+SHA256 ORIGINAL: FA823A46468D5422D35638C6C841EC19BC3F28A7E231B9791ED177AD09C5E836
+SHA256 EXTRAIDO: 05EB05BED66351A1FEC2A3EA4E4B3E9DA55488DFC26EAF5E2E86C3940FEFD4F1
+
+PERCORRENDO ESTRUTURA ORIGINAL...
+Validando cabecalho principal...
+Pacote encontrado no offset 245212
+
+PERCORRENDO ESTRUTURA EXTRAIDA...
+Validando cabecalho principal...
+Pacote encontrado no offset 245212
+
+ESTRUTURA ORIGINAL
+
+Key                          Offset Type Name        HeaderSize   Size Flags EntryCount EntriesStart IndexBytes IndexMo
+                                                                                                                de
+---                          ------ ---- ----        ----------   ---- ----- ---------- ------------ ---------- -------
+ROOT                              0    2 TABLE               12 982204
+ROOT/0000/0001                   12    1 STRING_POOL         28 245200
+PACKAGE_0001                 245212  512 PACKAGE            288 736992
+PACKAGE_0001/CHILD_0000_0001 245500    1 STRING_POOL         28    340
+PACKAGE_0001/CHILD_0001_0001 245840    1 STRING_POOL         28 182600
+PACKAGE_0001/CHILD_0002_0202 428440  514 TYPE_SPEC           16    184
+PACKAGE_0001/CHILD_0003_0201 428624  513 TYPE                84    924 0     42         252          168        DENSE32
+PACKAGE_0001/CHILD_0004_0202 429548  514 TYPE_SPEC           16    152
+PACKAGE_0001/CHILD_0005_0201 429700  513 TYPE                84    764 0     34         220          136        DENSE32
+PACKAGE_0001/CHILD_0006_0202 430464  514 TYPE_SPEC           16   4916
+PACKAGE_0001/CHILD_0007_0201 435380  513 TYPE                84  46016 0     1225       4984         4900       DENSE32
+PACKAGE_0001/CHILD_0008_0202 481396  514 TYPE_SPEC           16     28
+PACKAGE_0001/CHILD_0009_0201 481424  513 TYPE                84    144 0     3          96           12         DENSE32
+PACKAGE_0001/CHILD_0010_0201 481568  513 TYPE                84    112 0     3          96           12         DENSE32
+PACKAGE_0001/CHILD_0011_0202 481680  514 TYPE_SPEC           16   2988
+PACKAGE_0001/CHILD_0012_0201 484668  513 TYPE                84  11360 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0013_0201 496028  513 TYPE                84   3104 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0014_0201 499132  513 TYPE                84   3200 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0015_0201 502332  513 TYPE                84   6624 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0016_0202 508956  514 TYPE_SPEC           16   3116
+PACKAGE_0001/CHILD_0017_0201 512072  513 TYPE                84  15584 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0018_0201 527656  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0019_0201 530856  513 TYPE                84   3472 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0020_0201 534328  513 TYPE                84   3216 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0021_0201 537544  513 TYPE                84   3296 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0022_0201 540840  513 TYPE                84   3248 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0023_0201 544088  513 TYPE                84   3376 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0024_0201 547464  513 TYPE                84   3312 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0025_0201 550776  513 TYPE                84   3280 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0026_0201 554056  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0027_0201 557256  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0028_0201 560456  513 TYPE                84   3488 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0029_0201 563944  513 TYPE                84   3216 0     775        3120         3036       DENS...
+PACKAGE_0001/CHILD_0030_0201 567160  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0031_0201 570360  513 TYPE                84   3328 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0032_0201 573688  513 TYPE                84   3280 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0033_0202 576968  514 TYPE_SPEC           16    924
+PACKAGE_0001/CHILD_0034_0201 577892  513 TYPE                84   3824 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0035_0201 581716  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0036_0201 582724  513 TYPE                84   1024 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0037_0201 583748  513 TYPE                84   1120 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0038_0201 584868  513 TYPE                84   1088 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0039_0201 585956  513 TYPE                84   1696 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0040_0201 587652  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0041_0201 588660  513 TYPE                84   1712 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0042_0201 590372  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0043_0201 591380  513 TYPE                84   1696 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0044_0201 593076  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0045_0201 594084  513 TYPE                84   1616 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0046_0201 595700  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0047_0201 596708  513 TYPE                84   1296 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0048_0201 598004  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0049_0201 599012  513 TYPE                84   1088 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0050_0202 600100  514 TYPE_SPEC           16   1996
+PACKAGE_0001/CHILD_0051_0201 602096  513 TYPE                84   9984 0     495        2064         1980       DENSE32
+PACKAGE_0001/CHILD_0052_0202 612080  514 TYPE_SPEC           16    284
+PACKAGE_0001/CHILD_0053_0201 612364  513 TYPE                84   1424 0     67         352          268        DENSE32
+PACKAGE_0001/CHILD_0054_0201 613788  513 TYPE                84    368 0     67         352          268        DENSE32
+PACKAGE_0001/CHILD_0055_0201 614156  513 TYPE                84    384 0     67         352          268        DENSE32
+PACKAGE_0001/CHILD_0056_0202 614540  514 TYPE_SPEC           16     88
+PACKAGE_0001/CHILD_0057_0201 614628  513 TYPE                84    444 0     18         156          72         DENSE32
+PACKAGE_0001/CHILD_0058_0202 615072  514 TYPE_SPEC           16    452
+PACKAGE_0001/CHILD_0059_0201 615524  513 TYPE                84   2248 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0060_0201 617772  513 TYPE                84    552 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0061_0201 618324  513 TYPE                84    552 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0062_0201 618876  513 TYPE                84    616 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0063_0201 619492  513 TYPE                84    552 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0064_0201 620044  513 TYPE                84    568 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0065_0202 620612  514 TYPE_SPEC           16     24
+PACKAGE_0001/CHILD_0066_0201 620636  513 TYPE                84    124 0     2          92           8          DENSE32
+PACKAGE_0001/CHILD_0067_0202 620760  514 TYPE_SPEC           16     20
+PACKAGE_0001/CHILD_0068_0201 620780  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0069_0201 620908  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0070_0201 621036  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0071_0201 621164  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0072_0201 621292  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0073_0201 621420  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0074_0201 621548  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0075_0201 621676  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0076_0201 621804  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0077_0201 621932  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0078_0201 622084  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0079_0201 622212  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0080_0201 622340  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0081_0201 622468  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0082_0201 622596  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0083_0201 622724  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0084_0201 622852  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0085_0201 622980  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0086_0201 623108  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0087_0201 623236  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0088_0201 623364  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0089_0201 623492  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0090_0201 623620  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0091_0201 623772  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0092_0201 623924  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0093_0201 624052  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0094_0201 624180  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0095_0201 624308  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0096_0201 624436  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0097_0201 624588  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0098_0201 624740  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0099_0201 624868  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0100_0201 624996  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0101_0201 625124  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0102_0201 625252  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0103_0201 625380  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0104_0201 625508  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0105_0201 625636  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0106_0201 625764  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0107_0201 625892  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0108_0201 626032  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0109_0201 626160  513 TYPE                84    176 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0110_0201 626336  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0111_0201 626464  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0112_0201 626604  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0113_0201 626732  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0114_0201 626860  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0115_0201 627000  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0116_0201 627140  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0117_0201 627268  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0118_0201 627396  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0119_0201 627524  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0120_0201 627664  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0121_0201 627816  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0122_0201 627944  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0123_0201 628072  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0124_0201 628200  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0125_0201 628328  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0126_0201 628456  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0127_0201 628608  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0128_0201 628736  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0129_0201 628864  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0130_0201 628992  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0131_0201 629144  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0132_0201 629272  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0133_0201 629412  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0134_0201 629540  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0135_0201 629692  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0136_0201 629820  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0137_0201 629948  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0138_0201 630076  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0139_0201 630204  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0140_0201 630332  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0141_0201 630460  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0142_0201 630588  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0143_0201 630716  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0144_0201 630844  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0145_0201 630972  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0146_0201 631100  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0147_0201 631228  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0148_0201 631356  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0149_0201 631484  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0150_0202 631612  514 TYPE_SPEC           16    696
+PACKAGE_0001/CHILD_0151_0201 632308  513 TYPE                84   3484 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0152_0201 635792  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0153_0201 638124  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0154_0201 640456  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0155_0201 642788  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0156_0201 645120  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0157_0201 647452  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0158_0201 649784  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0159_0201 652116  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0160_0201 654448  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0161_0201 656780  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0162_0201 659112  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0163_0201 661444  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0164_0201 663776  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0165_0201 666108  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0166_0201 668440  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0167_0201 670772  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0168_0201 673104  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0169_0201 675436  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0170_0201 677768  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0171_0201 680100  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0172_0201 682432  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0173_0201 684764  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0174_0201 687096  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0175_0201 689428  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0176_0201 691760  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0177_0201 694092  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0178_0201 696424  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0179_0201 698756  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0180_0201 701088  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0181_0201 703420  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0182_0201 705752  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0183_0201 708084  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0184_0201 710416  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0185_0201 712748  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0186_0201 715080  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0187_0201 717412  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0188_0201 719744  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0189_0201 722076  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0190_0201 724408  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0191_0201 726740  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0192_0201 729072  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0193_0201 731404  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0194_0201 733736  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0195_0201 736068  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0196_0201 738400  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0197_0201 740732  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0198_0201 743064  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0199_0201 745396  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0200_0201 747728  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0201_0201 750060  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0202_0201 752392  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0203_0201 754724  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0204_0201 757056  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0205_0201 759388  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0206_0201 761720  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0207_0201 764052  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0208_0201 766384  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0209_0201 768716  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0210_0201 771048  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0211_0201 772388  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0212_0201 774720  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0213_0201 777052  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0214_0201 779384  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0215_0201 781716  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0216_0201 784048  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0217_0201 786380  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0218_0201 788712  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0219_0201 791044  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0220_0201 793376  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0221_0201 795708  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0222_0201 798040  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0223_0201 800372  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0224_0201 802704  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0225_0201 805036  513 TYPE                84   1756 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0226_0201 806792  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0227_0201 808132  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0228_0201 810464  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0229_0201 812796  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0230_0201 814136  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0231_0201 816468  513 TYPE                84   2396 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0232_0201 818864  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0233_0201 820204  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0234_0201 822536  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0235_0201 824868  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0236_0201 827200  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0237_0201 828540  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0238_0202 830872  514 TYPE_SPEC           16   4428
+PACKAGE_0001/CHILD_0239_0201 835300  513 TYPE                84  74056 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0240_0201 909356  513 TYPE                84   4536 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0241_0201 913892  513 TYPE                84   4616 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0242_0201 918508  513 TYPE                84   5152 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0243_0201 923660  513 TYPE                84   4688 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0244_0201 928348  513 TYPE                84   4512 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0245_0201 932860  513 TYPE                84   4608 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0246_0201 937468  513 TYPE                84   5368 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0247_0201 942836  513 TYPE                84   6880 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0248_0201 949716  513 TYPE                84   4560 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0249_0201 954276  513 TYPE                84   4704 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0250_0201 958980  513 TYPE                84   6596 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0251_0201 965576  513 TYPE                84   7416 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0252_0201 972992  513 TYPE                84   4664 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0253_0201 977656  513 TYPE                84   4548 0     1103       4496         4412       DENSE32
+
+
+
+ESTRUTURA EXTRAIDA
+
+Key                          Offset Type Name        HeaderSize   Size Flags EntryCount EntriesStart IndexBytes IndexMo
+                                                                                                                de
+---                          ------ ---- ----        ----------   ---- ----- ---------- ------------ ---------- -------
+ROOT                              0    2 TABLE               12 982204
+ROOT/0000/0001                   12    1 STRING_POOL         28 245200
+PACKAGE_0001                 245212  512 PACKAGE            288 736992
+PACKAGE_0001/CHILD_0000_0001 245500    1 STRING_POOL         28    340
+PACKAGE_0001/CHILD_0001_0001 245840    1 STRING_POOL         28 182600
+PACKAGE_0001/CHILD_0002_0202 428440  514 TYPE_SPEC           16    184
+PACKAGE_0001/CHILD_0003_0201 428624  513 TYPE                84    924 0     42         252          168        DENSE32
+PACKAGE_0001/CHILD_0004_0202 429548  514 TYPE_SPEC           16    152
+PACKAGE_0001/CHILD_0005_0201 429700  513 TYPE                84    764 0     34         220          136        DENSE32
+PACKAGE_0001/CHILD_0006_0202 430464  514 TYPE_SPEC           16   4916
+PACKAGE_0001/CHILD_0007_0201 435380  513 TYPE                84  46016 0     1225       4984         4900       DENSE32
+PACKAGE_0001/CHILD_0008_0202 481396  514 TYPE_SPEC           16     28
+PACKAGE_0001/CHILD_0009_0201 481424  513 TYPE                84    144 0     3          96           12         DENSE32
+PACKAGE_0001/CHILD_0010_0201 481568  513 TYPE                84    112 0     3          96           12         DENSE32
+PACKAGE_0001/CHILD_0011_0202 481680  514 TYPE_SPEC           16   2988
+PACKAGE_0001/CHILD_0012_0201 484668  513 TYPE                84  11360 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0013_0201 496028  513 TYPE                84   3104 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0014_0201 499132  513 TYPE                84   3200 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0015_0201 502332  513 TYPE                84   6624 0     743        3056         2972       DENSE32
+PACKAGE_0001/CHILD_0016_0202 508956  514 TYPE_SPEC           16   3116
+PACKAGE_0001/CHILD_0017_0201 512072  513 TYPE                84  15584 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0018_0201 527656  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0019_0201 530856  513 TYPE                84   3472 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0020_0201 534328  513 TYPE                84   3216 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0021_0201 537544  513 TYPE                84   3296 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0022_0201 540840  513 TYPE                84   3248 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0023_0201 544088  513 TYPE                84   3376 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0024_0201 547464  513 TYPE                84   3312 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0025_0201 550776  513 TYPE                84   3280 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0026_0201 554056  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0027_0201 557256  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0028_0201 560456  513 TYPE                84   3488 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0029_0201 563944  513 TYPE                84   3216 0     775        3120         3036       DENS...
+PACKAGE_0001/CHILD_0030_0201 567160  513 TYPE                84   3200 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0031_0201 570360  513 TYPE                84   3328 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0032_0201 573688  513 TYPE                84   3280 0     775        3184         3100       DENSE32
+PACKAGE_0001/CHILD_0033_0202 576968  514 TYPE_SPEC           16    924
+PACKAGE_0001/CHILD_0034_0201 577892  513 TYPE                84   3824 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0035_0201 581716  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0036_0201 582724  513 TYPE                84   1024 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0037_0201 583748  513 TYPE                84   1120 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0038_0201 584868  513 TYPE                84   1088 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0039_0201 585956  513 TYPE                84   1696 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0040_0201 587652  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0041_0201 588660  513 TYPE                84   1712 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0042_0201 590372  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0043_0201 591380  513 TYPE                84   1696 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0044_0201 593076  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0045_0201 594084  513 TYPE                84   1616 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0046_0201 595700  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0047_0201 596708  513 TYPE                84   1296 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0048_0201 598004  513 TYPE                84   1008 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0049_0201 599012  513 TYPE                84   1088 0     227        992          908        DENSE32
+PACKAGE_0001/CHILD_0050_0202 600100  514 TYPE_SPEC           16   1996
+PACKAGE_0001/CHILD_0051_0201 602096  513 TYPE                84   9984 0     495        2064         1980       DENSE32
+PACKAGE_0001/CHILD_0052_0202 612080  514 TYPE_SPEC           16    284
+PACKAGE_0001/CHILD_0053_0201 612364  513 TYPE                84   1424 0     67         352          268        DENSE32
+PACKAGE_0001/CHILD_0054_0201 613788  513 TYPE                84    368 0     67         352          268        DENSE32
+PACKAGE_0001/CHILD_0055_0201 614156  513 TYPE                84    384 0     67         352          268        DENSE32
+PACKAGE_0001/CHILD_0056_0202 614540  514 TYPE_SPEC           16     88
+PACKAGE_0001/CHILD_0057_0201 614628  513 TYPE                84    444 0     18         156          72         DENSE32
+PACKAGE_0001/CHILD_0058_0202 615072  514 TYPE_SPEC           16    452
+PACKAGE_0001/CHILD_0059_0201 615524  513 TYPE                84   2248 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0060_0201 617772  513 TYPE                84    552 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0061_0201 618324  513 TYPE                84    552 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0062_0201 618876  513 TYPE                84    616 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0063_0201 619492  513 TYPE                84    552 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0064_0201 620044  513 TYPE                84    568 0     109        520          436        DENSE32
+PACKAGE_0001/CHILD_0065_0202 620612  514 TYPE_SPEC           16     24
+PACKAGE_0001/CHILD_0066_0201 620636  513 TYPE                84    124 0     2          92           8          DENSE32
+PACKAGE_0001/CHILD_0067_0202 620760  514 TYPE_SPEC           16     20
+PACKAGE_0001/CHILD_0068_0201 620780  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0069_0201 620908  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0070_0201 621036  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0071_0201 621164  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0072_0201 621292  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0073_0201 621420  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0074_0201 621548  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0075_0201 621676  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0076_0201 621804  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0077_0201 621932  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0078_0201 622084  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0079_0201 622212  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0080_0201 622340  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0081_0201 622468  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0082_0201 622596  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0083_0201 622724  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0084_0201 622852  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0085_0201 622980  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0086_0201 623108  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0087_0201 623236  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0088_0201 623364  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0089_0201 623492  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0090_0201 623620  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0091_0201 623772  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0092_0201 623924  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0093_0201 624052  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0094_0201 624180  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0095_0201 624308  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0096_0201 624436  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0097_0201 624588  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0098_0201 624740  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0099_0201 624868  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0100_0201 624996  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0101_0201 625124  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0102_0201 625252  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0103_0201 625380  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0104_0201 625508  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0105_0201 625636  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0106_0201 625764  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0107_0201 625892  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0108_0201 626032  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0109_0201 626160  513 TYPE                84    176 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0110_0201 626336  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0111_0201 626464  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0112_0201 626604  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0113_0201 626732  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0114_0201 626860  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0115_0201 627000  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0116_0201 627140  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0117_0201 627268  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0118_0201 627396  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0119_0201 627524  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0120_0201 627664  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0121_0201 627816  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0122_0201 627944  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0123_0201 628072  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0124_0201 628200  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0125_0201 628328  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0126_0201 628456  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0127_0201 628608  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0128_0201 628736  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0129_0201 628864  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0130_0201 628992  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0131_0201 629144  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0132_0201 629272  513 TYPE                84    140 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0133_0201 629412  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0134_0201 629540  513 TYPE                84    152 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0135_0201 629692  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0136_0201 629820  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0137_0201 629948  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0138_0201 630076  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0139_0201 630204  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0140_0201 630332  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0141_0201 630460  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0142_0201 630588  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0143_0201 630716  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0144_0201 630844  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0145_0201 630972  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0146_0201 631100  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0147_0201 631228  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0148_0201 631356  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0149_0201 631484  513 TYPE                84    128 0     1          88           4          DENSE32
+PACKAGE_0001/CHILD_0150_0202 631612  514 TYPE_SPEC           16    696
+PACKAGE_0001/CHILD_0151_0201 632308  513 TYPE                84   3484 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0152_0201 635792  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0153_0201 638124  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0154_0201 640456  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0155_0201 642788  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0156_0201 645120  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0157_0201 647452  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0158_0201 649784  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0159_0201 652116  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0160_0201 654448  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0161_0201 656780  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0162_0201 659112  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0163_0201 661444  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0164_0201 663776  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0165_0201 666108  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0166_0201 668440  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0167_0201 670772  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0168_0201 673104  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0169_0201 675436  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0170_0201 677768  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0171_0201 680100  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0172_0201 682432  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0173_0201 684764  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0174_0201 687096  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0175_0201 689428  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0176_0201 691760  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0177_0201 694092  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0178_0201 696424  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0179_0201 698756  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0180_0201 701088  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0181_0201 703420  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0182_0201 705752  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0183_0201 708084  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0184_0201 710416  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0185_0201 712748  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0186_0201 715080  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0187_0201 717412  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0188_0201 719744  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0189_0201 722076  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0190_0201 724408  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0191_0201 726740  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0192_0201 729072  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0193_0201 731404  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0194_0201 733736  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0195_0201 736068  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0196_0201 738400  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0197_0201 740732  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0198_0201 743064  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0199_0201 745396  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0200_0201 747728  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0201_0201 750060  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0202_0201 752392  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0203_0201 754724  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0204_0201 757056  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0205_0201 759388  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0206_0201 761720  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0207_0201 764052  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0208_0201 766384  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0209_0201 768716  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0210_0201 771048  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0211_0201 772388  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0212_0201 774720  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0213_0201 777052  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0214_0201 779384  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0215_0201 781716  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0216_0201 784048  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0217_0201 786380  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0218_0201 788712  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0219_0201 791044  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0220_0201 793376  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0221_0201 795708  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0222_0201 798040  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0223_0201 800372  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0224_0201 802704  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0225_0201 805036  513 TYPE                84   1756 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0226_0201 806792  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0227_0201 808132  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0228_0201 810464  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0229_0201 812796  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0230_0201 814136  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0231_0201 816468  513 TYPE                84   2396 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0232_0201 818864  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0233_0201 820204  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0234_0201 822536  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0235_0201 824868  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0236_0201 827200  513 TYPE                84   1340 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0237_0201 828540  513 TYPE                84   2332 0     170        764          680        DENSE32
+PACKAGE_0001/CHILD_0238_0202 830872  514 TYPE_SPEC           16   4428
+PACKAGE_0001/CHILD_0239_0201 835300  513 TYPE                84  74056 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0240_0201 909356  513 TYPE                84   4536 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0241_0201 913892  513 TYPE                84   4616 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0242_0201 918508  513 TYPE                84   5152 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0243_0201 923660  513 TYPE                84   4688 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0244_0201 928348  513 TYPE                84   4512 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0245_0201 932860  513 TYPE                84   4608 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0246_0201 937468  513 TYPE                84   5368 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0247_0201 942836  513 TYPE                84   6880 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0248_0201 949716  513 TYPE                84   4560 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0249_0201 954276  513 TYPE                84   4704 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0250_0201 958980  513 TYPE                84   6596 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0251_0201 965576  513 TYPE                84   7416 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0252_0201 972992  513 TYPE                84   4664 0     1103       4496         4412       DENSE32
+PACKAGE_0001/CHILD_0253_0201 977656  513 TYPE                84   4548 0     1103       4496         4412       DENSE32
+
+
+
+==============================================
+COMPARACAO ESTRUTURAL
+==============================================
+AUSENTE NO EXTRAIDO: ROOT ROOT/0000/0001 PACKAGE_0001 PACKAGE_0001/CHILD_0000_0001 PACKAGE_0001/CHILD_0001_0001 PACKAGE_0001/CHILD_0002_0202 PACKAGE_0001/CHILD_0003_0201 PACKAGE_0001/CHILD_0004_0202 PACKAGE_0001/CHILD_0005_0201 PACKAGE_0001/CHILD_0006_0202 PACKAGE_0001/CHILD_0007_0201 PACKAGE_0001/CHILD_0008_0202 PACKAGE_0001/CHILD_0009_0201 PACKAGE_0001/CHILD_0010_0201 PACKAGE_0001/CHILD_0011_0202 PACKAGE_0001/CHILD_0012_0201 PACKAGE_0001/CHILD_0013_0201 PACKAGE_0001/CHILD_0014_0201 PACKAGE_0001/CHILD_0015_0201 PACKAGE_0001/CHILD_0016_0202 PACKAGE_0001/CHILD_0017_0201 PACKAGE_0001/CHILD_0018_0201 PACKAGE_0001/CHILD_0019_0201 PACKAGE_0001/CHILD_0020_0201 PACKAGE_0001/CHILD_0021_0201 PACKAGE_0001/CHILD_0022_0201 PACKAGE_0001/CHILD_0023_0201 PACKAGE_0001/CHILD_0024_0201 PACKAGE_0001/CHILD_0025_0201 PACKAGE_0001/CHILD_0026_0201 PACKAGE_0001/CHILD_0027_0201 PACKAGE_0001/CHILD_0028_0201 PACKAGE_0001/CHILD_0029_0201 PACKAGE_0001/CHILD_0030_0201 PACKAGE_0001/CHILD_0031_0201 PACKAGE_0001/CHILD_0032_0201 PACKAGE_0001/CHILD_0033_0202 PACKAGE_0001/CHILD_0034_0201 PACKAGE_0001/CHILD_0035_0201 PACKAGE_0001/CHILD_0036_0201 PACKAGE_0001/CHILD_0037_0201 PACKAGE_0001/CHILD_0038_0201 PACKAGE_0001/CHILD_0039_0201 PACKAGE_0001/CHILD_0040_0201 PACKAGE_0001/CHILD_0041_0201 PACKAGE_0001/CHILD_0042_0201 PACKAGE_0001/CHILD_0043_0201 PACKAGE_0001/CHILD_0044_0201 PACKAGE_0001/CHILD_0045_0201 PACKAGE_0001/CHILD_0046_0201 PACKAGE_0001/CHILD_0047_0201 PACKAGE_0001/CHILD_0048_0201 PACKAGE_0001/CHILD_0049_0201 PACKAGE_0001/CHILD_0050_0202 PACKAGE_0001/CHILD_0051_0201 PACKAGE_0001/CHILD_0052_0202 PACKAGE_0001/CHILD_0053_0201 PACKAGE_0001/CHILD_0054_0201 PACKAGE_0001/CHILD_0055_0201 PACKAGE_0001/CHILD_0056_0202 PACKAGE_0001/CHILD_0057_0201 PACKAGE_0001/CHILD_0058_0202 PACKAGE_0001/CHILD_0059_0201 PACKAGE_0001/CHILD_0060_0201 PACKAGE_0001/CHILD_0061_0201 PACKAGE_0001/CHILD_0062_0201 PACKAGE_0001/CHILD_0063_0201 PACKAGE_0001/CHILD_0064_0201 PACKAGE_0001/CHILD_0065_0202 PACKAGE_0001/CHILD_0066_0201 PACKAGE_0001/CHILD_0067_0202 PACKAGE_0001/CHILD_0068_0201 PACKAGE_0001/CHILD_0069_0201 PACKAGE_0001/CHILD_0070_0201 PACKAGE_0001/CHILD_0071_0201 PACKAGE_0001/CHILD_0072_0201 PACKAGE_0001/CHILD_0073_0201 PACKAGE_0001/CHILD_0074_0201 PACKAGE_0001/CHILD_0075_0201 PACKAGE_0001/CHILD_0076_0201 PACKAGE_0001/CHILD_0077_0201 PACKAGE_0001/CHILD_0078_0201 PACKAGE_0001/CHILD_0079_0201 PACKAGE_0001/CHILD_0080_0201 PACKAGE_0001/CHILD_0081_0201 PACKAGE_0001/CHILD_0082_0201 PACKAGE_0001/CHILD_0083_0201 PACKAGE_0001/CHILD_0084_0201 PACKAGE_0001/CHILD_0085_0201 PACKAGE_0001/CHILD_0086_0201 PACKAGE_0001/CHILD_0087_0201 PACKAGE_0001/CHILD_0088_0201 PACKAGE_0001/CHILD_0089_0201 PACKAGE_0001/CHILD_0090_0201 PACKAGE_0001/CHILD_0091_0201 PACKAGE_0001/CHILD_0092_0201 PACKAGE_0001/CHILD_0093_0201 PACKAGE_0001/CHILD_0094_0201 PACKAGE_0001/CHILD_0095_0201 PACKAGE_0001/CHILD_0096_0201 PACKAGE_0001/CHILD_0097_0201 PACKAGE_0001/CHILD_0098_0201 PACKAGE_0001/CHILD_0099_0201 PACKAGE_0001/CHILD_0100_0201 PACKAGE_0001/CHILD_0101_0201 PACKAGE_0001/CHILD_0102_0201 PACKAGE_0001/CHILD_0103_0201 PACKAGE_0001/CHILD_0104_0201 PACKAGE_0001/CHILD_0105_0201 PACKAGE_0001/CHILD_0106_0201 PACKAGE_0001/CHILD_0107_0201 PACKAGE_0001/CHILD_0108_0201 PACKAGE_0001/CHILD_0109_0201 PACKAGE_0001/CHILD_0110_0201 PACKAGE_0001/CHILD_0111_0201 PACKAGE_0001/CHILD_0112_0201 PACKAGE_0001/CHILD_0113_0201 PACKAGE_0001/CHILD_0114_0201 PACKAGE_0001/CHILD_0115_0201 PACKAGE_0001/CHILD_0116_0201 PACKAGE_0001/CHILD_0117_0201 PACKAGE_0001/CHILD_0118_0201 PACKAGE_0001/CHILD_0119_0201 PACKAGE_0001/CHILD_0120_0201 PACKAGE_0001/CHILD_0121_0201 PACKAGE_0001/CHILD_0122_0201 PACKAGE_0001/CHILD_0123_0201 PACKAGE_0001/CHILD_0124_0201 PACKAGE_0001/CHILD_0125_0201 PACKAGE_0001/CHILD_0126_0201 PACKAGE_0001/CHILD_0127_0201 PACKAGE_0001/CHILD_0128_0201 PACKAGE_0001/CHILD_0129_0201 PACKAGE_0001/CHILD_0130_0201 PACKAGE_0001/CHILD_0131_0201 PACKAGE_0001/CHILD_0132_0201 PACKAGE_0001/CHILD_0133_0201 PACKAGE_0001/CHILD_0134_0201 PACKAGE_0001/CHILD_0135_0201 PACKAGE_0001/CHILD_0136_0201 PACKAGE_0001/CHILD_0137_0201 PACKAGE_0001/CHILD_0138_0201 PACKAGE_0001/CHILD_0139_0201 PACKAGE_0001/CHILD_0140_0201 PACKAGE_0001/CHILD_0141_0201 PACKAGE_0001/CHILD_0142_0201 PACKAGE_0001/CHILD_0143_0201 PACKAGE_0001/CHILD_0144_0201 PACKAGE_0001/CHILD_0145_0201 PACKAGE_0001/CHILD_0146_0201 PACKAGE_0001/CHILD_0147_0201 PACKAGE_0001/CHILD_0148_0201 PACKAGE_0001/CHILD_0149_0201 PACKAGE_0001/CHILD_0150_0202 PACKAGE_0001/CHILD_0151_0201 PACKAGE_0001/CHILD_0152_0201 PACKAGE_0001/CHILD_0153_0201 PACKAGE_0001/CHILD_0154_0201 PACKAGE_0001/CHILD_0155_0201 PACKAGE_0001/CHILD_0156_0201 PACKAGE_0001/CHILD_0157_0201 PACKAGE_0001/CHILD_0158_0201 PACKAGE_0001/CHILD_0159_0201 PACKAGE_0001/CHILD_0160_0201 PACKAGE_0001/CHILD_0161_0201 PACKAGE_0001/CHILD_0162_0201 PACKAGE_0001/CHILD_0163_0201 PACKAGE_0001/CHILD_0164_0201 PACKAGE_0001/CHILD_0165_0201 PACKAGE_0001/CHILD_0166_0201 PACKAGE_0001/CHILD_0167_0201 PACKAGE_0001/CHILD_0168_0201 PACKAGE_0001/CHILD_0169_0201 PACKAGE_0001/CHILD_0170_0201 PACKAGE_0001/CHILD_0171_0201 PACKAGE_0001/CHILD_0172_0201 PACKAGE_0001/CHILD_0173_0201 PACKAGE_0001/CHILD_0174_0201 PACKAGE_0001/CHILD_0175_0201 PACKAGE_0001/CHILD_0176_0201 PACKAGE_0001/CHILD_0177_0201 PACKAGE_0001/CHILD_0178_0201 PACKAGE_0001/CHILD_0179_0201 PACKAGE_0001/CHILD_0180_0201 PACKAGE_0001/CHILD_0181_0201 PACKAGE_0001/CHILD_0182_0201 PACKAGE_0001/CHILD_0183_0201 PACKAGE_0001/CHILD_0184_0201 PACKAGE_0001/CHILD_0185_0201 PACKAGE_0001/CHILD_0186_0201 PACKAGE_0001/CHILD_0187_0201 PACKAGE_0001/CHILD_0188_0201 PACKAGE_0001/CHILD_0189_0201 PACKAGE_0001/CHILD_0190_0201 PACKAGE_0001/CHILD_0191_0201 PACKAGE_0001/CHILD_0192_0201 PACKAGE_0001/CHILD_0193_0201 PACKAGE_0001/CHILD_0194_0201 PACKAGE_0001/CHILD_0195_0201 PACKAGE_0001/CHILD_0196_0201 PACKAGE_0001/CHILD_0197_0201 PACKAGE_0001/CHILD_0198_0201 PACKAGE_0001/CHILD_0199_0201 PACKAGE_0001/CHILD_0200_0201 PACKAGE_0001/CHILD_0201_0201 PACKAGE_0001/CHILD_0202_0201 PACKAGE_0001/CHILD_0203_0201 PACKAGE_0001/CHILD_0204_0201 PACKAGE_0001/CHILD_0205_0201 PACKAGE_0001/CHILD_0206_0201 PACKAGE_0001/CHILD_0207_0201 PACKAGE_0001/CHILD_0208_0201 PACKAGE_0001/CHILD_0209_0201 PACKAGE_0001/CHILD_0210_0201 PACKAGE_0001/CHILD_0211_0201 PACKAGE_0001/CHILD_0212_0201 PACKAGE_0001/CHILD_0213_0201 PACKAGE_0001/CHILD_0214_0201 PACKAGE_0001/CHILD_0215_0201 PACKAGE_0001/CHILD_0216_0201 PACKAGE_0001/CHILD_0217_0201 PACKAGE_0001/CHILD_0218_0201 PACKAGE_0001/CHILD_0219_0201 PACKAGE_0001/CHILD_0220_0201 PACKAGE_0001/CHILD_0221_0201 PACKAGE_0001/CHILD_0222_0201 PACKAGE_0001/CHILD_0223_0201 PACKAGE_0001/CHILD_0224_0201 PACKAGE_0001/CHILD_0225_0201 PACKAGE_0001/CHILD_0226_0201 PACKAGE_0001/CHILD_0227_0201 PACKAGE_0001/CHILD_0228_0201 PACKAGE_0001/CHILD_0229_0201 PACKAGE_0001/CHILD_0230_0201 PACKAGE_0001/CHILD_0231_0201 PACKAGE_0001/CHILD_0232_0201 PACKAGE_0001/CHILD_0233_0201 PACKAGE_0001/CHILD_0234_0201 PACKAGE_0001/CHILD_0235_0201 PACKAGE_0001/CHILD_0236_0201 PACKAGE_0001/CHILD_0237_0201 PACKAGE_0001/CHILD_0238_0202 PACKAGE_0001/CHILD_0239_0201 PACKAGE_0001/CHILD_0240_0201 PACKAGE_0001/CHILD_0241_0201 PACKAGE_0001/CHILD_0242_0201 PACKAGE_0001/CHILD_0243_0201 PACKAGE_0001/CHILD_0244_0201 PACKAGE_0001/CHILD_0245_0201 PACKAGE_0001/CHILD_0246_0201 PACKAGE_0001/CHILD_0247_0201 PACKAGE_0001/CHILD_0248_0201 PACKAGE_0001/CHILD_0249_0201 PACKAGE_0001/CHILD_0250_0201 PACKAGE_0001/CHILD_0251_0201 PACKAGE_0001/CHILD_0252_0201 PACKAGE_0001/CHILD_0253_0201
+
+==============================================
+DIFERENCAS GLOBAIS
+==============================================
+Total de bytes diferentes: 640
+Primeiras diferencas: A+0x86B65: DD -> FD | A+0x86B6E: FF -> FB | A+0x86B71: FF -> FE | A+0x86B9B: FB -> FF | A+0x86BBC: DF -> FF | A+0x86BEE: BF -> FF | A+0x86C50: FF -> FD | A+0x86CD9: FF -> DF | A+0x86CE1: FF -> FE | A+0x86D79: FD -> FF | A+0x86D9E: FF -> 7F | A+0x86DD4: FD -> FF | A+0x86E1B: BF -> FF | A+0x86E76: FF -> EF | A+0x86EA1: FF -> FE | A+0x876E8: FF -> EF | A+0x876EC: FF -> EF | A+0x8773A: DF -> FF | A+0x87746: FF -> FE | A+0x87886: BF -> FF
+
+==============================================
+RESUMO
+==============================================
+Chunks originais: 1
+Chunks extraidos: 1
+Chunks comparados: 0
+Chunks ausentes: 1
+Hashes identicos: False
+
+FASE 26.3 CONCLUIDA.
+Nenhum APK foi modificado.
+Nenhum comando foi enviado ao projetor.
+**********************
+Fim da transcrição do Windows PowerShell
+Hora de término: 20261215183215
+**********************
