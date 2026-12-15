@@ -1,0 +1,136 @@
+HG.PROJETOR - FASE 13 
+AUDITORIA DE COMPATIBILIDADE 
+SOMENTE LEITURA 
+Data: 15/12/2026 17:09:07,41 
+ 
+===== DISPOSITIVO ===== 
+t950s_be311
+13
+33
+armeabi-v7a
+ 
+===== PACOTES DO FABRICANTE ===== 
+package:com.jixin.music
+package:com.google.android.tvlauncher
+package:com.jixin.wifi
+package:com.jixin.guide
+package:com.jixin.settings5
+package:com.jixin.netflix
+package:com.jixin.factorytest
+package:com.jixin.screensaver2
+package:com.jixin.btspeaker
+package:com.jixin.service2
+package:com.jixin.filebrowser
+package:com.jixin.dispatcher
+package:com.jixin.screensaver
+package:com.jixin.appstore2
+package:com.jixin.launcher2
+package:com.jixin.analytics
+package:com.jixin.ota
+ 
+===== TESTE DE ATALHOS ===== 
+ 
+--- android.settings.SETTINGS --- 
+1 activities found:
+  Activity #0:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.jixin.settings5/.SettingsActivity
+ 
+--- android.settings.SOURCE --- 
+No activities found
+ 
+--- android.settings.WIFI_SETTINGS --- 
+1 activities found:
+  Activity #0:
+    priority=100 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.tv.settings/.connectivity.NetworkActivity
+ 
+--- android.settings.BLUETOOTH_SETTINGS --- 
+No activities found
+ 
+--- android.settings.DATE_SETTINGS --- 
+1 activities found:
+  Activity #0:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.tv.settings/.system.DateTimeActivity
+ 
+--- android.settings.SOUND_SETTINGS --- 
+2 activities found:
+  Activity #0:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.tv.settings/.device.displaysound.DisplaySoundActivity
+  Activity #1:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.droidlogic.tv.settings/.SoundActivity
+ 
+--- android.settings.PROJECTION --- 
+No activities found
+ 
+--- android.intent.action.FOUR_POINT --- 
+No activities found
+ 
+--- android.intent.action.Scale --- 
+No activities found
+ 
+--- android.settings.OTHER_SETTINGS --- 
+No activities found
+ 
+--- com.zhiying.AUTO_FOCUS --- 
+No activities found
+ 
+===== HDMI SSTAR ===== 
+No activities found
+ 
+===== ARMAZENAMENTO ===== 
+Filesystem            Size Used Avail Use% Mounted on
+/dev/block/mmcblk0p31 4.5G 1.1G  3.2G  28% /storage/emulated/0/Android/obb
+ 
+===== MEMORIA ===== 
+MemTotal:         981536 kB
+MemFree:          133196 kB
+MemAvailable:     410596 kB
+Buffers:          176212 kB
+Cached:           145184 kB
+SwapCached:         6808 kB
+Active:           137860 kB
+Inactive:         329976 kB
+Active(anon):      71832 kB
+Inactive(anon):    79984 kB
+Active(file):      66028 kB
+Inactive(file):   249992 kB
+Unevictable:        2944 kB
+Mlocked:            2944 kB
+HighTotal:        258048 kB
+HighFree:          64076 kB
+LowTotal:         723488 kB
+LowFree:           69120 kB
+SwapTotal:        606008 kB
+SwapFree:         252924 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:        149176 kB
+Mapped:           119976 kB
+Shmem:              3172 kB
+KReclaimable:      24372 kB
+Slab:              74620 kB
+SReclaimable:      24372 kB
+SUnreclaim:        50248 kB
+KernelStack:       10136 kB
+PageTables:        21288 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     1096776 kB
+Committed_AS:   13716188 kB
+VmallocTotal:     245760 kB
+VmallocUsed:       28336 kB
+VmallocChunk:          0 kB
+Percpu:             3504 kB
+CmaTotal:         307200 kB
+CmaFree:          101948 kB
+DriverCma:         49644 kB
+VmapStack:          5072 kB
+VmapFault:             8 kB
+VmapPfault:            0 kB
+ 
+===== FIM DA AUDITORIA ===== 
