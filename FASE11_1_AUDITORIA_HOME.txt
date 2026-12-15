@@ -1,0 +1,1769 @@
+========================================== 
+HG.PROJETOR - FASE 11.1 
+AUDITORIA HOME E LAUNCHERS - SOMENTE LEITURA 
+========================================== 
+ 
+[1] HOME PADRAO RESOLVIDO 
+priority=2 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.google.android.tvlauncher/.MainActivity
+ 
+[2] ATIVIDADES HOME DISPONIVEIS 
+1 activities found:
+  Activity #0:
+    priority=2 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    ActivityInfo:
+      name=com.google.android.tvlauncher.MainActivity
+      packageName=com.google.android.tvlauncher
+      enabled=true exported=true directBootAware=false
+      taskAffinity=.TvLauncher targetActivity=null persistableMode=PERSIST_ROOT_ONLY
+      launchMode=LAUNCH_SINGLE_TASK flags=0x14230 privateFlags=0x2 theme=0x0
+      screenOrientation=0 configChanges=0x13 softInputMode=0x0
+      lockTaskLaunchMode=LOCK_TASK_LAUNCH_MODE_DEFAULT
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      knownActivityEmbeddingCerts={}
+      ApplicationInfo:
+        name=com.google.android.tvlauncher.application.TvLauncherApplication
+        packageName=com.google.android.tvlauncher
+        labelRes=0x7f130055 nonLocalizedLabel=null icon=0x7f100000 banner=0x7f08024e
+        className=com.google.android.tvlauncher.application.TvLauncherApplication
+        processName=com.google.android.tvlauncher
+        taskAffinity=com.google.android.tvlauncher
+        uid=10039 flags=0x38c83ec5 privateFlags=0x8c081118 theme=0x7f140010
+        requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+        sourceDir=/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/base.apk
+        splitSourceDirs=[/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/split_config.hdpi.apk, /data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/split_config.pt.apk]
+        resourceDirs=[]
+        overlayPaths=[/data/resource-cache/com.android.systemui-neutral-ckFy.frro, /data/resource-cache/com.android.systemui-accent-75aH.frro]
+        seinfo=default:privapp:targetSdkVersion=36
+        seinfoUser=:complete
+        dataDir=/data/user/0/com.google.android.tvlauncher
+        deviceProtectedDataDir=/data/user_de/0/com.google.android.tvlauncher
+        credentialProtectedDataDir=/data/user/0/com.google.android.tvlauncher
+        splitClassLoaderNames=[null, null]
+        enabled=true minSdkVersion=32 targetSdkVersion=36 versionCode=1010944416 targetSandboxVersion=1
+        supportsRtl=true
+        fullBackupContent=true
+        crossProfile=false
+        category=7
+        HiddenApiEnforcementPolicy=2
+        usesNonSdkApi=false
+        allowsPlaybackCapture=true
+        nativeHeapZeroInitialized=0
+        enableOnBackInvokedCallback=false
+        createTimestamp=9442550
+        knownActivityEmbeddingCerts={}
+ 
+[3] HOME ACTIVITIES DO PACKAGE MANAGER 
+Unknown command: get-home-activities
+ 
+[4] GOOGLE TV LAUNCHER 
+Activity Resolver Table:
+  Schemes:
+      http:
+        5efee05 com.google.android.tvlauncher/.features.tutorial.TutorialActivity filter e8c0e5a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /tutorial}"
+        c866581 com.google.android.tvlauncher/.shop.library.LibraryPageActivity filter aecb626
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /library}"
+      https:
+        5efee05 com.google.android.tvlauncher/.features.tutorial.TutorialActivity filter e8c0e5a
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /tutorial}"
+        c866581 com.google.android.tvlauncher/.shop.library.LibraryPageActivity filter aecb626
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /library}"
+
+  Non-Data Actions:
+      com.android.tv.applink.action.REMOVE_APP_LINK:
+        8b33649 com.google.android.tvlauncher/.appsview.RemoveAppLinkActivity filter 44e8b4e
+          Action: "com.android.tv.applink.action.REMOVE_APP_LINK"
+          Category: "android.intent.category.DEFAULT"
+          mPriority=999, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      com.android.tv.action.VIEW_LICENSES:
+        ed4d611 com.google.android.tvlauncher/.settings.OpenSourceActivity filter bfe8376
+          Action: "com.android.tv.action.VIEW_LICENSES"
+          Category: "android.intent.category.DEFAULT"
+      com.google.android.tvlauncher.useraccounts.accountselector.view.ACCOUNT_SELECTOR:
+        dad5267 com.google.android.tvlauncher/.useraccounts.accountselector.view.AccountSelectorActivity filter 491a814
+          Action: "com.google.android.tvlauncher.useraccounts.accountselector.view.ACCOUNT_SELECTOR"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        7457595 com.google.android.tvlauncher/.MainActivity filter 8a4a6aa
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.MONKEY"
+          mPriority=2, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      com.android.tv.applink.action.ADD_APP_LINK:
+        d7f1a13 com.google.android.tvlauncher/.appsview.AddAppLinkActivity filter 6c21450
+          Action: "com.android.tv.applink.action.ADD_APP_LINK"
+          Category: "android.intent.category.DEFAULT"
+          mPriority=999, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      com.android.tv.action.VIEW_INPUTS:
+        b1fc24d com.google.android.tvlauncher/.inputs.InputsPanelActivity filter e476102
+          Action: "com.android.tv.action.VIEW_INPUTS"
+          Category: "android.intent.category.DEFAULT"
+      com.google.android.tvlauncher.intent.action.LAUNCH_BOOT_HELPER_EMPTY_ACTIVITY:
+        19db88b com.google.android.tvlauncher/.BootHelperEmptyActivity filter 4e41d68
+          Action: "com.google.android.tvlauncher.intent.action.LAUNCH_BOOT_HELPER_EMPTY_ACTIVITY"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.ALL_APPS:
+        37446f com.google.android.tvlauncher/.appsview.AppsViewActivity filter b3c257c
+          Action: "android.intent.action.ALL_APPS"
+          Category: "android.intent.category.DEFAULT"
+      com.google.android.leanbacklauncher.SETTINGS:
+        ab01d77 com.google.android.tvlauncher/.settings.HomeScreenSettingsActivity filter 700fde4
+          Action: "com.google.android.leanbacklauncher.SETTINGS"
+          Action: "com.google.android.tvlauncher.SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      com.google.android.tvlauncher.SETTINGS:
+        ab01d77 com.google.android.tvlauncher/.settings.HomeScreenSettingsActivity filter 700fde4
+          Action: "com.google.android.leanbacklauncher.SETTINGS"
+          Action: "com.google.android.tvlauncher.SETTINGS"
+          Category: "android.intent.category.DEFAULT"
+      com.android.tvlauncher.NOTIFICATIONS:
+        a5ef29b com.google.android.tvlauncher/.notifications.NotificationsSidePanelActivity filter 73ab638
+          Action: "com.android.tvlauncher.NOTIFICATIONS"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Schemes:
+      package:
+        6b2d8bd com.google.android.tvlauncher/.appsview.data.MarketUpdateReceiver filter 75e0eb2
+          Action: "com.android.launcher.action.ACTION_PACKAGE_ENQUEUED"
+          Action: "com.android.launcher.action.ACTION_PACKAGE_DOWNLOADING"
+          Action: "com.android.launcher.action.ACTION_PACKAGE_INSTALLING"
+          Action: "com.android.launcher.action.ACTION_PACKAGE_DEQUEUED"
+          Scheme: "package"
+        b32ae03 com.google.android.tvlauncher/.pageframework.broadcastreceivers.PackageInstallReceiver filter eeb3180
+          Action: "com.android.launcher.action.ACTION_PACKAGE_ENQUEUED"
+          Action: "com.android.launcher.action.ACTION_PACKAGE_DOWNLOADING"
+          Action: "com.android.launcher.action.ACTION_PACKAGE_INSTALLING"
+          Action: "com.android.launcher.action.ACTION_PACKAGE_DEQUEUED"
+          Scheme: "package"
+      tv:
+        9d1da7b com.google.android.tvlauncher/.TvContentIntentReceiver filter a793e44
+          Action: "com.google.android.tvlauncher.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "tv"
+      http:
+        9d1da7b com.google.android.tvlauncher/.TvContentIntentReceiver filter 32b0f1
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "http"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /freeplay}"
+      https:
+        9d1da7b com.google.android.tvlauncher/.TvContentIntentReceiver filter 50db098
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /freeplay}"
+        9d1da7b com.google.android.tvlauncher/.TvContentIntentReceiver filter 2e4f4d6
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /shop}"
+        9d1da7b com.google.android.tvlauncher/.TvContentIntentReceiver filter 199a357
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "https"
+          Authority: "tv.google.com": -1
+          Path: "PatternMatcher{PREFIX: /entity}"
+
+  Non-Data Actions:
+      android.accounts.action.ACCOUNT_REMOVED:
+        90a586b com.google.android.tvlauncher/com.google.android.libraries.phenotype.client.stable.AccountRemovedBroadcastReceiver filter e1a6fc8
+          Action: "android.accounts.action.ACCOUNT_REMOVED"
+      com.google.android.tvlauncher.intent.action.TV_INPUT_INFO_CHANGED:
+        3216275 com.google.android.tvlauncher/.application.boot.LastActiveInputReceiver filter cb4c20a
+          Action: "com.google.android.tvlauncher.intent.action.TV_INPUT_INFO_CHANGED"
+      android.accounts.LOGIN_ACCOUNTS_CHANGED:
+        fab1df3 com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.entrypoints.accountchanged.AccountChangedReceiver filter bedfab0
+          Action: "android.accounts.LOGIN_ACCOUNTS_CHANGED"
+      com.google.android.tvlauncher.features.tutorial.action.DISMISS_NOTIFICATION:
+        c3943b9 com.google.android.tvlauncher/.features.tutorial.TutorialNotificationReceiver filter 11a63fe
+          Action: "com.google.android.tvlauncher.features.tutorial.action.DISMISS_NOTIFICATION"
+          Action: "com.google.android.tvlauncher.home.discover.tutorial.action.DISMISS_NOTIFICATION"
+      com.google.android.libraries.appdoctor.ACTION_TELE_DOCTOR_FIX:
+        3306b2d com.google.android.tvlauncher/com.google.android.libraries.appdoctor.AppDoctorReceiver filter e138862
+          Action: "com.google.android.libraries.appdoctor.ACTION_TELE_DOCTOR_FIX"
+      com.google.android.tvlauncher.home.action.DISMISS_ADS_NOTIFICATION:
+        728275f com.google.android.tvlauncher/.home.AdsPersonalizationAwarenessNotificationReceiver filter a91e5ac
+          Action: "com.google.android.tvlauncher.home.action.DISMISS_ADS_NOTIFICATION"
+      android.intent.action.LOCALE_CHANGED:
+        ad58d29 com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.entrypoints.localechanged.LocaleChangedReceiver filter 4a5c8ae
+          Action: "android.intent.action.LOCALE_CHANGED"
+      com.google.android.c2dm.intent.RECEIVE:
+        e741047 com.google.android.tvlauncher/com.google.firebase.iid.FirebaseInstanceIdReceiver filter 24ac074
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+      android.intent.action.BOOT_COMPLETED:
+        24fa64f com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.entrypoints.restart.RestartReceiver filter b011dc
+          Action: "android.intent.action.BOOT_COMPLETED"
+        e2f799d com.google.android.tvlauncher/androidx.work.impl.background.systemalarm.RescheduleReceiver filter db2ce12
+          Action: "android.intent.action.BOOT_COMPLETED"
+      com.google.android.tvlauncher.home.discover.tutorial.action.DISMISS_NOTIFICATION:
+        c3943b9 com.google.android.tvlauncher/.features.tutorial.TutorialNotificationReceiver filter 11a63fe
+          Action: "com.google.android.tvlauncher.features.tutorial.action.DISMISS_NOTIFICATION"
+          Action: "com.google.android.tvlauncher.home.discover.tutorial.action.DISMISS_NOTIFICATION"
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        3d769e3 com.google.android.tvlauncher/androidx.work.impl.diagnostics.DiagnosticsReceiver filter d8d6fe0
+          Action: "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      android.intent.action.MY_PACKAGE_REPLACED:
+        c90d2e5 com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.entrypoints.update.UpdateReceiver filter c09c1ba
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      com.google.android.gms.phenotype.UPDATE:
+        c00b861 com.google.android.tvlauncher/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver filter 823f86
+          Action: "com.google.android.gms.phenotype.UPDATE"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.google.android.build.data.Properties:
+        716325b com.google.android.tvlauncher/com.google.android.build.data.PropertiesServiceHolder filter 52d5af8
+          Action: "com.google.android.build.data.Properties"
+      com.google.firebase.MESSAGING_EVENT:
+        a8cc13f com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.entrypoints.firebase.FirebaseMessagingServiceImpl filter 689aa0c
+          Action: "com.google.firebase.MESSAGING_EVENT"
+        bb53f55 com.google.android.tvlauncher/com.google.firebase.messaging.FirebaseMessagingService filter 6360d6a
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-500, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService:
+        48f1299 com.google.android.tvlauncher/com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService filter 3ebb95e
+          Action: "com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.google.android.tvlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (2b49a73):
+    sourcePackage=com.google.android.tvlauncher
+    uid=10039 gids=[] type=0 prot=signature
+    perm=PermissionInfo{8ca9a69 com.google.android.tvlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+
+Registered ContentProviders:
+  com.google.android.tvlauncher/androidx.startup.InitializationProvider:
+    Provider{7bcdb02 com.google.android.tvlauncher/androidx.startup.InitializationProvider}
+  com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.media.GnpFileProvider:
+    Provider{a4b2f1 com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.media.GnpFileProvider}
+  com.google.android.tvlauncher/.contentprovider.WatsonKatnissConfigContentProvider:
+    Provider{5f73a61 com.google.android.tvlauncher/.contentprovider.WatsonKatnissConfigContentProvider}
+
+ContentProvider Authorities:
+  [com.google.android.tvlauncher.androidx-startup]:
+    Provider{7bcdb02 com.google.android.tvlauncher/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{5e6fd30 com.google.android.tvlauncher}
+  [com.google.android.tvlauncher.contentprovider.WatsonKatnissConfigContentProvider]:
+    Provider{5f73a61 com.google.android.tvlauncher/.contentprovider.WatsonKatnissConfigContentProvider}
+      applicationInfo=ApplicationInfo{79e9da9 com.google.android.tvlauncher}
+  [com.google.android.tvlauncher.chime_sdk_file_provider]:
+    Provider{a4b2f1 com.google.android.tvlauncher/com.google.android.libraries.notifications.platform.media.GnpFileProvider}
+      applicationInfo=ApplicationInfo{c48cf2e com.google.android.tvlauncher}
+
+Key Set Manager:
+  [com.google.android.tvlauncher]
+      Signing KeySets: 11
+
+Packages:
+  Package [com.google.android.tvlauncher] (c453643):
+    userId=10039
+    pkg=Package{ad2b4c0 com.google.android.tvlauncher}
+    codePath=/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==
+    resourcePath=/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==
+    legacyNativeLibraryDir=/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/lib
+    extractNativeLibs=true
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1010944416 minSdk=32 targetSdk=36
+    minExtensionVersions=[]
+    versionName=7.8.9-1024466822-f
+    usesNonSdkApi=false
+    splits=[base, config.hdpi, config.pt]
+    apkSigningVersion=3
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[com.google.android.apps.chrome]
+    queriesIntents=[Intent { act=android.intent.action.VIEW dat=https:/... }, Intent { act=android.intent.action.VIEW dat=http:/... }, Intent { act=com.android.vending.billing.InAppBillingService.BIND }, Intent { act=com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND }, Intent { act=androidx.window.extensions.layout.EngagementModeService }]
+    dataDir=/data/user/0/com.google.android.tvlauncher
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      android.ext.adservices
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2026-12-09 21:51:34
+    lastUpdateTime=2026-12-09 21:51:35
+    installerPackageName=com.android.vending
+    packageSource=0
+    signatures=PackageSignatures{b49a5f9 version:3, signatures:[e8a2cca3], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ]
+    declared permissions:
+      com.google.android.tvlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      com.google.android.tvlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.MEDIA_CONTENT_CONTROL
+      com.android.providers.tv.permission.ACCESS_ALL_EPG_DATA
+      com.android.providers.tv.permission.WRITE_EPG_DATA
+      com.android.providers.tv.permission.READ_EPG_DATA
+      android.permission.INTERNET
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.NOTIFY_TV_INPUTS
+      android.permission.QUERY_ALL_PACKAGES
+      com.google.android.providers.gsf.permission.READ_GSERVICES
+      android.permission.BIND_APPWIDGET
+      android.permission.CHANGE_HDMI_CEC_ACTIVE_SOURCE
+      android.permission.READ_CONTENT_RATING_SYSTEMS
+      android.permission.GET_PACKAGE_SIZE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.SET_WALLPAPER_HINTS
+      android.permission.SET_WALLPAPER
+      com.google.android.assistant.READ_HOTWORD_STATE
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.WAKE_LOCK
+      com.google.android.c2dm.permission.RECEIVE
+      com.google.android.gms.permission.AD_ID
+      android.permission.POST_NOTIFICATIONS
+    install permissions:
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.android.providers.tv.permission.READ_EPG_DATA: granted=true
+      android.permission.INTERNET: granted=true
+      com.android.providers.tv.permission.WRITE_EPG_DATA: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.BIND_APPWIDGET: granted=true
+      com.android.providers.tv.permission.ACCESS_ALL_EPG_DATA: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.CHANGE_HDMI_CEC_ACTIVE_SOURCE: granted=true
+      android.permission.NOTIFY_TV_INPUTS: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.READ_CONTENT_RATING_SYSTEMS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      com.google.android.tvlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      com.google.android.gms.permission.AD_ID: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+    User 0: ceDataInode=916 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2008-12-31 22:00:00
+      uninstallReason=0
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-ckFy.frro
+        /data/resource-cache/com.android.systemui-accent-75aH.frro
+      gids=[3003]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED]
+      enabledComponents:
+        androidx.work.impl.background.systemalarm.RescheduleReceiver
+
+Hidden system packages:
+  Package [com.google.android.tvlauncher] (f81c770):
+    userId=10039
+    pkg=Package{5a63ae9 com.google.android.tvlauncher}
+    codePath=/product/priv-app/product_priv-app_TVLauncher
+    resourcePath=/product/priv-app/product_priv-app_TVLauncher
+    legacyNativeLibraryDir=/product/priv-app/product_priv-app_TVLauncher/lib
+    extractNativeLibs=true
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1010908017 minSdk=26 targetSdk=31
+    minExtensionVersions=[]
+    versionName=4.0.7-468625011-f
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=0
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVILEGED PRODUCT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    dataDir=/data/user/0/com.google.android.tvlauncher
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2008-12-31 22:00:00
+    lastUpdateTime=1969-12-31 20:59:59
+    packageSource=0
+    signatures=PackageSignatures{6f0436e version:0, signatures:[], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    requested permissions:
+      android.permission.MEDIA_CONTENT_CONTROL
+      com.android.providers.tv.permission.ACCESS_ALL_EPG_DATA
+      com.android.providers.tv.permission.WRITE_EPG_DATA
+      com.android.providers.tv.permission.READ_EPG_DATA
+      android.permission.INTERNET
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.NOTIFY_TV_INPUTS
+      android.permission.QUERY_ALL_PACKAGES
+      com.google.android.providers.gsf.permission.READ_GSERVICES
+      android.permission.BIND_APPWIDGET
+      android.permission.CHANGE_HDMI_CEC_ACTIVE_SOURCE
+      android.permission.READ_CONTENT_RATING_SYSTEMS
+      android.permission.GET_PACKAGE_SIZE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.SET_WALLPAPER_HINTS
+      android.permission.SET_WALLPAPER
+      com.google.android.assistant.READ_HOTWORD_STATE
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.WAKE_LOCK
+      com.google.android.c2dm.permission.RECEIVE
+      com.google.android.gms.permission.AD_ID
+      android.permission.POST_NOTIFICATIONS
+    install permissions:
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      com.google.android.providers.gsf.permission.READ_GSERVICES: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.android.providers.tv.permission.READ_EPG_DATA: granted=true
+      android.permission.INTERNET: granted=true
+      com.android.providers.tv.permission.WRITE_EPG_DATA: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.BIND_APPWIDGET: granted=true
+      com.android.providers.tv.permission.ACCESS_ALL_EPG_DATA: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.CHANGE_HDMI_CEC_ACTIVE_SOURCE: granted=true
+      android.permission.NOTIFY_TV_INPUTS: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.READ_CONTENT_RATING_SYSTEMS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      com.google.android.tvlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      com.google.android.gms.permission.AD_ID: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+    User 0: ceDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=1969-12-31 20:59:59
+      uninstallReason=0
+      gids=[3003]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED]
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.tvlauncher:
+      com.esaba.downloader
+  queryable via interaction:
+    User 0:
+      [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]:
+        com.google.android.tvlauncher
+      com.android.providers.tv:
+        com.google.android.tvlauncher
+      org.liskovsoft.androidtv.rukeyboard:
+        com.google.android.tvlauncher
+      com.google.android.tvrecommendations:
+        com.google.android.tvlauncher
+      [com.google.android.gsf,com.google.android.gms]:
+        com.google.android.tvlauncher
+      com.android.systemui:
+        com.google.android.tvlauncher
+      android.ext.services:
+        com.google.android.tvlauncher
+  queryable via uses-library:
+
+Dexopt state:
+  [com.google.android.tvlauncher]
+    path: /data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/base.apk
+      arm: [status=speed-profile] [reason=install-dm]
+  BgDexopt state:
+    enabled:true
+    mDexOptThread:null
+    mDexOptCancellingThread:null
+    mFinishedPostBootUpdate:true
+    mLastExecutionStatus:0
+    mLastExecutionStartTimeMs:3551373
+    mLastExecutionDurationIncludingSleepMs:13298
+    mLastExecutionStartUptimeMs:3551373
+    mLastExecutionDurationMs:13298
+    now:9442807
+    mLastCancelledPackages:
+    mFailedPackageNamesPrimary:
+    mFailedPackageNamesSecondary:
+
+Compiler stats:
+  [com.google.android.tvlauncher]
+     base.apk - 14833
+ 
+[5] LAUNCHER JIXIN 
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        f97b0e1 com.jixin.launcher2/com.jixin.launcher.MainActivity filter a810e06
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.MONKEY"
+          Category: "android.intent.category.LEANBACK_LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        9dcfcc7 com.jixin.launcher2/androidx.profileinstaller.ProfileInstallReceiver filter 7100492
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        9dcfcc7 com.jixin.launcher2/androidx.profileinstaller.ProfileInstallReceiver filter 10672f4
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        9dcfcc7 com.jixin.launcher2/androidx.profileinstaller.ProfileInstallReceiver filter 37d7a1d
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        9dcfcc7 com.jixin.launcher2/androidx.profileinstaller.ProfileInstallReceiver filter e229e63
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Preferred Activities User 0:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        d83bc9a com.jixin.launcher2/com.jixin.launcher.MainActivity
+         mMatch=0x100000 mAlways=true
+          Selected from:
+            com.google.android.tvlauncher/.MainActivity
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.DEFAULT"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.jixin.launcher2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (176bc5c):
+    sourcePackage=com.jixin.launcher2
+    uid=1000 gids=[] type=0 prot=signature
+    perm=PermissionInfo{667b5f6 com.jixin.launcher2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+
+Registered ContentProviders:
+  com.jixin.launcher2/androidx.startup.InitializationProvider:
+    Provider{d9f8c7b com.jixin.launcher2/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.jixin.launcher2.androidx-startup]:
+    Provider{d9f8c7b com.jixin.launcher2/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{81a6b65 com.jixin.launcher2}
+
+Key Set Manager:
+  [com.jixin.launcher2]
+      Signing KeySets: 6
+
+Packages:
+  Package [com.jixin.launcher2] (f6089f3):
+    userId=1000
+    sharedUser=SharedUserSetting{efca8bc android.uid.system/1000}
+    pkg=Package{2b2180 com.jixin.launcher2}
+    codePath=/system/app/jlauncher2
+    resourcePath=/system/app/jlauncher2
+    legacyNativeLibraryDir=/system/app/jlauncher2/lib
+    extractNativeLibs=false
+    primaryCpuAbi=armeabi-v7a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=28 targetSdk=34
+    minExtensionVersions=[]
+    versionName=2025.05.09.17.37.23
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVILEGED PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    dataDir=/data/user/0/com.jixin.launcher2
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2008-12-31 22:00:00
+    lastUpdateTime=2008-12-31 22:00:00
+    packageSource=0
+    signatures=PackageSignatures{f9273b9 version:3, signatures:[ba396446], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    declared permissions:
+      com.jixin.launcher2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_MEDIA_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.INTERNET
+      android.permission.INTERACT_ACROSS_USERS_FULL
+      android.permission.TYPE_APPLICATION_OVERLAY
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.DELETE_CACHE_FILES
+      android.permission.ACCESS_CACHE_FILESYSTEM
+      android.permission.DELETE_PACKAGES
+      android.permission.REBOOT
+      android.permission.RECOVERY
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.LOCAL_MAC_ADDRESS
+      android.permission.MEDIA_CONTENT_CONTROL
+      android.permission.INTERACT_ACROSS_USERS
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.BLUETOOTH
+      com.jixin.launcher2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      com.jixin.screensaver2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.ACCESS_CACHE_FILESYSTEM: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.RECOVERY: granted=true
+      com.jixin.analytics.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.android.keychain.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.BIND_ATTENTION_SERVICE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.MANAGE_EXTERNAL_STORAGE: granted=true
+      com.jixin.guide.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MODIFY_AUDIO_ROUTING: granted=true
+      com.android.tv.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.USE_RESERVED_DISK: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.jixin.filebrowser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.BIND_ROTATION_RESOLVER_SERVICE: granted=true
+      com.jixin.launcher2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.droidlogic.tv.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.MANAGE_DYNAMIC_SYSTEM: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      com.jixin.screensaver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.SET_ANIMATION_SCALE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.ACCESS_CONTEXT_HUB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.GET_ACCOUNTS_PRIVILEGED: granted=true
+      com.whale.display.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MANAGE_DEBUGGING: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.jixin.ota.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS: granted=true
+      android.permission.READ_DREAM_STATE: granted=true
+      com.droidlogic.mediacenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS: granted=true
+      android.permission.WRITE_DREAM_STATE: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.MANAGE_NOTIFICATION_LISTENERS: granted=true
+      com.jixin.netflix.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.jixin.appstore2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.CONNECTIVITY_INTERNAL: granted=true
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND: granted=true
+      android.permission.LOADER_USAGE_STATS: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.SUGGEST_MANUAL_TIME_AND_ZONE: granted=true
+      com.jixin.settings5.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS: granted=true
+      android.permission.MEDIA_RESOURCE_OVERRIDE_PID: granted=true
+      android.permission.HDMI_CEC: granted=true
+      com.jixin.factorytest.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.jixin.dispatcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_SLICE_PERMISSIONS: granted=true
+      android.permission.MANAGE_SCOPED_ACCESS_DIRECTORY_PERMISSIONS: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.READ_FRAME_BUFFER: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      com.jixin.service2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.google.android.gms.permission.AD_ID: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.UNLIMITED_TOASTS: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.SET_UNRESTRICTED_KEEP_CLEAR_AREAS: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS: granted=true
+      android.permission.READ_OEM_UNLOCK_STATE: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: ceDataInode=1054 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2008-12-31 22:00:00
+      uninstallReason=0
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-ckFy.frro
+        /data/resource-cache/com.android.systemui-accent-75aH.frro
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  forceQueryable:
+    [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+  queries via package name:
+  queries via component:
+    [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]:
+      com.android.bluetooth
+  queryable via interaction:
+    User 0:
+      [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]:
+        com.android.bluetooth
+        [com.android.networkstack.tethering,com.android.networkstack]
+        [com.android.providers.media,com.android.providers.downloads,com.android.soundpicker]
+        [com.android.providers.contacts,com.android.providers.userdictionary]
+        com.android.externalstorage
+        com.android.providers.calendar
+        com.android.statementservice
+        com.android.providers.tv
+        com.android.packageinstaller
+        org.liskovsoft.androidtv.rukeyboard
+        com.droidlogic.tvinput
+        com.google.android.tvrecommendations
+        com.google.android.tvlauncher
+        com.android.vending
+        [com.google.android.gsf,com.google.android.gms]
+        com.android.remoteprovisioner
+        com.android.systemui
+        com.android.permissioncontroller
+        com.android.providers.media.module
+        android.ext.services
+        com.esaba.downloader
+        de.szalkowski.activitylauncher
+      com.android.bluetooth:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      [com.android.networkstack.tethering,com.android.networkstack]:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      [com.android.providers.media,com.android.providers.downloads,com.android.soundpicker]:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      [com.android.providers.contacts,com.android.providers.userdictionary]:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.providers.calendar:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.statementservice:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      org.liskovsoft.androidtv.rukeyboard:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.droidlogic.tvinput:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.google.android.tvrecommendations:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.vending:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      [com.google.android.gsf,com.google.android.gms]:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.webview:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.remoteprovisioner:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.systemui:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.permissioncontroller:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.android.providers.media.module:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      android.ext.services:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+      com.esaba.downloader:
+        [com.jixin.analytics,com.jixin.screensaver,com.jixin.factorytest,com.jixin.btspeaker,com.jixin.guide,com.jixin.settings5,com.droidlogic.mediacenter,com.jixin.appstore2,com.jixin.netflix,com.android.dynsystem,com.jixin.screensaver2,com.droidlogic.tv.settings,com.jixin.ota,com.jixin.service2,com.android.wallpaperbackup,com.android.keychain,com.whale.display,com.android.localtransport,com.android.location.fused,com.droidlogic,com.jixin.wifi,com.jixin.dispatcher,com.jixin.music,com.android.inputdevices,android,com.droidlogic.miracast,com.android.tv.settings,com.jixin.filebrowser,com.android.providers.settings,com.jixin.launcher2]
+  queryable via uses-library:
+
+Shared users:
+  SharedUser [android.uid.system] (efca8bc):
+    userId=1000
+    Packages
+      PackageSetting{5e74e com.jixin.analytics/1000}
+      PackageSetting{5ca51c com.jixin.screensaver/1000}
+      PackageSetting{6838c6 com.jixin.factorytest/1000}
+      PackageSetting{7174ab com.jixin.btspeaker/1000}
+      PackageSetting{8e1e16 com.jixin.guide/1000}
+      PackageSetting{1690525 com.jixin.settings5/1000}
+      PackageSetting{1c31b69 com.droidlogic.mediacenter/1000}
+      PackageSetting{200fd02 com.jixin.appstore2/1000}
+      PackageSetting{22ba984 com.jixin.netflix/1000}
+      PackageSetting{4b1b397 com.android.dynsystem/1000}
+      PackageSetting{51e8195 com.jixin.screensaver2/1000}
+      PackageSetting{5d17e8f com.droidlogic.tv.settings/1000}
+      PackageSetting{5efd24f com.jixin.ota/1000}
+      PackageSetting{6cb2462 com.jixin.service2/1000}
+      PackageSetting{736d929 com.android.wallpaperbackup/1000}
+      PackageSetting{760bffe com.android.keychain/1000}
+      PackageSetting{7b6c2aa com.whale.display/1000}
+      PackageSetting{81ad0d6 com.android.localtransport/1000}
+      PackageSetting{86dbc47 com.android.location.fused/1000}
+      PackageSetting{8e6a6fa com.droidlogic/1000}
+      PackageSetting{90e8613 com.jixin.wifi/1000}
+      PackageSetting{91cf708 com.jixin.dispatcher/1000}
+      PackageSetting{94605a2 com.jixin.music/1000}
+      PackageSetting{a2ea48b com.android.inputdevices/1000}
+      PackageSetting{b55297f android/1000}
+      PackageSetting{bd4f72d com.droidlogic.miracast/1000}
+      PackageSetting{c0db731 com.android.tv.settings/1000}
+      PackageSetting{d218d4c com.jixin.filebrowser/1000}
+      PackageSetting{dbb1050 com.android.providers.settings/1000}
+      PackageSetting{f6089f3 com.jixin.launcher2/1000}
+    install permissions:
+      com.jixin.screensaver2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.ACCESS_CACHE_FILESYSTEM: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE: granted=true
+      android.permission.CONTROL_KEYGUARD: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.RECOVERY: granted=true
+      com.jixin.analytics.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.android.keychain.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.BIND_ATTENTION_SERVICE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.MANAGE_EXTERNAL_STORAGE: granted=true
+      com.jixin.guide.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MODIFY_AUDIO_ROUTING: granted=true
+      com.android.tv.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.USE_RESERVED_DISK: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      com.jixin.filebrowser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.BIND_ROTATION_RESOLVER_SERVICE: granted=true
+      com.jixin.launcher2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.droidlogic.tv.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.MANAGE_DYNAMIC_SYSTEM: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      com.jixin.screensaver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.SET_ANIMATION_SCALE: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.ACCESS_CONTEXT_HUB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.GET_ACCOUNTS_PRIVILEGED: granted=true
+      com.whale.display.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.MANAGE_DEBUGGING: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.jixin.ota.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS: granted=true
+      android.permission.READ_DREAM_STATE: granted=true
+      com.droidlogic.mediacenter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS: granted=true
+      android.permission.WRITE_DREAM_STATE: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.MANAGE_NOTIFICATION_LISTENERS: granted=true
+      com.jixin.netflix.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.jixin.appstore2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      droidlogic.permission.SYSTEM_CONTROL: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.CONNECTIVITY_INTERNAL: granted=true
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND: granted=true
+      android.permission.LOADER_USAGE_STATS: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.SUGGEST_MANUAL_TIME_AND_ZONE: granted=true
+      com.jixin.settings5.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS: granted=true
+      android.permission.MEDIA_RESOURCE_OVERRIDE_PID: granted=true
+      android.permission.HDMI_CEC: granted=true
+      com.jixin.factorytest.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.jixin.dispatcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_SLICE_PERMISSIONS: granted=true
+      android.permission.MANAGE_SCOPED_ACCESS_DIRECTORY_PERMISSIONS: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.READ_FRAME_BUFFER: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      com.jixin.service2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.google.android.gms.permission.AD_ID: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.UNLIMITED_TOASTS: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.SET_UNRESTRICTED_KEEP_CLEAR_AREAS: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS: granted=true
+      android.permission.READ_OEM_UNLOCK_STATE: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+    User 0: 
+      gids=[2001, 1065, 3002, 3003, 3001, 3007, 1007]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.BLUETOOTH_CONNECT: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_INSTALLER_EXEMPT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_MEDIA_IMAGES: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.CAMERA: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_MEDIA_AUDIO: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_MEDIA_VIDEO: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_INSTALLER_EXEMPT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_BACKGROUND_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.BLUETOOTH_SCAN: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT]
+        android.permission.ACCESS_MEDIA_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+
+Dexopt state:
+  [com.jixin.launcher2]
+    path: /system/app/jlauncher2/jlauncher2.apk
+      arm: [status=verify] [reason=prebuilt]
+  BgDexopt state:
+    enabled:true
+    mDexOptThread:null
+    mDexOptCancellingThread:null
+    mFinishedPostBootUpdate:true
+    mLastExecutionStatus:0
+    mLastExecutionStartTimeMs:3551373
+    mLastExecutionDurationIncludingSleepMs:13298
+    mLastExecutionStartUptimeMs:3551373
+    mLastExecutionDurationMs:13298
+    now:9442920
+    mLastCancelledPackages:
+    mFailedPackageNamesPrimary:
+    mFailedPackageNamesSecondary:
+
+Compiler stats:
+  [com.jixin.launcher2]
+    (No recorded stats)
+ 
+[6] PACOTES RELACIONADOS A LAUNCHER E SISTEMA 
+package:/data/app/~~LC4GWjmDs9EBQ7AvwR7POw==/com.naughty.cinegatotv-v1kljGdwNJgfOeio7kKDTg==/base.apk=com.naughty.cinegatotv
+package:/system_ext/priv-app/DroidTvSettings/DroidTvSettings.apk=com.droidlogic.tv.settings
+package:/system/priv-app/ProxyHandler/ProxyHandler.apk=com.android.proxyhandler
+package:/system/app/jfactorytest2/jfactorytest2.apk=com.jixin.factorytest
+package:/system_ext/priv-app/SystemUI/SystemUI.apk=com.android.systemui
+package:/system/app/CaptivePortalLogin/CaptivePortalLogin.apk=com.android.captiveportallogin
+package:/system/app/ota2/ota2.apk=com.jixin.ota
+package:/data/app/~~ZtPF0MTl_SfZSIEpuFzpiA==/com.google.android.tvrecommendations-BuSSnv12cPoitn9s2TS9ew==/base.apk=com.google.android.tvrecommendations
+package:/system/priv-app/jguide/jguide.apk=com.jixin.guide
+package:/system/app/jsettings5/jsettings5.apk=com.jixin.settings5
+package:/apex/com.android.wifi/priv-app/ServiceWifiResources@TQ2A.230405.003.E1/ServiceWifiResources.apk=com.android.wifi.resources
+package:/apex/com.android.extservices/priv-app/ExtServices@TQ2A.230405.003.E1/ExtServices.apk=android.ext.services
+package:/product/overlay/DroidOverlay.apk=com.droidlogic.overlay
+package:/apex/com.android.mediaprovider/priv-app/MediaProvider@TQ2A.230405.003.E1/MediaProvider.apk=com.android.providers.media.module
+package:/system/app/PacProcessor/PacProcessor.apk=com.android.pacprocessor
+package:/system/app/wifi/wifi.apk=com.jixin.wifi
+package:/system/priv-app/ManagedProvisioning/ManagedProvisioning.apk=com.android.managedprovisioning
+package:/data/app/~~bgMG3-WJQVfRi0K96WwDpw==/com.jixin.screensaver2-GofkmWt7b2wyfi9t6lP1MQ==/base.apk=com.jixin.screensaver2
+package:/system/priv-app/Shell/Shell.apk=com.android.shell
+package:/apex/com.android.permission/priv-app/PermissionController@TQ2A.230405.003.E1/PermissionController.apk=com.android.permissioncontroller
+package:/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk=com.android.providers.userdictionary
+package:/data/app/~~Uw-VMM5vZAbzq2E1rsXi2A==/com.internet.tvbrowser-7o-R1Q-wCNfH6brb--Yaog==/base.apk=com.internet.tvbrowser
+package:/data/app/~~IOAiL9DSDmyor1m7SIo_9g==/com.jixin.screensaver-fM-nBRLFMDAIVkE6HpmMqw==/base.apk=com.jixin.screensaver
+package:/system/app/KeyChain/KeyChain.apk=com.android.keychain
+package:/system/priv-app/SettingsProvider/SettingsProvider.apk=com.android.providers.settings
+package:/system/app/CertInstaller/CertInstaller.apk=com.android.certinstaller
+package:/apex/com.android.wifi/app/WifiDialog@TQ2A.230405.003.E1/WifiDialog.apk=com.android.wifi.dialog
+package:/system_ext/app/NativeImagePlayer/NativeImagePlayer.apk=com.droidlogic.imageplayer
+package:/product/app/ModuleMetadata/ModuleMetadata.apk=com.android.modulemetadata
+package:/system/priv-app/SoundPicker/SoundPicker.apk=com.android.soundpicker
+package:/system/app/ExtShared/ExtShared.apk=android.ext.shared
+package:/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk=com.android.dynsystem
+package:/system/app/BasicDreams/BasicDreams.apk=com.android.dreams.basic
+package:/product/overlay/WifiOverlay.apk=com.droidlogic.wifion
+package:/data/app/~~TltW_oYhYyf7yhOZ2CTLxw==/de.szalkowski.activitylauncher-Z_knVfXiEHLyZTnYxAzKXA==/base.apk=de.szalkowski.activitylauncher
+package:/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk=com.android.externalstorage
+package:/product/overlay/LowRamOverlay.apk=com.android.tv.overlay.lowram
+package:/system/app/filebrowser/filebrowser.apk=com.jixin.filebrowser
+package:/apex/com.android.adservices/app/SdkSandbox@TQ2A.230405.003.E1/SdkSandbox.apk=com.android.sdksandbox
+package:/system/app/jappstore2/jappstore2.apk=com.jixin.appstore2
+package:/system/priv-app/ContactsProvider/ContactsProvider.apk=com.android.providers.contacts
+package:/product/overlay/InProcessTetheringOverlay.apk=com.android.networkstack.tethering.inprocess.droidlogic
+package:/system/app/PrintSpooler/PrintSpooler.apk=com.android.printspooler
+package:/system_ext/priv-app/system_ext_priv-app_GoogleServicesFramework/system_ext_priv-app_GoogleServicesFramework.apk=com.google.android.gsf
+package:/system/priv-app/MediaProviderLegacy/MediaProviderLegacy.apk=com.android.providers.media
+package:/product/priv-app/product_priv-app_Tubesky/product_priv-app_Tubesky.apk=com.android.vending
+package:/system/priv-app/StatementService/StatementService.apk=com.android.statementservice
+package:/apex/com.android.tethering/priv-app/ServiceConnectivityResources@TQ2A.230405.003.E1/ServiceConnectivityResources.apk=com.android.connectivity.resources
+package:/system_ext/app/TvFrameworkPackageStubs/TvFrameworkPackageStubs.apk=com.android.tv.frameworkpackagestubs
+package:/product/overlay/DroidATVTvSettingsResOverlay.apk=com.droidlogic.tv.settings.resoverlay
+package:/system/app/SecureElement/SecureElement.apk=com.android.se
+package:/product/app/webview/webview.apk=com.android.webview
+package:/system_ext/priv-app/RemoteProvisioner/RemoteProvisioner.apk=com.android.remoteprovisioner
+package:/data/app/~~LMh72nJLqVBQoG4643jjSw==/com.google.android.youtube.tv-Sb1mJqepX3ojGen0FJt2QA==/base.apk=com.google.android.youtube.tv
+package:/vendor/app/DroidLogicTvInput/DroidLogicTvInput.apk=com.droidlogic.tvinput
+package:/apex/com.android.btservices/app/Bluetooth@TQ2A.230405.003.E1/Bluetooth.apk=com.android.bluetooth
+package:/vendor/priv-app/AppInstaller/AppInstaller.apk=com.droidlogic.appinstall
+package:/product/overlay/DevInputEventOverlay.apk=com.android.tv.overlay.DevInputEventOverlay
+package:/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk=com.android.backupconfirm
+package:/system_ext/priv-app/TvSettings/TvSettings.apk=com.android.tv.settings
+package:/apex/com.android.permission/priv-app/SafetyCenterResources@TQ2A.230405.003.E1/SafetyCenterResources.apk=com.android.safetycenter.resources
+package:/apex/com.android.uwb/priv-app/ServiceUwbResources@TQ2A.230405.003.E1/ServiceUwbResources.apk=com.android.uwb.resources
+package:/system/priv-app/FusedLocation/FusedLocation.apk=com.android.location.fused
+package:/system/app/WallpaperBackup/WallpaperBackup.apk=com.android.wallpaperbackup
+package:/data/app/~~R1QxxRcMVEt1H0psuaW-zg==/com.netflix.mediaclient-XbbGm72L-4kLUSuAl2BwrA==/base.apk=com.netflix.mediaclient
+package:/system/app/jnetflix/jnetflix.apk=com.jixin.netflix
+package:/data/app/~~6ByNhEELZLKg3BhejBV9DQ==/com.google.android.gms-6iGnJaHxLW6cJD90RScUBQ==/base.apk=com.google.android.gms
+package:/product/app/DLNA/DLNA.apk=com.droidlogic.mediacenter
+package:/system/app/HTMLViewer/HTMLViewer.apk=com.android.htmlviewer
+package:/apex/com.android.tethering/priv-app/TetheringNext@TQ2A.230405.003.E1/TetheringNext.apk=com.android.networkstack.tethering
+package:/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/base.apk=com.google.android.tvlauncher
+package:/data/app/~~odddmrxE40m7T8cF8oKBbg==/com.jixin.service2-22v-_Ws7S0F9I2RgZp5qzw==/base.apk=com.jixin.service2
+package:/data/app/~~rB7VNbFv1OKxUiHNq3q6_g==/org.liskovsoft.androidtv.rukeyboard-qVgUZrGr1q5Tbm3TsLCoiQ==/base.apk=org.liskovsoft.androidtv.rukeyboard
+package:/system/priv-app/TvProvider/TvProvider.apk=com.android.providers.tv
+package:/product/overlay/TvFrameworkOverlay.apk=com.android.tv.overlay.framework
+package:/system/app/analyticsService/analyticsService.apk=com.jixin.analytics
+package:/system/app/dispatcher/dispatcher.apk=com.jixin.dispatcher
+package:/system/app/CompanionDeviceManager/CompanionDeviceManager.apk=com.android.companiondevicemanager
+package:/data/app/~~AoPNbdnTRSYomfDfL0oYUw==/com.esaba.downloader-TvsI_KEo3tXya2wjwlik7A==/base.apk=com.esaba.downloader
+package:/product/overlay/WiFiTetheringOverlay.apk=com.droidlogic.wifitetheringoverlay
+package:/product/overlay/SystemUIOverlay.apk=com.droidlogic.systemui.overlay
+package:/system/app/btspeaker/btspeaker.apk=com.jixin.btspeaker
+package:/data/app/~~2V3p93cbsjD0u5uRqumQnw==/com.disney.disneyplus-bBU2HJ6l5mPd-Tu0GN-zSw==/base.apk=com.disney.disneyplus
+package:/system_ext/priv-app/droidlogic-res/droidlogic-res.apk=com.droidlogic
+package:/apex/com.android.ondevicepersonalization/app/OnDevicePersonalization@TQ2A.230405.003.E1/OnDevicePersonalization.apk=com.android.ondevicepersonalization.services
+package:/system/priv-app/IntentResolver/IntentResolver.apk=com.android.intentresolver
+package:/system/priv-app/CalendarProvider/CalendarProvider.apk=com.android.providers.calendar
+package:/apex/com.android.adservices/priv-app/AdServicesApk@TQ2A.230405.003.E1/AdServicesApk.apk=com.android.adservices.api
+package:/data/app/~~nHokPThuUtgZamyCbo0epQ==/com.whale.display-jgmo3dn18F6rucupoazziQ==/base.apk=com.whale.display
+package:/apex/com.android.wifi/app/OsuLogin@TQ2A.230405.003.E1/OsuLogin.apk=com.android.hotspot2.osulogin
+package:/system/framework/framework-res.apk=android
+package:/vendor/app/DroidKeyStoneCorrection/DroidKeyStoneCorrection.apk=com.droidlogic.keystone
+package:/vendor/app/VideoPlayer/VideoPlayer.apk=com.droidlogic.videoplayer
+package:/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk=com.android.sharedstoragebackup
+package:/system/priv-app/VpnDialogs/VpnDialogs.apk=com.android.vpndialogs
+package:/product/app/Miracast/Miracast.apk=com.droidlogic.miracast
+package:/system/app/Emotn_screencast/Emotn_screencast.apk=net.emotn.screencast
+package:/system/app/jlauncher2/jlauncher2.apk=com.jixin.launcher2
+package:/system/priv-app/PackageInstaller/PackageInstaller.apk=com.android.packageinstaller
+package:/system/priv-app/LocalTransport/LocalTransport.apk=com.android.localtransport
+package:/system/app/music/music.apk=com.jixin.music
+package:/vendor/overlay/TetheringOverlay.apk=com.android.networkstack.tethering.droidlogic
+package:/system/priv-app/InputDevices/InputDevices.apk=com.android.inputdevices
+package:/apex/com.android.tethering/app/HalfSheetUX@TQ2A.230405.003.E1/HalfSheetUX.apk=com.android.nearby.halfsheet
+package:/system/priv-app/NetworkStackNext/NetworkStackNext.apk=com.android.networkstack
+package:/system/priv-app/DownloadProvider/DownloadProvider.apk=com.android.providers.downloads
+ 
+[7] PACOTES DESATIVADOS 
+ 
+[8] CONFIGURACOES DE HOME 
+null
+null
+1
+ 
+[9] ATIVIDADE ATUAL 
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{ca42e72 #56 type=dream U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    * Task{63ab2c3 #57 type=dream A=1000:android:com.jixin.settings5/dream U=0 rootTaskId=56 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+      mLastNonFullscreenBounds=Rect(457, 34 - 823, 686)
+      isSleeping=false
+      topResumedActivity=ActivityRecord{6deb679 u0 com.jixin.settings5/android.service.dreams.DreamActivity} t57}
+      * Hist  #0: ActivityRecord{6deb679 u0 com.jixin.settings5/android.service.dreams.DreamActivity} t57}
+        packageName=com.jixin.settings5 processName=com.jixin.settings5
+        launchedFromUid=1000 launchedFromPackage=com.jixin.settings5 launchedFromFeature=null userId=0
+        app=ProcessRecord{75e7f74 1256:com.jixin.settings5/1000}
+        Intent { flg=0x10840000 pkg=com.jixin.settings5 cmp=com.jixin.settings5/android.service.dreams.DreamActivity (has extras) }
+        rootOfTask=true task=Task{63ab2c3 #57 type=dream A=1000:android:com.jixin.settings5/dream}
+        taskAffinity=1000:android:com.jixin.settings5/dream
+        mActivityComponent=com.jixin.settings5/android.service.dreams.DreamActivity
+        baseDir=/system/app/jsettings5/jsettings5.apk
+        dataDir=/data/user/0/com.jixin.settings5
+        stateNotNeeded=false componentSpecified=false mActivityType=dream
+        compat={200dpi always-compat} labelRes=0x7f110153 icon=0x7f0e0051 theme=0x1030408
+        mLastReportedConfigurations:
+          mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+          mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=dream mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+        CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=dream mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+        RequestedOverrideConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=dream mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+        taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff222222
+          backgroundColor=ff000000 statusBarColor=ff000000 navigationBarColor=ff000000
+         backgroundColorFloating=ff000000
+        launchFailed=false launchCount=1 lastLaunchTime=-2h14m14s230ms
+        mHaveState=false mIcicle=null
+        state=RESUMED stopped=false delayedResume=false finishing=false
+        keysPaused=false inHistory=true idle=true
+        occludesParent=true noDisplay=false immersive=false launchMode=3
+        frozenBeforeDestroy=false forceNewConfig=false
+        mActivityType=dream
+        mImeInsetsFrozenUntilStartInput=false
+        windows=[Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}]
+        windowType=2
+        mOccludesParent=true
+        mOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+        mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+        mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+        startingData=null firstWindowDrawn=true mIsExiting=false
+        nowVisible=true lastVisibleTime=-2h14m13s528ms
+        resizeMode=RESIZE_MODE_UNRESIZEABLE
+        mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+        supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+        configChanges=0xffffffff
+        neverSandboxDisplayApis=false
+        alwaysSandboxDisplayApis=false
+        areBoundsLetterboxed=false
+        mCameraCompatControlState=hidden
+        mCameraCompatControlEnabled=false
+
+  * Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    mLastNonFullscreenBounds=Rect(457, 34 - 823, 686)
+    isSleeping=false
+    * Hist  #0: ActivityRecord{1bbecf0 u0 com.jixin.filebrowser/.UsbDialogActivity} t58}
+      packageName=com.jixin.filebrowser processName=com.jixin.filebrowser
+      launchedFromUid=1000 launchedFromPackage=com.jixin.filebrowser launchedFromFeature=null userId=0
+      app=null
+      Intent { flg=0x10000000 cmp=com.jixin.filebrowser/.UsbDialogActivity }
+      rootOfTask=true task=Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser}
+      taskAffinity=1000:com.jixin.filebrowser
+      mActivityComponent=com.jixin.filebrowser/.UsbDialogActivity
+      baseDir=/system/app/filebrowser/filebrowser.apk
+      dataDir=/data/user/0/com.jixin.filebrowser
+      stateNotNeeded=false componentSpecified=false mActivityType=standard
+      compat={200dpi always-compat} labelRes=0x7f110005 icon=0x7f0e000d theme=0x7f12032d
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff212121
+        backgroundColor=ff303030 statusBarColor=ff000000 navigationBarColor=ff000000
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=0 lastLaunchTime=-1h3m5s421ms
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=2280]
+      state=DESTROYED stopped=true delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=false noDisplay=false immersive=false launchMode=3
+      frozenBeforeDestroy=false forceNewConfig=false
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      windows=[]
+      windowType=2
+      mOccludesParent=false
+      mOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+      nowVisible=false lastVisibleTime=-1h3m5s0ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      mCameraCompatControlState=hidden
+      mCameraCompatControlEnabled=false
+
+  * Task{8a3faa5 #54 type=standard A=1000:com.android.tv.settings U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    mLastPausedActivity: ActivityRecord{a4f262b u0 com.android.tv.settings/.system.development.DevelopmentActivity} t54}
+    mLastNonFullscreenBounds=Rect(457, 34 - 823, 686)
+    isSleeping=false
+    * Hist  #0: ActivityRecord{a4f262b u0 com.android.tv.settings/.system.development.DevelopmentActivity} t54}
+      packageName=com.android.tv.settings processName=com.android.tv.settings
+      launchedFromUid=10066 launchedFromPackage=de.szalkowski.activitylauncher launchedFromFeature=null userId=0
+      app=null
+      Intent { flg=0x10808000 cmp=com.android.tv.settings/.system.development.DevelopmentActivity }
+      rootOfTask=true task=Task{8a3faa5 #54 type=standard A=1000:com.android.tv.settings}
+      taskAffinity=1000:com.android.tv.settings
+      mActivityComponent=com.android.tv.settings/.system.development.DevelopmentActivity
+      baseDir=/system_ext/priv-app/TvSettings/TvSettings.apk
+      dataDir=/data/user_de/0/com.android.tv.settings
+      stateNotNeeded=false componentSpecified=false mActivityType=standard
+      compat={200dpi always-compat} labelRes=0x7f110539 icon=0x7f08024d theme=0x7f120451
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff37474f
+        backgroundColor=ff303030 statusBarColor=ff263238 navigationBarColor=ff000000
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=0 lastLaunchTime=-2h20m1s419ms
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=24520]
+      state=DESTROYED stopped=true delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=false noDisplay=false immersive=false launchMode=0
+      frozenBeforeDestroy=false forceNewConfig=false
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      windows=[]
+      windowType=2
+      mOccludesParent=false
+      mOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+      nowVisible=false lastVisibleTime=-2h20m0s239ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x73
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      mCameraCompatControlState=hidden
+      mCameraCompatControlEnabled=false
+
+  * Task{cdda3df #52 type=standard A=10066:de.szalkowski.activitylauncher U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    mLastPausedActivity: ActivityRecord{7672f5 u0 de.szalkowski.activitylauncher/.entrypoint.MainActivity} t52}
+    mLastNonFullscreenBounds=Rect(457, 34 - 823, 686)
+    isSleeping=false
+    * Hist  #0: ActivityRecord{7672f5 u0 de.szalkowski.activitylauncher/.entrypoint.MainActivity} t52}
+      packageName=de.szalkowski.activitylauncher processName=de.szalkowski.activitylauncher
+      launchedFromUid=10021 launchedFromPackage=com.android.packageinstaller launchedFromFeature=null userId=0
+      app=null
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=de.szalkowski.activitylauncher cmp=de.szalkowski.activitylauncher/.entrypoint.MainActivity }
+      rootOfTask=true task=Task{cdda3df #52 type=standard A=10066:de.szalkowski.activitylauncher}
+      taskAffinity=10066:de.szalkowski.activitylauncher
+      mActivityComponent=de.szalkowski.activitylauncher/.entrypoint.MainActivity
+      baseDir=/data/app/~~TltW_oYhYyf7yhOZ2CTLxw==/de.szalkowski.activitylauncher-Z_knVfXiEHLyZTnYxAzKXA==/base.apk
+      dataDir=/data/user/0/de.szalkowski.activitylauncher
+      stateNotNeeded=false componentSpecified=false mActivityType=standard
+      compat={200dpi always-compat} labelRes=0x7f12002c icon=0x7f0f0000 theme=0x7f13022e
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ffd0bcff
+        backgroundColor=ff141218 statusBarColor=ffd0bcff navigationBarColor=ff000000
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=0 lastLaunchTime=-2h30m49s441ms
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=25612]
+      state=DESTROYED stopped=true delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=0
+      frozenBeforeDestroy=false forceNewConfig=false
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      windows=[]
+      windowType=2
+      mOccludesParent=true
+      mOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=2 mNumDrawnWindows=2 allDrawn=true lastAllDrawn=true)
+      nowVisible=false lastVisibleTime=-2h30m47s734ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      mCameraCompatControlState=hidden
+      mCameraCompatControlEnabled=false
+
+  * Task{b5f38ee #51 type=standard A=10064:com.esaba.downloader U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+    mLastPausedActivity: ActivityRecord{195789 u0 com.android.packageinstaller/.InstallSuccess} t-1 f}}
+    mLastNonFullscreenBounds=Rect(457, 34 - 823, 686)
+    isSleeping=false
+    * Hist  #1: ActivityRecord{7151a2 u0 com.android.packageinstaller/.DeleteStagedFileOnResult} t51}
+      packageName=com.android.packageinstaller processName=com.android.packageinstaller
+      launchedFromUid=10021 launchedFromPackage=com.android.packageinstaller launchedFromFeature=null userId=0
+      app=null
+      Intent { act=android.intent.action.INSTALL_PACKAGE dat=file:///data/user_de/0/com.android.packageinstaller/no_backup/package907499453373710674.apk flg=0x2010001 cmp=com.android.packageinstaller/.DeleteStagedFileOnResult (has extras) }
+      rootOfTask=false task=Task{b5f38ee #51 type=standard A=10064:com.esaba.downloader}
+      taskAffinity=10021:com.android.packageinstaller
+      mActivityComponent=com.android.packageinstaller/.DeleteStagedFileOnResult
+      baseDir=/system/priv-app/PackageInstaller/PackageInstaller.apk
+      dataDir=/data/user_de/0/com.android.packageinstaller
+      stateNotNeeded=false componentSpecified=false mActivityType=standard
+      compat={200dpi always-compat} labelRes=0x7f0e0021 icon=0x7f070059 theme=0x7f0f0114
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.5 fontWeightAdjustment=0}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=fff2f0f4
+        backgroundColor=fff2f0f4 statusBarColor=fff2f0f4 navigationBarColor=ff000000
+       backgroundColorFloating=fff2f0f4
+      results=[ResultInfo{who=null, request=0, result=0, data=null}]
+      launchFailed=false launchCount=0 lastLaunchTime=-2h31m4s841ms
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=644]
+      state=DESTROYED stopped=true delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=0
+      frozenBeforeDestroy=false forceNewConfig=false
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      windows=[]
+      windowType=2
+      mOccludesParent=true
+      mOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+      nowVisible=false lastVisibleTime=-2h31m4s237ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      mCameraCompatControlState=hidden
+      mCameraCompatControlEnabled=false
+    * Hist  #0: ActivityRecord{8c59c1c u0 com.esaba.downloader/.ui.main.MainActivity} t51}
+      packageName=com.esaba.downloader processName=com.esaba.downloader
+      launchedFromUid=10040 launchedFromPackage=com.android.vending launchedFromFeature=null userId=0
+      app=null
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10000000 pkg=com.esaba.downloader cmp=com.esaba.downloader/.ui.main.MainActivity }
+      rootOfTask=true task=Task{b5f38ee #51 type=standard A=10064:com.esaba.downloader}
+      taskAffinity=10064:com.esaba.downloader
+      mActivityComponent=com.esaba.downloader/.ui.main.MainActivity
+      baseDir=/data/app/~~AoPNbdnTRSYomfDfL0oYUw==/com.esaba.downloader-TvsI_KEo3tXya2wjwlik7A==/base.apk
+      dataDir=/data/user/0/com.esaba.downloader
+      splitDir=[/data/app/~~AoPNbdnTRSYomfDfL0oYUw==/com.esaba.downloader-TvsI_KEo3tXya2wjwlik7A==/split_config.armeabi_v7a.apk, /data/app/~~AoPNbdnTRSYomfDfL0oYUw==/com.esaba.downloader-TvsI_KEo3tXya2wjwlik7A==/split_config.hdpi.apk, /data/app/~~AoPNbdnTRSYomfDfL0oYUw==/com.esaba.downloader-TvsI_KEo3tXya2wjwlik7A==/split_config.pt.apk]
+      stateNotNeeded=false componentSpecified=false mActivityType=standard
+      compat={200dpi always-compat} labelRes=0x7f130020 icon=0x7f0f0001 theme=0x7f1401ed
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.9 fontWeightAdjustment=0}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff1b1b1f
+        backgroundColor=fffafafa statusBarColor=fff37623 navigationBarColor=ff333333
+       backgroundColorFloating=ffffffff
+      launchFailed=false launchCount=0 lastLaunchTime=-2h34m59s800ms
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=13880]
+      state=DESTROYED stopped=true delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=0
+      frozenBeforeDestroy=false forceNewConfig=false
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      windows=[]
+      windowType=2
+      mOccludesParent=true
+      mOrientation=SCREEN_ORIENTATION_LANDSCAPE
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=2 mNumDrawnWindows=2 allDrawn=true lastAllDrawn=true)
+      nowVisible=false lastVisibleTime=-2h34m57s286ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      mCameraCompatControlState=hidden
+      mCameraCompatControlEnabled=false
+
+  * Task{237e3d2 #50 type=standard A=10040:com.android.vending U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    mLastPausedActivity: ActivityRecord{ab8dba0 u0 com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity} t50}
+    mLastNonFullscreenBounds=Rect(457, 34 - 823, 686)
+    isSleeping=false
+    * Hist  #0: ActivityRecord{ab8dba0 u0 com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity} t50}
+      packageName=com.android.vending processName=com.android.vending
+      launchedFromUid=10039 launchedFromPackage=com.google.android.tvlauncher launchedFromFeature=null userId=0
+      app=null
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10000000 pkg=com.android.vending cmp=com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity bnds=[68,431][223,544] }
+      rootOfTask=true task=Task{237e3d2 #50 type=standard A=10040:com.android.vending}
+      taskAffinity=10040:com.android.vending
+      mActivityComponent=com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity
+      baseDir=/product/priv-app/product_priv-app_Tubesky/product_priv-app_Tubesky.apk
+      dataDir=/data/user/0/com.android.vending
+      stateNotNeeded=false componentSpecified=false mActivityType=standard
+      compat={200dpi always-compat} labelRes=0x7f14055e icon=0x7f110001 theme=0x7f15021d
+      mLastReportedConfigurations:
+        mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+        mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.2 fontWeightAdjustment=0}
+      taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff33867b
+        backgroundColor=ff303030 statusBarColor=ff000000 navigationBarColor=ff000000
+       backgroundColorFloating=ff424242
+      launchFailed=false launchCount=0 lastLaunchTime=-2h36m10s476ms
+      mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=31060]
+      state=DESTROYED stopped=true delayedResume=false finishing=false
+      keysPaused=false inHistory=true idle=true
+      occludesParent=true noDisplay=false immersive=false launchMode=2
+      frozenBeforeDestroy=false forceNewConfig=false
+      mActivityType=standard
+      mImeInsetsFrozenUntilStartInput=true
+      windows=[]
+      windowType=2
+      mOccludesParent=true
+      mOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+      mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+      mAppStopped=true
+      mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+      nowVisible=false lastVisibleTime=-2h36m9s655ms
+      resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+      mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+      supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+      configChanges=0x3
+      neverSandboxDisplayApis=false
+      alwaysSandboxDisplayApis=false
+      mCameraCompatControlState=hidden
+      mCameraCompatControlEnabled=false
+
+  * Task{15a86f5 #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+    * Task{be98bec #49 type=home A=10039:.TvLauncher U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+      mLastPausedActivity: ActivityRecord{82a724a u0 com.google.android.tvlauncher/.MainActivity} t49}
+      mLastNonFullscreenBounds=Rect(280, 158 - 1000, 563)
+      isSleeping=false
+      * Hist  #0: ActivityRecord{82a724a u0 com.google.android.tvlauncher/.MainActivity} t49}
+        packageName=com.google.android.tvlauncher processName=com.google.android.tvlauncher
+        launchedFromUid=0 launchedFromPackage=null launchedFromFeature=null userId=0
+        app=null
+        Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=com.google.android.tvlauncher/.MainActivity (has extras) }
+        rootOfTask=true task=Task{be98bec #49 type=home A=10039:.TvLauncher}
+        taskAffinity=10039:.TvLauncher
+        mActivityComponent=com.google.android.tvlauncher/.MainActivity
+        baseDir=/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/base.apk
+        dataDir=/data/user/0/com.google.android.tvlauncher
+        splitDir=[/data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/split_config.hdpi.apk, /data/app/~~24YFOdwM2sXBKViQNU_fXA==/com.google.android.tvlauncher-biBxpZtM68ozbfDKfaalSA==/split_config.pt.apk]
+        stateNotNeeded=true componentSpecified=false mActivityType=home
+        compat={200dpi always-compat} labelRes=0x7f130055 icon=0x7f100000 theme=0x7f140010
+        mLastReportedConfigurations:
+          mGlobalConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+          mOverrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} s.3 fontWeightAdjustment=0}
+        CurrentConfiguration={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6 fontWeightAdjustment=0}
+        RequestedOverrideConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=home mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+        taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff37474f
+          backgroundColor=ff303030 statusBarColor=ff263238 navigationBarColor=ff000000
+         backgroundColorFloating=ff424242
+        launchFailed=false launchCount=0 lastLaunchTime=-2h36m49s440ms
+        mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=8496]
+        state=DESTROYED stopped=true delayedResume=false finishing=false
+        keysPaused=false inHistory=true idle=true
+        occludesParent=true noDisplay=false immersive=false launchMode=2
+        frozenBeforeDestroy=false forceNewConfig=false
+        mActivityType=home
+        mImeInsetsFrozenUntilStartInput=true
+        windows=[]
+        windowType=2
+        mOccludesParent=true
+        mOrientation=SCREEN_ORIENTATION_LANDSCAPE
+        mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+        mAppStopped=true
+        mNumInterestingWindows=2 mNumDrawnWindows=2 allDrawn=true lastAllDrawn=true)
+        nowVisible=false lastVisibleTime=-2h36m45s948ms
+        resizeMode=RESIZE_MODE_UNRESIZEABLE
+        mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+        supportsSizeChanges=SIZE_CHANGES_UNSUPPORTED_METADATA
+        configChanges=0x13
+        neverSandboxDisplayApis=false
+        alwaysSandboxDisplayApis=false
+        mCameraCompatControlState=hidden
+        mCameraCompatControlEnabled=false
+
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{1bbecf0 u0 com.jixin.filebrowser/.UsbDialogActivity} t58}
+
+  ResumedActivity: ActivityRecord{1bbecf0 u0 com.jixin.filebrowser/.UsbDialogActivity} t58}
+
+ActivityTaskSupervisor state:
+  topDisplayFocusedRootTask=Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser}
+  Display: mDisplayId=0 (organized)
+    init=1280x720 160dpi mMinSizeOfResizeableTaskDp=220 base=1280x720 200dpi cur=1280x720 app=1280x720 rng=720x720-1280x1280
+    deferred=false mLayoutNeeded=false mTouchExcludeRegion=SkRegion()
+
+  overrideConfig={1.0 ?mcc?mnc [pt] ldltr sw576dp w1024dp h576dp 200dpi lrg long land television night -touch -keyb/v/h dpad/v winConfig={ mBounds=Rect(0, 0 - 1280, 720) mAppBounds=Rect(0, 0 - 1280, 720) mMaxBounds=Rect(0, 0 - 1280, 720) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.8 fontWeightAdjustment=0}
+  mLayoutSeq=303
+  mCurrentFocus=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+  mFocusedApp=ActivityRecord{1bbecf0 u0 com.jixin.filebrowser/.UsbDialogActivity} t58}
+
+  mHoldScreenWindow=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+  mObscuringWindow=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+  mLastWakeLockHoldingWindow=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+  mLastWakeLockObscuringWindow=null
+
+  displayId=0
+  mWallpaperTarget=null
+  mLastWallpaperX=-1.0 mLastWallpaperY=-1.0
+
+  keepClearAreas={Rect(0, 0 - 1280, 720)}
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+    * HideDisplayCutout:32:35
+      * OneHanded:34:35
+        * FullscreenMagnification:34:35
+          * Leaf:34:35
+      * FullscreenMagnification:33:33
+        * Leaf:33:33
+      * OneHanded:32:32
+        * Leaf:32:32
+    * WindowedMagnification:0:31
+      * HideDisplayCutout:26:31
+        * OneHanded:26:31
+          * FullscreenMagnification:29:31
+            * Leaf:29:31
+          * Leaf:28:28
+          * FullscreenMagnification:26:27
+            * Leaf:26:27
+      * Leaf:24:25
+      * HideDisplayCutout:18:23
+        * OneHanded:18:23
+          * FullscreenMagnification:18:23
+            * Leaf:18:23
+      * OneHanded:17:17
+        * FullscreenMagnification:17:17
+          * Leaf:17:17
+      * HideDisplayCutout:16:16
+        * OneHanded:16:16
+          * FullscreenMagnification:16:16
+            * Leaf:16:16
+      * OneHanded:15:15
+        * FullscreenMagnification:15:15
+          * Leaf:15:15
+      * HideDisplayCutout:0:14
+        * OneHanded:0:14
+          * ImePlaceholder:13:14
+            * ImeContainer
+          * FullscreenMagnification:0:12
+            * Leaf:3:12
+            * DefaultTaskDisplayArea
+            * Leaf:0:1
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      overrideConfig={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser}
+      mLastFocusedRootTask=Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser}
+      Application tokens in top down Z order:
+      * Task{ca42e72 #56 type=dream U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+        bounds=[0,0][1280,720]
+        * Task{63ab2c3 #57 type=dream A=1000:android:com.jixin.settings5/dream U=0 rootTaskId=56 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+          bounds=[0,0][1280,720]
+          * ActivityRecord{6deb679 u0 com.jixin.settings5/android.service.dreams.DreamActivity} t57}
+      * Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][1280,720]
+        * ActivityRecord{1bbecf0 u0 com.jixin.filebrowser/.UsbDialogActivity} t58}
+      * Task{8a3faa5 #54 type=standard A=1000:com.android.tv.settings U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][1280,720]
+        * ActivityRecord{a4f262b u0 com.android.tv.settings/.system.development.DevelopmentActivity} t54}
+      * Task{cdda3df #52 type=standard A=10066:de.szalkowski.activitylauncher U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][1280,720]
+        * ActivityRecord{7672f5 u0 de.szalkowski.activitylauncher/.entrypoint.MainActivity} t52}
+      * Task{b5f38ee #51 type=standard A=10064:com.esaba.downloader U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+        bounds=[0,0][1280,720]
+        * ActivityRecord{7151a2 u0 com.android.packageinstaller/.DeleteStagedFileOnResult} t51}
+        * ActivityRecord{8c59c1c u0 com.esaba.downloader/.ui.main.MainActivity} t51}
+      * Task{237e3d2 #50 type=standard A=10040:com.android.vending U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][1280,720]
+        * ActivityRecord{ab8dba0 u0 com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity} t50}
+      * Task{15a86f5 #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][1280,720]
+        * Task{be98bec #49 type=home A=10039:.TvLauncher U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+          bounds=[0,0][1280,720]
+          * ActivityRecord{82a724a u0 com.google.android.tvlauncher/.MainActivity} t49}
+
+  no ScreenRotationAnimation 
+
+  rootHomeTask=Task=1
+  rootDreamTask=Task=56
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=1280 h=720 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=true mWindowManagerDrawComplete=true
+    mHdmiPlugged=false
+    mLastBehavior=DEFAULT
+    mShowingDream=true mDreamingLockscreen=false
+    isKeyguardShowing=false
+    mFocusedWindow=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+    mTopFullscreenOpaqueWindowState=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+    mLastStatusBarAppearanceRegions=
+    mLastLetterboxDetails=
+    mTopIsFullscreen=true
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=true
+    mRemoteInsetsControllerControlsSystemBars=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=Rect(0, 0 - 0, 0), configInsets=Rect(0, 0 - 0, 0), nonDecorFrame=Rect(0, 0 - 1280, 720), configFrame=Rect(0, 0 - 1280, 720)}
+      ROTATION_90={nonDecorInsets=Rect(0, 0 - 0, 0), configInsets=Rect(0, 0 - 0, 0), nonDecorFrame=Rect(0, 0 - 720, 1280), configFrame=Rect(0, 0 - 720, 1280)}
+      ROTATION_180={nonDecorInsets=Rect(0, 0 - 0, 0), configInsets=Rect(0, 0 - 0, 0), nonDecorFrame=Rect(0, 0 - 1280, 720), configFrame=Rect(0, 0 - 1280, 720)}
+      ROTATION_270={nonDecorInsets=Rect(0, 0 - 0, 0), configInsets=Rect(0, 0 - 0, 0), nonDecorFrame=Rect(0, 0 - 720, 1280), configFrame=Rect(0, 0 - 720, 1280)}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(30, 30 - 30, 30)
+      mSwipeDistanceThreshold=30
+    Looper state:
+      Looper (android.ui, tid 20) {45d5340}
+        (Total messages: 0, polling=true, quitting=false)
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_0 mSeascapeRotation=ROTATION_180
+    mPortraitRotation=ROTATION_270 mUpsideDownRotation=ROTATION_90
+    mSupportAutoRotation=true
+    WindowOrientationListener
+      mEnabled=false
+      mCurrentRotation=ROTATION_0
+      mSensorType=null
+      mSensor=null
+      mRate=2
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_LOCKED mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_0 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 1280, 720)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}}}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(1186, 0 - 1280, 60) rotation=0}
+        InsetsSource type=ITYPE_IME frame=[0,0][0,0] visible=false insetsRoundedCornerFrame=false
+    Control map:
+      ITYPE_IME -> Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+    InsetsSourceProviders:
+      ImeInsetsSourceProvider
+        mSource=InsetsSource type=ITYPE_IME frame=[0,0][0,0] visible=false insetsRoundedCornerFrame=false
+        mSourceFrame=Rect(0, 336 - 1280, 720)
+        mControl=InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=fd6d8c2 InputMethod)/@0xb14d9d4 - animation-leash of insets_animation)/@0x3f2a44c mInitiallyVisible=false mSurfacePosition=Point(0, 336) mInsetsHint=Insets{left=0, top=0, right=0, bottom=384} mSkipAnimationOnce=false
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{fd6d8c2 u0 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=fd6d8c2 InputMethod)/@0xb14d9d4 - animation-leash of insets_animation)/@0x3f2a44c
+        mControlTarget=Window{21d2fe9 u0 com.jixin.settings5/android.service.dreams.DreamActivity}
+        mImeShowing=false
+
+  KeyguardController:
+    mKeyguardShowing=false
+    mAodShowing=false
+    mKeyguardGoingAway=false
+   KeyguardShowing=false AodShowing=false KeyguardGoingAway=false DismissalRequested=false  Occluded=true DismissingKeyguardActivity=ActivityRecord{6deb679 u0 com.jixin.settings5/android.service.dreams.DreamActivity} t57} TurnScreenOnActivity=null at display=0
+    mDismissalRequested=false
+
+  LockTaskController:
+    mLockTaskModeState=NONE
+    mLockTaskModeTasks=
+    mLockTaskPackages (userId:packages)=
+      u0:[]
+
+  mCurTaskIdForUser={0=58}
+  mUserRootTaskInFront={}
+  mVisibilityTransactionDepth=0
+  isHomeRecentsComponent=false
+  mNoHistoryActivities=[]
+
+  TaskOrganizerController:
+      android.window.ITaskOrganizer$Stub$Proxy@32fd5ca uid=10046:
+        (fullscreen) Task{15a86f5 #1 type=home}
+        (fullscreen) Task{237e3d2 #50 type=standard A=10040:com.android.vending}
+        (fullscreen) Task{b5f38ee #51 type=standard A=10064:com.esaba.downloader}
+        (fullscreen) Task{cdda3df #52 type=standard A=10066:de.szalkowski.activitylauncher}
+        (fullscreen) Task{8a3faa5 #54 type=standard A=1000:com.android.tv.settings}
+        (fullscreen) Task{ca42e72 #56 type=dream}
+        (fullscreen) Task{aa520a2 #58 type=standard A=1000:com.jixin.filebrowser}
+
+  VisibleActivityProcess:[ ProcessRecord{75e7f74 1256:com.jixin.settings5/1000}]
+  NumNonAppVisibleWindowUidMap:[]
+ 
+[10] ROOT E IDENTIFICACAO 
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs)
+t950s_be311
+33
+ 
+========================================== 
+FIM DA FASE 11.1 
+NENHUMA ALTERACAO FOI REALIZADA NO PROJETOR 
+========================================== 
